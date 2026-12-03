@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "producer": "asset-insight",
- "generatedAt": "2026-12-02T20:50:35+09:00",
+ "generatedAt": "2026-12-03T22:54:44+09:00",
  "collectedAt": {
-  "macro": "2026-12-02T20:49:46",
-  "us": "2026-12-02T20:49:25"
+  "macro": "2026-12-03T22:54:09",
+  "us": "2026-12-03T22:53:46"
  },
  "context": {
   "eiaCrudeLevel": {
@@ -14,26 +14,26 @@
    "note": "재고 수준. inventory 팩터(서프라이즈)와 다른 값이다."
   },
   "goldSpot": {
-   "last": 3634.38,
+   "last": 3753.08,
    "source": "gold-api.com XAU",
-   "asof": "2026-12-02T11:49:45Z",
-   "vsFutures": 24.32,
+   "asof": "2026-12-03T13:54:13Z",
+   "vsFutures": 31.52,
    "note": "현물이다. levels.XAUUSD_FUT는 COMEX 선물이라 수준이 다르다. 격차는 같은 스냅샷 안에서만 비교하라 — 만기·롤오버로 흔들린다."
   },
   "fearGreed": {
-   "value": 30.8,
+   "value": 35,
    "rating": "fear",
-   "weekAgo": 20.9
+   "weekAgo": 21.3
   },
   "yieldCurve": [
    {
     "label": "10Y-2Y",
-    "spreadBp": 84.7,
+    "spreadBp": 82.4,
     "inverted": false
    },
    {
     "label": "30Y-10Y",
-    "spreadBp": 36.1,
+    "spreadBp": 35.7,
     "inverted": false
    }
   ],
@@ -86,21 +86,15 @@
      "채권금리",
      "환율"
     ],
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IVWhjQ1cyVl8zcHRITjM4VDF0emNuUWI2VTJCaU9iZzNBNXk3QUhHX05CVXZtWG12M0doSUF5Z3pkc2FOR1UyV0NELUZaTXlNR1lUU0J2YmpJcGNtOC16OThQbGcxLVhDczBfOFpMYjDSAXNBVV95cUxNSFVqbFBOcXlmb2VQUFhfVGttWDAwRmp0YmFaTkhrX1FkaFJUa05OTHVwbl9mQk1zMmQxaFQ3Q1FQUUtrX09mZTVVUHFEWTVUaHFSMWl1MjVGamFiNE10d3cxUDBWdVNUcDBrMDhQRFc5SXJN?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oMi1ySmZXeWVCWFNlOVZKTUJ5YzRZYUtidXBKMVNnX05oN0JJMTBuUkRpamJvRE5RN0hudVIwVXFJYzJfcWhXZGd3U0o5UzFvVDg0V0dLOUtMdzBzZnQ3ZEs5bjJFY2tEa0hPM05Tb9IBc0FVX3lxTE1IVWpsUE5xeWZvZVBQWF9Ua21YMDBGanRiYVpOSGtfUWRoUlRrTk5MdXBuX2ZCTXMyZDFoVDdDUVBRS2tfT2ZlNVVQcURZNVRocVIxaXUyNUZqYWI0TXR3dzFQMFZ1U1RwMGswOFBEVzlJck0?oc=5"
    },
    {
-    "date": "2026-11-30 10:51",
-    "title": "미 달러화지수(DXY), AI 부문 회복과 연준 긴축 기대에 20개월 만의 최고치 근접 - www.tmgm.com",
-    "source": "구글뉴스:dollar index",
-    "topics": [
-     "연준"
-    ],
-    "groups": [
-     "지수선물",
-     "채권금리",
-     "환율"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaTloM0gtVldsSWlyeUZtVzVCSUVQSkNjZkZfS2Y4ZWtYRUFEa0NETnBZUnkyZUhlaWpCTGFYV1ZJTWtJc0tnZUhnU2NMd3A0LV9iLUdlUGpHRXFCXzhTdjlPM1FDaVMtZ1VYZVloMkVBWTdnQW9zNk1oN2g5RG8ybl9pV2l0azh6cmpicWxJdTkzLVlmTG9wLVY0SkZJUjJOS2F6NlVhcEZ1TDh1N3FJa3RRTVhQY2FsYmlyd2o1MXhOaTNrWEFEZmh4UEdsX0xxVThrSUx5R2RRSGVEMVE?oc=5"
+    "date": "2026-12-03 05:00",
+    "title": "UK pension funds’ exposure to British stocks falls to record low",
+    "source": "FT마켓",
+    "topics": [],
+    "groups": [],
+    "link": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2"
    },
    {
     "date": "2026-12-01 11:23",
@@ -119,29 +113,65 @@
     "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
    },
    {
-    "date": "2026-12-01 21:00",
-    "title": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins",
-    "source": "OilPrice",
+    "date": "2026-12-03 09:31",
+    "title": "US Dollar Index Price Forecast: Rally likely extend towards 106.00 - tmgm.com",
+    "source": "구글뉴스:dollar index",
     "topics": [
-     "crude",
-     "natural gas"
+     "dollar index"
     ],
     "groups": [
-     "에너지"
+     "금속",
+     "환율"
     ],
-    "link": "https://oilprice.com/Energy/Energy-General/Record-Diesel-Prices-Are-Quietly-Squeezing-US-Shale-Margins.html"
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUhHMHROMG00c01Mb3NOalZsMjVYZkwyTnZZWHJIcnF5X1VOOGJrdU9SLVBxMEFzMDhHSW5uOFZDZzdTVXhja3QtM29VRlJzWXpuaThyTW5zS3dJRnBqanJrTWJIdDNHSGE3ZWRoenVwRVVaX0RlY2NBaW5mT3FrWjV3Z0F1ZmdwNVQwX3gwcVZDenIyR2JsV2RaOW0zNElhU3F2dkUzZnUtcjdaNndabjYxZVd3dFV6LXVZeE1RdW4zUFBhTF9hVE1n?oc=5"
    },
    {
-    "date": "2026-12-01 22:00",
-    "title": "Big Tech's Fusion Bet Gets a Reality Check From a Swiss Plasma Model",
+    "date": "2026-11-30 23:34",
+    "title": "[뉴욕환시] 기술주 반등·연준 긴축 경계에 달러, 20개월來 최고 | - 연합인포맥스",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "연준"
+    ],
+    "groups": [
+     "지수선물",
+     "채권금리",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmejRGOGhlYUhQcDJFeDJUcFlHNXFFWmV2bW5wS0VLTWFUQ0VRMlRHT3RRMXBiczU4T09JOGg1Nl85MVR0RHNUNDhNUGhsQWdjWktRdjZWem9xX3RpZ3RTeGRjVFBIQTVka2xpUy1iS2xJVTlN?oc=5"
+   },
+   {
+    "date": "2026-12-02 21:00",
+    "title": "Gulf Oil Exports Plunge as Glut Talk Grows",
     "source": "OilPrice",
     "topics": [
-     "natural gas"
+     "opec",
+     "crude",
+     "barrel"
     ],
     "groups": [
      "에너지"
     ],
-    "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Big-Techs-Fusion-Bet-Gets-a-Reality-Check-From-a-Swiss-Plasma-Model.html"
+    "link": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html"
+   },
+   {
+    "date": "2026-12-02 14:40",
+    "title": "ACG closes $220 million acquisition of Blue Moon Norway",
+    "source": "Mining.com",
+    "topics": [
+     "copper"
+    ],
+    "groups": [
+     "금속"
+    ],
+    "link": "https://www.mining.com/acg-closes-220-million-acquisition-of-blue-moon-norway/"
+   },
+   {
+    "date": "2026-12-02 22:17",
+    "title": "Oil extends December rally to a second straight day as Hormuz tanker attacks rise",
+    "source": "Investing원자재",
+    "topics": [],
+    "groups": [],
+    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172"
    },
    {
     "date": "2026-12-02 08:28",
@@ -157,9 +187,9 @@
     "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
    },
    {
-    "date": "2026-12-02 11:05",
-    "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-    "source": "MarketWatch",
+    "date": "2026-12-02 22:02",
+    "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+    "source": "FT마켓",
     "topics": [
      "inflation"
     ],
@@ -167,7 +197,7 @@
      "금속",
      "채권금리"
     ],
-    "link": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories"
+    "link": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1"
    },
    {
     "date": "2026-12-02 06:30",
@@ -184,19 +214,6 @@
     "link": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1"
    },
    {
-    "date": "2026-12-02 05:01",
-    "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
-    "source": "FT마켓",
-    "topics": [
-     "inflation"
-    ],
-    "groups": [
-     "금속",
-     "채권금리"
-    ],
-    "link": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1"
-   },
-   {
     "date": "2026-12-01 21:00",
     "title": "Will Kevin Warsh ruin Christmas?",
     "source": "FT마켓",
@@ -211,25 +228,45 @@
     "link": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1"
    },
    {
-    "date": "2026-12-01 18:41",
-    "title": "US borrowing costs rise to highest level in two weeks",
-    "source": "FT마켓",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1"
-   },
-   {
-    "date": "2026-12-01 04:21",
-    "title": "United States Dollar Index clings to gains near 104.40 ahead of Job Openings, PMI data - tmgm.com",
-    "source": "구글뉴스:dollar index",
+    "date": "2026-12-03 09:14",
+    "title": "Silver Price Forecast: XAG/USD holds gains above $45 despite Greenback’s strength - tmgm.com",
+    "source": "구글뉴스:treasury yields",
     "topics": [
-     "dollar index"
+     "greenback",
+     "silver price"
     ],
     "groups": [
      "금속",
      "환율"
     ],
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb1BkU0JQWDVlV0w2VGFoRWJZeUNOX2dVYlVqZTFyRWlDd3RzYWt1S0JBVTV6V2ljT01YN3ZfWXg2WnRsc0xRSS1PejEzSXZCOVhiZ1lEWTF2X2pfME9YYTAyWkpwMXlMWV9fZnBMS1ljRVFxYWhCeVI5UnJDY3hlbzdEcHlqMXNPMVc4dVpMOW0tS2lqZUprcEg0UEcyRV9VWnh6YmlqMlVVQkJFQUhnWXIyYmFjY192YlFtcDRTZDJocTFKS0NFZDUxNklDdEVEUU5qNnQ1WGRMeW4tbDVxcGtDOHY?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYS05NTk3VDMxUGlvN1I1aDExM1dnQkQtSjNuOHhFdzEtRVg0dEdYRFBZQXAzX1R3elJ2cG5oVFFlTU1tS2htNVhPZUQ2M2ktdWVfRW56VE9pSUc5Ri11UGthQ2MxMTFVb2xOcUJzbWNkdFg1MlRxT2p6QTRHWkFVUmc0SUlaU3lwbkZnNVJLeW9uNWFKckVHWHZKZmFfdGlPWXc0MTNFOHEyNXdFTS11VjZwcHBYVmdRZkkzOWtJVm9od3p1Z2tleUFLd1VQTVZNUkZJOHo0bnExY3RM?oc=5"
+   },
+   {
+    "date": "2026-12-03 03:30",
+    "title": "다시 빠듯해지는 유동성…달러인덱스 상승세 - CoinDesk",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "달러인덱스"
+    ],
+    "groups": [
+     "금속",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTVlVWNQNElHbWdzajdMM0dzUW9pRWhIaU13b1FpT3ozV21PTW1FaURublRSMHZ3SnJldkJPb3pXTXNUeFpFWVh5RkhDdzRiaVJPRlVMMVM5QXNocGU0X3dndnludVJ6NkdJeWFFR2JGOVlrYnM1a01HQlVOZGZPS21ZLWhIWl9GNUdZeDJ5d3VaYmFodUZHUUVwMDhnWkF2R1BuVXNFMjJfQnc?oc=5"
+   },
+   {
+    "date": "2026-12-01 10:10",
+    "title": "US Dollar: Fed rate hike expectations drive fresh yearly highs - MUFG - tmgm.com",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "rate hike"
+    ],
+    "groups": [
+     "지수선물",
+     "채권금리",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzZWZzNpZXgxc0xvM3BqOHdVNTBpVGdXWEFEOHlBbEJJZ0lSVm9jYTlFa3pzQjV3anpRSGhjUnVaWnd1QzQtQmNGUzN6Rm1DaW5ReDc4SmFWMnVLWW9nUEgxSVhFYzBrdHc1S3VBNHc0Q1NldHhyRzhzdUJWcGZzb0V3OHZFQVdaUTlkMTV0dE9jQl9qRWp2dXJjOFlQSVY4M1NmNlczZDJMQXBUUUZHemNYdk40N0VpT0xQd2RvaUhuenNRbzV6dm1ZcWM?oc=5"
    },
    {
     "date": "2026-12-01 15:02",
@@ -240,34 +277,36 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbENibDNXeUlkV0VtQzRyTlhieWhQUTJreklmT3dKYldaSjJrR2E1QlZ6b2RFTFB1UW9STHVubUhybllvR3p6SkxKdmpSVDhSVC1lbmRqMHhoSjlwVXl3YzFnV2xyaGl1TUxlM050ejhxTnoyMzkxWE1sT192NHFRZWZyQlc4ZU5Ta3U4ZWFna1BZOU5VYnBKeFBSdDBMa0hNTGpodGJGTkNEMGR2bjRyRENSelJPS0QwXzMyVUo1ZjVZUkFBUDNkRjJGMXFON2VXRmFV?oc=5"
    },
    {
-    "date": "2026-11-30 21:50",
-    "title": "미국 공공부채 40조 8,200억 달러 돌파, 하루 증가폭 520억 달러 넘어 - IndexBox",
-    "source": "구글뉴스:dollar index",
-    "topics": [],
-    "groups": [],
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUlJdUhWQWI2NTF1MmwtYlV5enJTUTBzc05aMzdjQXV6VDRmOXB0dUNRU0Z2U2xLZ0FLaHB0ckxfdzRqZmtmT1p3U0pwcEhkSHAzZEFLN19RWktmSEtfZXlzZDhFdEVhRVhBbzJLc01IXzNwdm1ZMjEtRTRUOGdMeWxHQnNMaTBZN0dTS1ZZUHFZSTYxMDZuUUNlYkt4QjRtZlU2UUhn?oc=5"
-   },
-   {
-    "date": "2026-12-01 22:20",
-    "title": "미국 공공부채 40조 9,000억 달러 돌파, 하루 만에 830억 달러 증가 - 뉴스 및 통계 - IndexBox",
-    "source": "구글뉴스:dollar index",
-    "topics": [],
-    "groups": [],
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNm01eFZSWlpMVUFVQXNkRlNlMWpxZFBtSHd6bmZlUFRJRXIxNkw2dlcxbDJKZlVPWF9kZ0Ria0VTTnoyWDJSd2lQWEg3YTRRZ0tuVUk0VVNfajJiV2h4bmp4cC16NXVlY2dmM1dBZVk0VlFNeVVJc0pwMmRicTZ2NFFFak9RWUg4ZXdUQlpLWmZYUGtHSzJlbnNleDFvX25mNFRuem1SbkNublVX?oc=5"
-   },
-   {
-    "date": "2026-12-02 06:30",
-    "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
+    "date": "2026-12-03 08:30",
+    "title": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
     "source": "OilPrice",
     "topics": [
-     "crude",
-     "oil price",
-     "barrel"
+     "natural gas"
     ],
     "groups": [
      "에너지"
     ],
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html"
+   },
+   {
+    "date": "2026-12-02 20:00",
+    "title": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
+    "source": "OilPrice",
+    "topics": [],
+    "groups": [],
+    "link": "https://oilprice.com/Energy/Energy-General/ExxonMobil-Unleashes-Its-Next-Wave-of-Oil-Production-Growth.html"
+   },
+   {
+    "date": "2026-12-02 19:00",
+    "title": "New Canadian Pipeline Would Export LNG from the Beaufort Sea",
+    "source": "OilPrice",
+    "topics": [
+     "natural gas"
+    ],
+    "groups": [
+     "에너지"
+    ],
+    "link": "https://oilprice.com/Energy/Natural-Gas/New-Canadian-Pipeline-Would-Export-LNG-from-the-Beaufort-Sea.html"
    },
    {
     "date": "2026-12-01 19:00",
@@ -298,32 +337,12 @@
     "link": "https://www.mining.com/eu-pushes-mmg-anglo-nickel-deal-deadline-to-jan-27/"
    },
    {
-    "date": "2026-12-02 11:24",
-    "title": "Oil extends rally as attacks on Gulf shipping mount",
+    "date": "2026-12-03 11:51",
+    "title": "Oil falls amid thin trading; Middle East tensions sustain supply concerns",
     "source": "Investing원자재",
     "topics": [],
     "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
-   },
-   {
-    "date": "2026-12-02 11:01",
-    "title": "Oil rises as tanker attacks threaten to disrupt Gulf crude exports",
-    "source": "Investing원자재",
-    "topics": [
-     "crude"
-    ],
-    "groups": [
-     "에너지"
-    ],
-    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172"
-   },
-   {
-    "date": "2026-12-01 22:08",
-    "title": "Oil jumps nearly 5% to kick off December as Trump says Iran deal not needed",
-    "source": "Investing원자재",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/oil-stabilizes-after-20-november-slide-as-supply-surplus-concerns-mount-5057131"
+    "link": "https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010"
    },
    {
     "date": "2026-12-01 08:27",
@@ -334,20 +353,12 @@
     "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
    },
    {
-    "date": "2026-12-02 11:31",
-    "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-    "source": "MarketWatch",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories"
-   },
-   {
-    "date": "2026-12-02 07:00",
-    "title": "US futures fall after Huang’s testimony in Washington",
+    "date": "2026-12-03 13:05",
+    "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
     "source": "FT마켓",
     "topics": [],
     "groups": [],
-    "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1"
+    "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1"
    },
    {
     "date": "2026-12-01 22:06",
@@ -358,15 +369,20 @@
     "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1"
    },
    {
-    "date": "2026-12-01 22:51",
-    "title": "AI주 반등·견조한 고용·제조업 지표에 미 증시 상승 - 뉴스 및 통계 - IndexBox",
-    "source": "구글뉴스:treasury yields",
-    "topics": [],
-    "groups": [],
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQemc4ZVAwY1NDT3JEZ1BtYktudDdDdDdHZXRvX1FCLWtVdGdlSlV1TzNHZ3FiNGE4bzlnemtfVDhGOWVwaEh6aDBfY19YNXFoYkxvRjJBNnZyb3JFdVpaOW1Qa0xrYU4zV2ZreHVrSFpEb2hyWXIxTjFXQnYwaDFSUE1QUGphVmpOVWVKVWNaenFwd2EzSXBHMVdkY2JWS1B5bk5UNk5KR1llVkZBVzlLUks0VUVGdFlwTEVwT0lmV1REM3E3SkQzel9nV0lzSFF3eHc?oc=5"
+    "date": "2026-11-30 11:03",
+    "title": "트럼프 팀, 이라크와 베네수엘라에 OPEC 탈퇴 검토 촉구. 엑슨과 체브론은 \"매우 강세인 원유 변동성\"에 직면 - TIKR.com",
+    "source": "구글뉴스:oil price OPEC",
+    "topics": [
+     "opec",
+     "원유"
+    ],
+    "groups": [
+     "에너지"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS2JNSFY2UWdzTmNvMEtUN2VsejhuZTh4azRod3Z3Z0lFV21rN3BjQjRCWnB6Zk9wT0I5RW9LVWRsOVY3TlcweFp5dGxMODBRb3prMzVTMWF5TDFONzU5bDA2Z05kQ3RXblpPODFZclpLWUFpX2ZoOFJoZFJEdlF0RUQ3UkM0NlpDX0RjcGt5M0dZX2s3VWozdnN6ZExNWjlWNE5sM3U0Wkl0bG5Sd1BlbXJPMzROdzZLSV9QNnJwNjF4clhVRjR3MlNwLUlkdXd3djNFTy1FOFVlSW8?oc=5"
    },
    {
-    "date": "2026-12-02 10:15",
+    "date": "2026-12-03 13:45",
     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
     "source": "MarketWatch",
     "topics": [
@@ -383,103 +399,100 @@
  "contract": "숫자만 제공한다. stance·direction 같은 판정은 넣지 않는다. 매크로 데스크 엔진이 자기 밴드로 판정해야 스코어보드가 자기 룰셋을 채점한다.",
  "factors": {
   "usRates": {
-   "value": 13.1,
+   "value": -5.2,
    "unit": "bp",
-   "fact": "미 10년물 5.054% (전일 4.923%)",
+   "fact": "미 10년물 5.024% (전일 5.076%)",
    "source": "Yahoo ^TNX",
-   "asof": "2026-12-02T20:49:46"
+   "asof": "2026-12-03T22:54:09"
   },
   "riskAppetite": {
-   "value": 0.36,
+   "value": 2.45,
    "unit": "pt",
-   "fact": "VIX 19.62 (전일 19.26)",
+   "fact": "VIX 20.83 (전일 18.38)",
    "source": "Yahoo ^VIX",
-   "asof": "2026-12-02T20:49:46"
+   "asof": "2026-12-03T22:54:09"
   },
   "dollar": {
-   "value": -0.01,
+   "value": 0.13,
    "unit": "%",
-   "fact": "달러인덱스 104.705 (전일 대비 -0.01%)",
+   "fact": "달러인덱스 104.98 (전일 대비 +0.13%)",
    "source": "Yahoo DX-Y.NYB",
-   "asof": "2026-12-02T20:49:46"
+   "asof": "2026-12-03T22:54:09"
   },
   "breadth": {
-   "value": 54.3,
+   "value": 56.1,
    "unit": "%",
-   "fact": "상승 2,711 / 하락 2,208 (54.3%)",
+   "fact": "상승 2,786 / 하락 2,110 (56.1%)",
    "source": "Nasdaq screener 전종목",
-   "asof": "2026-12-02T20:49:25"
-  },
-  "inventory": {
-   "value": -0.781,
-   "unit": "Mbbl",
-   "fact": "API Weekly Crude Oil Stock 실제 -1.191M / 예상 -0.410M → 서프라이즈 -0.78백만 배럴",
-   "source": "API 2026-12-02",
-   "asof": "2026-12-02T20:49:25"
+   "asof": "2026-12-03T22:53:46"
   },
   "rateDiff": {
-   "value": 9.5,
+   "value": -5.4,
    "unit": "bp",
-   "fact": "미 10년물 5.054% − 유로존 3.3454% = 171bp (전일 161bp)",
-   "source": "Yahoo ^TNX / ECB Data Portal YC B.U2.EUR SR_10Y 2026-12-01",
-   "asof": "2026-12-02T20:49:46"
+   "fact": "미 10년물 5.024% − 유로존 3.3478% = 168bp (전일 173bp)",
+   "source": "Yahoo ^TNX / ECB Data Portal YC B.U2.EUR SR_10Y 2026-12-02",
+   "asof": "2026-12-03T22:54:09"
   }
  },
  "levels": {
   "XAUUSD_FUT": {
-   "last": 3658.7,
-   "prevClose": 3627.699951171875,
+   "last": 3784.6,
+   "prevClose": 3679.5,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2026-12-02T20:49:46",
-   "note": "금 · 당일 +0.85% · 선물 Gold Feb 27"
+   "asof": "2026-12-03T22:54:09",
+   "note": "금 · 당일 +2.86% · 선물 Gold Feb 27"
   },
   "USOIL_FUT": {
-   "last": 87.5,
-   "prevClose": 86.41000366210938,
+   "last": 85.18,
+   "prevClose": 86.98999786376953,
    "contract": "Crude Oil Jan 27",
    "source": "Yahoo CL=F",
-   "asof": "2026-12-02T20:49:46",
-   "note": "WTI원유 · 당일 +1.26% · 선물 Crude Oil Jan 27"
+   "asof": "2026-12-03T22:54:09",
+   "note": "WTI원유 · 당일 -2.08% · 선물 Crude Oil Jan 27"
   },
   "EURUSD": {
-   "last": 1.0872,
-   "prevClose": 1.0882933139801025,
+   "last": 1.0818,
+   "prevClose": 1.0858471393585205,
    "contract": null,
    "source": "Yahoo EURUSD=X",
-   "asof": "2026-12-02T20:49:46",
-   "note": "유로달러 · 당일 -0.10%"
+   "asof": "2026-12-03T22:54:09",
+   "note": "유로달러 · 당일 -0.37%"
   },
   "NAS100": {
-   "last": 27323.5,
-   "prevClose": 27563.25,
+   "last": 27196.5,
+   "prevClose": 27415.0,
    "contract": "Nasdaq 100 Dec 26",
    "source": "Yahoo NQ=F",
-   "asof": "2026-12-02T20:49:46",
-   "note": "나스닥선물 · 당일 -0.87% · 선물 Nasdaq 100 Dec 26"
+   "asof": "2026-12-03T22:54:09",
+   "note": "나스닥선물 · 당일 -0.80% · 선물 Nasdaq 100 Dec 26"
   },
   "XAUUSD": {
-   "last": 3658.7,
-   "prevClose": 3627.699951171875,
+   "last": 3784.6,
+   "prevClose": 3679.5,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2026-12-02T20:49:46",
-   "note": "금 · 당일 +0.85% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2026-12-03T22:54:09",
+   "note": "금 · 당일 +2.86% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "XAUUSD_FUT"
   },
   "USOIL": {
-   "last": 87.5,
-   "prevClose": 86.41000366210938,
+   "last": 85.18,
+   "prevClose": 86.98999786376953,
    "contract": "Crude Oil Jan 27",
    "source": "Yahoo CL=F",
-   "asof": "2026-12-02T20:49:46",
-   "note": "WTI원유 · 당일 +1.26% · 선물 Crude Oil Jan 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2026-12-03T22:54:09",
+   "note": "WTI원유 · 당일 -2.08% · 선물 Crude Oil Jan 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "USOIL_FUT"
   }
  },
  "missing": [
+  {
+   "key": "inventory",
+   "reason": "이번 캘린더에 컨센서스 있는 원유 재고 발표 없음 (API 화요일·EIA 수요일 발표) — 해당 요일이 아니면 정상"
+  },
   {
    "key": "realYield",
    "reason": "FRED DFII10 접속 불가(PC·러너 모두 타임아웃) + 대체 소스 FMP는 확인했으나 API 키 없음 — 직접 확인 필요 (붙이는 법: notes/feed-missing.md)"
