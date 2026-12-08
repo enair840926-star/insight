@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "producer": "asset-insight",
- "generatedAt": "2026-12-08T09:49:34+09:00",
+ "generatedAt": "2026-12-09T07:39:43+09:00",
  "collectedAt": {
-  "macro": "2026-12-08T09:49:21",
+  "macro": "2026-12-09T07:39:22",
   "us": "2026-12-04T20:32:51"
  },
  "context": {
@@ -14,61 +14,45 @@
    "note": "재고 수준. inventory 팩터(서프라이즈)와 다른 값이다."
   },
   "goldSpot": {
-   "last": 3769.83,
+   "last": 3759.04,
    "source": "gold-api.com XAU",
-   "asof": "2026-12-08T00:49:24Z",
-   "vsFutures": 26.07,
+   "asof": "2026-12-08T22:39:25Z",
+   "vsFutures": 24.56,
    "note": "현물이다. levels.XAUUSD_FUT는 COMEX 선물이라 수준이 다르다. 격차는 같은 스냅샷 안에서만 비교하라 — 만기·롤오버로 흔들린다."
   },
   "fearGreed": {
-   "value": 32.0,
+   "value": 30.7,
    "rating": "fear",
-   "weekAgo": 30.0
+   "weekAgo": 32.5
   },
   "yieldCurve": [
    {
     "label": "10Y-2Y",
-    "spreadBp": 77.2,
+    "spreadBp": 75.7,
     "inverted": false
    },
    {
     "label": "30Y-10Y",
-    "spreadBp": 36.2,
+    "spreadBp": 36.3,
     "inverted": false
    }
   ],
   "news": [
    {
-    "date": "2026-12-07 02:03",
-    "title": "연준 금리 전망 재평가에 금값 3,750달러 부근으로 하락 - www.tmgm.com",
-    "source": "구글뉴스:gold price outlook",
+    "date": "2026-12-08 16:30",
+    "title": "Brent Breaks Below $90 as the 2027 Demand Outlook Darkens",
+    "source": "OilPrice",
     "topics": [
-     "연준",
-     "금값"
+     "rate hike",
+     "crude"
     ],
     "groups": [
-     "금속",
+     "에너지",
      "지수선물",
      "채권금리",
      "환율"
     ],
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS2JQMFo0ekZwRlJRbkdXZmo0bEtDd19MR3FwZ2dvdVd0WEV2TzFkZ3A5a2hnZXlvMFBnaTQzMU1vcGRvYnBTNVV5TUxJUXA4NEVIZzhLTzcxd3VRQW1zNFltdGNNNDRsQ0VYTlBOb1M1ay1DZ2ZTclg5MDl3dFNzdkEyZTNqY2loN1NDUHFCS1RWRnp4ZmFVOG9SaVhtVi16bWlaX05xTi1uZkpINHpVQlUxTmZkQVlCOVpsX2dISzBvamNpbVE?oc=5"
-   },
-   {
-    "date": "2026-12-07 06:57",
-    "title": "강달러 복귀·달러인덱스 10% 상승, AI 붐·매파 연준이 배경 - 공감신문",
-    "source": "구글뉴스:dollar index",
-    "topics": [
-     "연준",
-     "달러인덱스"
-    ],
-    "groups": [
-     "금속",
-     "지수선물",
-     "채권금리",
-     "환율"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UVXcxOTVsQUtwWEhiVEVyLWNWVFJqREtGOXBiX3p6SVNJTGEzWU5IQVBLbnhXUGZTdVBaWTNNUm5ZbzVOLUx5d3RMUnZndDhabjRuZmx2d3Q0OFJ5SlROcF9MWnBocmMz?oc=5"
+    "link": "https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html"
    },
    {
     "date": "2026-12-07 03:39",
@@ -87,17 +71,20 @@
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYm1WYXJKcjJGZm55bjRoZkluTkhfTmFxVjJWNEhqOF9CZjZzS29UaUIwckZsSkpaMWVKVnhtNEVOU2JKRF9SSm5nQTdCVm5jeFJ3TzZvaWpBZXdaaWZhaHpOR2RKTU9hZDM4Mno3RGVqVnR6S25qendUa0NTNVAtYjVReVJXci1GREZLZThxc0NtQUdzTGE4RDFSTnZRbnFCTzJhV3FxVGlSS21kdE8yOXVUSDlfTTZTcXZmdVN5S0hjY1d3bnJRVjVhcmVfbWRhUVBDcA?oc=5"
    },
    {
-    "date": "2026-12-07 14:30",
-    "title": "U.S. Diesel Prices Dip Below $5.50 for First Time Since August",
-    "source": "OilPrice",
+    "date": "2026-12-07 06:57",
+    "title": "강달러 복귀·달러인덱스 10% 상승, AI 붐·매파 연준이 배경 - 공감신문",
+    "source": "구글뉴스:dollar index",
     "topics": [
-     "oil price",
-     "refinery"
+     "연준",
+     "달러인덱스"
     ],
     "groups": [
-     "에너지"
+     "금속",
+     "지수선물",
+     "채권금리",
+     "환율"
     ],
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Diesel-Prices-Dip-Below-550-for-First-Time-Since-August.html"
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UVXcxOTVsQUtwWEhiVEVyLWNWVFJqREtGOXBiX3p6SVNJTGEzWU5IQVBLbnhXUGZTdVBaWTNNUm5ZbzVOLUx5d3RMUnZndDhabjRuZmx2d3Q0OFJ5SlROcF9MWnBocmMz?oc=5"
    },
    {
     "date": "2026-12-07 21:48",
@@ -114,17 +101,42 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00WVAtT1Y4c3dtaTc4ejIyOEpXclVYSWlOYWFjZGVveFc0U1ZiSnFYVTlreTBGZ210RWFpNXFIaWVzYUZ6bXAzMng0R0ZUMWdwTFFsT0lVRW5uR3JYY0ZZUHFaSS1ndGxXalpiOVdkZ0bSAXNBVV95cUxNM3N0eW83VFJVYmdyQ2lBUnlDaXBJVGtmRnlEZGlIZ2s3Z0d5aDRGTUFZM0lRZzRvamNNUndwaGVRMU1XaGVjcUNEZjdIOXJIcm9WWDRkX3BPb01xUVJkWTVESldtbURnRGVfTEFoT0lpSHBv?oc=5"
    },
    {
-    "date": "2026-12-06 12:00",
-    "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
-    "source": "FT마켓",
+    "date": "2026-12-08 20:03",
+    "title": "달러 인덱스, 연준 결정·미국 인플레이션 지표 발표 앞두고 104.60선 부근서 보합 - VT Markets",
+    "source": "구글뉴스:dollar index",
     "topics": [
-     "interest rate"
+     "연준",
+     "인플레"
     ],
     "groups": [
+     "금속",
+     "지수선물",
      "채권금리",
      "환율"
     ],
-    "link": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1"
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV25vSnExbndwRG1EQUpnQVNUUm9rUlhMOFJaQ2I3RmV5UmpyVlNfTEowcVZDZDFHZ0VMU3JLc1R3Wk52Uzg1bVVOSW5DaWt6N2x1b1QxMUlGRWVuSHdsRHJ1MHZsem50VzBBSE9pZ1NvejI0emplY3Z3S3VxTktZS0J4RU5WM0Nwa1VzU3B2WmwyWV9OTHcwNTcweE02Q2MtWkdLNFVFM1dGWUYyTGdsdXNRTy11UVVkc3VmSmtNV2U4V0pTREFBbU5hOThzWkRjdWI4?oc=5"
+   },
+   {
+    "date": "2026-12-08 22:06",
+    "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+    "source": "MarketWatch",
+    "topics": [
+     "federal reserve"
+    ],
+    "groups": [
+     "지수선물",
+     "채권금리",
+     "환율"
+    ],
+    "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories"
+   },
+   {
+    "date": "2026-12-08 21:21",
+    "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+    "source": "FT마켓",
+    "topics": [],
+    "groups": [],
+    "link": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1"
    },
    {
     "date": "2026-12-06 00:55",
@@ -141,24 +153,97 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaDh6NFU3dG5VYjROSXpoVzgyVlZTUHJjNTFGYnIwdFlRZy1iSWR6aVFyTGpyUGxKNmZyZWt0Q1ZtdW5BTVlNYUtYN1lfRmZ1V2FYdXI3czlXeXN2cER4MkpOQTBWaEY3c3kzV3Z6cXl6ajRIY05MV1NMNXU0cVktSWt5eWdYMldueTBuVVkyeG5jZUpsSWxRbHRBMTdXTTNWRi1v?oc=5"
    },
    {
-    "date": "2026-12-07 18:27",
-    "title": "Euronext wheat drops to one-week low after Pakistan purchase",
-    "source": "Investing원자재",
+    "date": "2026-12-08 07:32",
+    "title": "Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed’s policy - tmgm.com",
+    "source": "구글뉴스:federal reserve rate decision",
     "topics": [
-     "wheat"
+     "silver price"
     ],
     "groups": [
-     "농산물"
+     "금속"
     ],
-    "link": "https://www.investing.com/news/commodities-news/euronext-wheat-drops-to-oneweek-low-after-pakistan-purchase-93CH-5071583"
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaUI1RlI0LUlOb2otN1lDWUU1NGRaTWNNaFdmNUpfVG1vNFVoRFFsbjNkd3FfQm9WMFRTTF82MDN6RjhtQnRSeHcwQU1Wa0dPdERQY09TUVZZZVFWU3pCMW1SMWl2SlhORXZlQlRtRkZkNDMtOWxLRmJUeHNXZUF1YzdFMTl0d2hycGJZWUpzaEhUVEptV1dDYUtGWEVjaXQ1RU9GMVNCbzJCVlRZRjg0QS1JTzdMRGpNVnRZelpCbmlOaDEwdjVDVDZCSUFFRnk0ZS02N2hhdU10Zw?oc=5"
    },
    {
-    "date": "2026-12-07 15:30",
-    "title": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea",
+    "date": "2026-12-08 07:52",
+    "title": "미 달러화 지수, 연준 금리 인상 예상 속 104.50 부근에서 보합세 유지 - www.tmgm.com",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "연준"
+    ],
+    "groups": [
+     "지수선물",
+     "채권금리",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX3FvejJMb2NuMElQX2xvdmZ5ci1JUy1EeDhURmkxVDFZRlliNE5qcV9pQ0tzRkx4VEMxMW1PM1NjUi1MYlQxZ21zU2RqTU0tR0M2NG1FLUhjSzBSdnNiQVhyQjl0WDlJTWhsS2U2REJPOE1jaEgzcENjOGhrd3VmT3c2ZFEwZDlGU21oWGFNZ1NZY0tCajhuU0tiTGcxTkF3SVJNX3JSYzlBd1ZETm1TdDBOYlJpSXZYeWZiQUVSOG1kQUY1ZzdUVTVIVUpGMS1oYmhyZFNtVXFyMlhjbFhVRW13?oc=5"
+   },
+   {
+    "date": "2026-12-08 03:15",
+    "title": "미 달러화 지수(DXY), 연준에 이목 쏠린 가운데 104.70~104.75 부근에서 매수세 주춤한 듯 - www.tmgm.com",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "연준"
+    ],
+    "groups": [
+     "지수선물",
+     "채권금리",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcU1yUHZEV1Y5Y3BvTEM3VXl3YXBGUDQtXzZhaGlWTFZXcHdYSzlNZWIzSmx4YkpPalliMnlJQlAzVDhRbHJDU2dUUzFTU0hDV2h2UmgyaHhoTUhtQlFPSVhYSmcwUUx5Mm5VcmtpSzBrc3pBd3RhaWZKeWJwT2dwTGpCX3lIMW5yS1dKNEFTTjEtY2xaUi1UVjNtcTdmbk1heUk0YlhHRG4tcmJueU5felV6dmRPSDMwTDcxUEM1Y3hSbVBXRS1SVlVmMXBHSDN1Vzc4ckZFdmh4N3JySHFZ?oc=5"
+   },
+   {
+    "date": "2026-12-08 11:19",
+    "title": "Gold consolidates below $3,800 amid pre-Fed caution, US Dollar rebound - tmgm.com",
+    "source": "구글뉴스:federal reserve rate decision",
+    "topics": [],
+    "groups": [],
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbk9uQ0dWTktwbjZuMElfQmZlMjltZzlvT3Ywbzd3RzV6WVBMWWdGaWJqXzBUOWVFeS1VMFNPd18wYVpHRy0xbjM2S1gtdm13dFZsM29QUHZjUXZzTENlSndIZVFEa3FfV3Vta3MwY2tBWUdkeGRNemlEWHhsdUstWkhvMWR2NHo0N3BHNE01WDdMbjRlVlk3MFdpdnM0YVBKb0dTU0d6YVZiUTBrOTJMUHlaUm1qNjZwUzRCZWhNSzVJNzBNallOQ0ZNU2xCQ3M?oc=5"
+   },
+   {
+    "date": "2026-12-08 21:00",
+    "title": "Electrified Homes Could Cut Energy Bills by up to 76%, Study Finds",
+    "source": "OilPrice",
+    "topics": [
+     "inflation"
+    ],
+    "groups": [
+     "금속",
+     "채권금리"
+    ],
+    "link": "https://oilprice.com/Energy/Energy-General/Electrified-Homes-Could-Cut-Energy-Bills-by-up-to-76-Study-Finds.html"
+   },
+   {
+    "date": "2026-12-08 18:30",
+    "title": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
     "source": "OilPrice",
     "topics": [],
     "groups": [],
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Vestas-Shares-Plunge-15-as-Another-V236-Blade-Breaks-at-Sea.html"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/India-Eases-Chinese-Tanker-Ban-as-Shipping-Costs-Soar.html"
+   },
+   {
+    "date": "2026-12-08 11:03",
+    "title": "Glencore anchors copper growth in $13.5 billion Argentina bet",
+    "source": "Mining.com",
+    "topics": [
+     "copper"
+    ],
+    "groups": [
+     "금속"
+    ],
+    "link": "https://www.mining.com/glencore-anchors-copper-growth-in-13-5-billion-argentina-bet/"
+   },
+   {
+    "date": "2026-12-08 08:51",
+    "title": "Albemarle pulls plug on Kemerton lithium refinery restart",
+    "source": "Mining.com",
+    "topics": [
+     "refinery"
+    ],
+    "groups": [
+     "에너지"
+    ],
+    "link": "https://www.mining.com/albemarle-pulls-plug-on-kemerton-lithium-refinery-restart/"
    },
    {
     "date": "2026-12-07 08:38",
@@ -173,20 +258,84 @@
     "link": "https://www.mining.com/glencore-trims-copper-outlook-but-eyes-output-rebound/"
    },
    {
-    "date": "2026-12-08 00:38",
-    "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-    "source": "MarketWatch",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories"
+    "date": "2026-12-08 20:06",
+    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
+    "source": "Investing원자재",
+    "topics": [
+     "copper"
+    ],
+    "groups": [
+     "금속"
+    ],
+    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518"
    },
    {
-    "date": "2026-12-07 21:30",
-    "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+    "date": "2026-12-08 11:59",
+    "title": "European gas surges after Hormuz mines and LNG tanker strike",
+    "source": "Investing원자재",
+    "topics": [],
+    "groups": [],
+    "link": "https://www.investing.com/news/commodities-news/european-gas-surges-after-hormuz-mines-and-lng-tanker-strike-5073094"
+   },
+   {
+    "date": "2026-12-08 14:32",
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "source": "CNBC마켓",
+    "topics": [
+     "inflation"
+    ],
+    "groups": [
+     "금속",
+     "채권금리"
+    ],
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+   },
+   {
+    "date": "2026-12-08 22:26",
+    "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
     "source": "MarketWatch",
     "topics": [],
     "groups": [],
-    "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories"
+    "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories"
+   },
+   {
+    "date": "2026-12-08 21:56",
+    "title": "Has inflation peaked? This bond giant says yes.",
+    "source": "MarketWatch",
+    "topics": [
+     "inflation"
+    ],
+    "groups": [
+     "금속",
+     "채권금리"
+    ],
+    "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories"
+   },
+   {
+    "date": "2026-12-08 21:41",
+    "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+    "source": "FT마켓",
+    "topics": [
+     "inflation"
+    ],
+    "groups": [
+     "금속",
+     "채권금리"
+    ],
+    "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1"
+   },
+   {
+    "date": "2026-12-08 05:00",
+    "title": "Investment-grade inflation",
+    "source": "FT마켓",
+    "topics": [
+     "inflation"
+    ],
+    "groups": [
+     "금속",
+     "채권금리"
+    ],
+    "link": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1"
    },
    {
     "date": "2026-12-07 21:34",
@@ -195,56 +344,6 @@
     "topics": [],
     "groups": [],
     "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
-   },
-   {
-    "date": "2026-12-07 16:20",
-    "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
-    "source": "FT마켓",
-    "topics": [
-     "inflation"
-    ],
-    "groups": [
-     "금속",
-     "채권금리"
-    ],
-    "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1"
-   },
-   {
-    "date": "2026-12-07 12:51",
-    "title": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
-    "source": "FT마켓",
-    "topics": [
-     "treasury yield"
-    ],
-    "groups": [
-     "채권금리"
-    ],
-    "link": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1"
-   },
-   {
-    "date": "2026-12-07 05:00",
-    "title": "The bond yield that rules the world",
-    "source": "FT마켓",
-    "topics": [
-     "bond yield"
-    ],
-    "groups": [
-     "채권금리"
-    ],
-    "link": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1"
-   },
-   {
-    "date": "2026-12-07 04:30",
-    "title": "How much will food contribute to higher inflation in 2027?",
-    "source": "FT마켓",
-    "topics": [
-     "inflation"
-    ],
-    "groups": [
-     "금속",
-     "채권금리"
-    ],
-    "link": "https://www.ft.com/content/4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b"
    },
    {
     "date": "2026-12-06 09:26",
@@ -259,138 +358,48 @@
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTG5SMkZaendSV2hLWEUxS3psXzJxV3YydkxBVHB4dnZ1dnZabzl3a3dzNnQ0N0p3NFpOMjkwYVpSa2E1Yy10WFl0djNxTkVvdG9BWDA0Z0d1VHFrMVMxT2dJbHdoNV94bWV4WUFGYjBPa1dMcTQ3dllTYzFBeWJsMXRaVk5LOVQ1YXpvU3pqYTN6dw?oc=5"
    },
    {
-    "date": "2026-12-08 00:00",
-    "title": "Qatar LNG Squeeze to Extend into 2029",
-    "source": "OilPrice",
-    "topics": [
-     "natural gas"
-    ],
-    "groups": [
-     "에너지"
-    ],
-    "link": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html"
-   },
-   {
-    "date": "2026-12-07 19:00",
-    "title": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
-    "source": "OilPrice",
-    "topics": [
-     "natural gas"
-    ],
-    "groups": [
-     "에너지"
-    ],
-    "link": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html"
-   },
-   {
-    "date": "2026-12-07 17:00",
-    "title": "Why a Weaker OPEC Could Be Bad News for American Oil Producers",
-    "source": "OilPrice",
-    "topics": [
-     "opec",
-     "crude",
-     "oil price"
-    ],
-    "groups": [
-     "에너지"
-    ],
-    "link": "https://oilprice.com/Energy/Energy-General/Why-a-Weaker-OPEC-Could-Be-Bad-News-for-American-Oil-Producers.html"
-   },
-   {
-    "date": "2026-12-07 15:00",
-    "title": "CIA Warns Ukraine War Will Drag On Through Winter",
-    "source": "OilPrice",
-    "topics": [],
-    "groups": [],
-    "link": "https://oilprice.com/Geopolitics/Europe/CIA-Warns-Ukraine-War-Will-Drag-On-Through-Winter.html"
-   },
-   {
-    "date": "2026-12-07 20:50",
-    "title": "Eldorado Gold starts copper concentrate shipments from Skouries mine to Aurubis smelter",
-    "source": "Mining.com",
-    "topics": [
-     "copper"
-    ],
-    "groups": [
-     "금속"
-    ],
-    "link": "https://www.mining.com/eldorado-gold-starts-copper-concentrate-shipments-from-skouries-mine-to-aurubis-smelter/"
-   },
-   {
-    "date": "2026-12-07 10:04",
-    "title": "Latin Metals lands $42.6 million Peru copper deal with Minsur",
-    "source": "Mining.com",
-    "topics": [
-     "copper"
-    ],
-    "groups": [
-     "금속"
-    ],
-    "link": "https://www.mining.com/latin-metals-lands-42-6-million-peru-copper-deal-with-minsur/"
-   },
-   {
-    "date": "2026-12-05 00:08",
-    "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
-    "source": "Mining.com",
-    "topics": [
-     "copper"
-    ],
-    "groups": [
-     "금속"
-    ],
-    "link": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/"
-   },
-   {
-    "date": "2026-12-07 22:06",
-    "title": "Oil grades rise as Middle East shipping attacks spread",
-    "source": "Investing원자재",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/oil-grades-rise-as-middle-east-shipping-attacks-spread-93CH-5071995"
-   },
-   {
-    "date": "2026-12-07 21:47",
-    "title": "Gold prices retreat as investors weigh Fed tightening outlook",
+    "date": "2026-12-08 11:00",
+    "title": "In southern Brazil, farmers are caught in debt trap as super El Niño threatens crops",
     "source": "Investing원자재",
     "topics": [
-     "gold price"
+     "crop"
     ],
     "groups": [
-     "금속"
+     "농산물"
     ],
-    "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815"
+    "link": "https://www.investing.com/news/commodities-news/in-southern-brazil-farmers-are-caught-in-debt-trap-as-super-el-nino-threatens-crops-5072962"
    },
    {
-    "date": "2026-12-07 21:44",
-    "title": "Oil prices reverse gains, fall more than 2% as supply concerns persist",
-    "source": "Investing원자재",
-    "topics": [
-     "oil price"
-    ],
-    "groups": [
-     "에너지"
-    ],
-    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814"
-   },
-   {
-    "date": "2026-12-07 18:42",
-    "title": "NW European gasoline margins rise above $8 as crude falls",
-    "source": "Investing원자재",
+    "date": "2026-12-08 15:30",
+    "title": "Russia Earned $525 Million from Fuel Sales in Europe Even After 2026 Ban",
+    "source": "OilPrice",
     "topics": [
      "crude"
     ],
     "groups": [
      "에너지"
     ],
-    "link": "https://www.investing.com/news/commodities-news/nw-european-gasoline-margins-rise-above-8-as-crude-falls-93CH-5071602"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Earned-525-Million-from-Fuel-Sales-in-Europe-Even-After-2026-Ban.html"
    },
    {
-    "date": "2026-12-07 21:20",
-    "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-    "source": "MarketWatch",
+    "date": "2026-12-08 14:30",
+    "title": "UAE’s Alterra Bets on AI Power Demand with $1.6 Billion Climate Fund",
+    "source": "OilPrice",
     "topics": [],
     "groups": [],
-    "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Alterra-Bets-on-AI-Power-Demand-with-16-Billion-Climate-Fund.html"
+   },
+   {
+    "date": "2026-12-08 18:46",
+    "title": "Glencore commits $282 million to Quebec’s Horne smelter",
+    "source": "Mining.com",
+    "topics": [
+     "copper"
+    ],
+    "groups": [
+     "금속"
+    ],
+    "link": "https://www.mining.com/glencore-commits-282-million-to-quebecs-horne-smelter/"
    }
   ],
   "newsNote": "서수형 팩터(fedPolicy·safeHaven·opec·geopolitics·ecbPolicy 등) 판단용 원재료다. 400여 건에서 추린 것이며 호재·악재 판정은 붙이지 않았다 — 읽고 판단하는 것은 매크로 데스크 몫이다."
@@ -398,25 +407,25 @@
  "contract": "숫자만 제공한다. stance·direction 같은 판정은 넣지 않는다. 매크로 데스크 엔진이 자기 밴드로 판정해야 스코어보드가 자기 룰셋을 채점한다.",
  "factors": {
   "usRates": {
-   "value": -1.8,
+   "value": -0.0,
    "unit": "bp",
-   "fact": "미 10년물 5.004% (전일 5.022%)",
+   "fact": "미 10년물 5.004% (전일 5.004%)",
    "source": "Yahoo ^TNX",
-   "asof": "2026-12-08T09:49:21"
+   "asof": "2026-12-09T07:39:22"
   },
   "riskAppetite": {
-   "value": 1.59,
+   "value": -1.43,
    "unit": "pt",
-   "fact": "VIX 23.26 (전일 21.67)",
+   "fact": "VIX 21.83 (전일 23.26)",
    "source": "Yahoo ^VIX",
-   "asof": "2026-12-08T09:49:21"
+   "asof": "2026-12-09T07:39:22"
   },
   "dollar": {
-   "value": -0.21,
+   "value": 0.08,
    "unit": "%",
-   "fact": "달러인덱스 104.675 (전일 대비 -0.21%)",
+   "fact": "달러인덱스 104.727 (전일 대비 +0.08%)",
    "source": "Yahoo DX-Y.NYB",
-   "asof": "2026-12-08T09:49:21"
+   "asof": "2026-12-09T07:39:22"
   },
   "breadth": {
    "value": 47.9,
@@ -424,58 +433,65 @@
    "fact": "상승 2,381 / 하락 2,519 (47.9%)",
    "source": "Nasdaq screener 전종목",
    "asof": "2026-12-04T20:32:51"
+  },
+  "rateDiff": {
+   "value": 0.9,
+   "unit": "bp",
+   "fact": "미 10년물 5.004% − 유로존 3.2559% = 175bp (전일 174bp)",
+   "source": "Yahoo ^TNX / ECB Data Portal YC B.U2.EUR SR_10Y 2026-12-07",
+   "asof": "2026-12-09T07:39:22"
   }
  },
  "levels": {
   "XAUUSD_FUT": {
-   "last": 3795.9,
-   "prevClose": 3783.300048828125,
+   "last": 3783.6,
+   "prevClose": 3784.800048828125,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2026-12-08T09:49:21",
-   "note": "금 · 당일 +0.33% · 선물 Gold Feb 27"
+   "asof": "2026-12-09T07:39:22",
+   "note": "금 · 당일 -0.03% · 선물 Gold Feb 27"
   },
   "USOIL_FUT": {
-   "last": 81.16,
-   "prevClose": 83.1500015258789,
+   "last": 82.28,
+   "prevClose": 81.58999633789062,
    "contract": "Crude Oil Jan 27",
    "source": "Yahoo CL=F",
-   "asof": "2026-12-08T09:49:21",
-   "note": "WTI원유 · 당일 -2.39% · 선물 Crude Oil Jan 27"
+   "asof": "2026-12-09T07:39:22",
+   "note": "WTI원유 · 당일 +0.85% · 선물 Crude Oil Jan 27"
   },
   "EURUSD": {
-   "last": 1.0873,
+   "last": 1.0867,
    "prevClose": 1.0821573734283447,
    "contract": null,
    "source": "Yahoo EURUSD=X",
-   "asof": "2026-12-08T09:49:21",
-   "note": "유로달러 · 당일 +0.48%"
+   "asof": "2026-12-09T07:39:22",
+   "note": "유로달러 · 당일 +0.42%"
   },
   "NAS100": {
-   "last": 26510.25,
-   "prevClose": 26937.75,
+   "last": 26685.25,
+   "prevClose": 26490.75,
    "contract": "Nasdaq 100 Dec 26",
    "source": "Yahoo NQ=F",
-   "asof": "2026-12-08T09:49:21",
-   "note": "나스닥선물 · 당일 -1.59% · 선물 Nasdaq 100 Dec 26"
+   "asof": "2026-12-09T07:39:22",
+   "note": "나스닥선물 · 당일 +0.73% · 선물 Nasdaq 100 Dec 26"
   },
   "XAUUSD": {
-   "last": 3795.9,
-   "prevClose": 3783.300048828125,
+   "last": 3783.6,
+   "prevClose": 3784.800048828125,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2026-12-08T09:49:21",
-   "note": "금 · 당일 +0.33% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2026-12-09T07:39:22",
+   "note": "금 · 당일 -0.03% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "XAUUSD_FUT"
   },
   "USOIL": {
-   "last": 81.16,
-   "prevClose": 83.1500015258789,
+   "last": 82.28,
+   "prevClose": 81.58999633789062,
    "contract": "Crude Oil Jan 27",
    "source": "Yahoo CL=F",
-   "asof": "2026-12-08T09:49:21",
-   "note": "WTI원유 · 당일 -2.39% · 선물 Crude Oil Jan 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2026-12-09T07:39:22",
+   "note": "WTI원유 · 당일 +0.85% · 선물 Crude Oil Jan 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "USOIL_FUT"
   }
@@ -492,10 +508,6 @@
   {
    "key": "inflation",
    "reason": "FRED T10YIE 접속 불가(PC·러너 모두 타임아웃) + 대체 소스 FMP는 확인했으나 API 키 없음 — 직접 확인 필요 (붙이는 법: notes/feed-missing.md)"
-  },
-  {
-   "key": "rateDiff",
-   "reason": "유로존 10년물 조회 실패 — 직접 확인 필요"
   }
  ],
  "notices": [
