@@ -1,0 +1,562 @@
+# 미국 증시 데이터 스냅샷 (2026-12-16T00:28:33)
+
+## 지수
+- S&P500: 6,964.86 (-0.28%), 20일 -6.09%, 52주위치 42.4
+- 나스닥: 23,353.80 (+0.19%), 20일 -4.72%, 52주위치 37.9
+- 다우: 48,162.32 (-0.70%), 20일 -6.68%, 52주위치 32.1
+- 러셀2000: 2,614.84 (-0.22%), 20일 -4.67%, 52주위치 31.6
+- 필라델피아반도체: 8,958.66 (+0.82%), 20일 -6.78%, 52주위치 28.6
+- VIX: 25.20 (+2.40%), 20일 -1.02%, 52주위치 44.4
+
+## 시장 폭
+- 상승 1,699 / 하락 3,196 / 보합 68 (상승비율 34.2%, 집계 4,963개)
+- 시총가중 등락률 -0.96%  ← 지수와 상승비율이 어긋나면 대형주 편중이라는 뜻이다
+
+### 섹터별 (시총가중 등락률)
+- Utilities: +0.71%, 상승비율 64.4%, 거래대금 $20.8B (90개)
+- Telecommunications: +0.41%, 상승비율 47.7%, 거래대금 $13.1B (44개)
+- 기타: +0.08%, 상승비율 35.7%, 거래대금 $2.7B (14개)
+- Consumer Staples: +0.08%, 상승비율 43.1%, 거래대금 $12.4B (65개)
+- Industrials: +0.05%, 상승비율 25.1%, 거래대금 $67.2B (307개)
+- Real Estate: -0.09%, 상승비율 57.8%, 거래대금 $11.0B (109개)
+- Health Care: -0.53%, 상승비율 48.1%, 거래대금 $57.9B (320개)
+- Consumer Discretionary: -0.79%, 상승비율 22.0%, 거래대금 $94.5B (464개)
+- Energy: -0.85%, 상승비율 27.8%, 거래대금 $19.8B (90개)
+- Finance: -1.49%, 상승비율 20.8%, 거래대금 $58.2B (400개)
+- Technology: -1.49%, 상승비율 28.8%, 거래대금 $293.5B (312개)
+- Miscellaneous: -1.87%, 상승비율 26.7%, 거래대금 $0.8B (15개)
+- Basic Materials: -2.99%, 상승비율 21.3%, 거래대금 $8.4B (61개)
+
+## 선별 종목 30개
+전종목 7,322개에서 파생증권 1,855개·시총미상 504개를 제외한 4,963개 중에서 골랐다.
+선별 사유: 관심종목(항상 포함) / 거래대금상위 / 급등 / 급락 / 섹터대표
+**사유를 보고 판단하라** — '급등'으로 뽑힌 종목과 '거래대금상위'로
+뽑힌 종목은 의미가 다르다. 전자는 이벤트, 후자는 자금 집중이다.
+
+**프리마켓 값에는 거래량이 없다.** 야후가 프리마켓 5분봉에 거래량을
+채우지 않아(실측: 55개 봉 전부 0) 그 등락이 실제 수급인지 얇은 호가에
+한 번 튄 것인지 구분할 수가 없다. 대신 **체결된 5분 구간 수**를 함께
+냈다 — 같은 시간인데 55개인 종목이 있고 20개인 종목이 있다. 구간이
+적으면 띄엄띄엄 거래된 것이므로 그 등락률을 얇게 읽어라. 이 값은
+'오늘의 픽' 점수에 들어가 있지 않다.
+
+### SKYD — Skydance Corporation
+- 사유: 관심종목, 급등 | 섹터: Industrials | 업종: Broadcasting
+- 주가 $7.73 (+9.49%), 시총 $39B, 거래대금 $0.30B
+- 프리마켓 -3.21% (직전 정규장 종가 대비, 체결 구간 27개)
+- 추세: 5일 +22.01%, 20일 +13.00%, 20일선대비 +19.18%, 60일선대비 +0.88%
+- 위치: 52주위치 22.5, 52주고점 대비 -43.6%, 거래량 20일평균의 0.4배, 20일 변동성 3.31%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 +150.0%, Jun 2026 +20.0%, Mar 2026 +53.3%, Dec 2025 -500.0%)
+- 밸류: PER 10.4배 (후행 12개월 EPS $0.74)
+
+### NVDA — NVIDIA Corporation
+- 사유: 관심종목, 거래대금상위 | 섹터: Technology | 업종: Semiconductors
+- 주가 $123.55 (-3.12%), 시총 $2.97T, 거래대금 $26.36B
+- 프리마켓 +1.72% (직전 정규장 종가 대비, 체결 구간 66개)
+- 추세: 5일 -6.65%, 20일 -22.36%, 20일선대비 -14.63%, 60일선대비 -35.67%
+- 위치: 52주위치 1.2, 52주고점 대비 -50.2%, 거래량 20일평균의 0.26배, 20일 변동성 8.38%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Oct 2026 +8.5%, Jul 2026 +6.2%, Apr 2026 +10.0%, Jan 2026 +8.3%)
+- 밸류: PER 14.8배 (후행 12개월 EPS $8.34)
+
+### TSLA — Tesla Inc.
+- 사유: 관심종목, 거래대금상위 | 섹터: Industrials | 업종: Auto Manufacturing
+- 주가 $362.43 (+3.80%), 시총 $1.43T, 거래대금 $16.00B
+- 프리마켓 +1.41% (직전 정규장 종가 대비, 체결 구간 66개)
+- 추세: 5일 +1.58%, 20일 -2.44%, 20일선대비 -3.07%, 60일선대비 -2.35%
+- 위치: 52주위치 36.3, 52주고점 대비 -25.7%, 거래량 20일평균의 0.37배, 20일 변동성 4.48%
+- 실적 서프라이즈: 최근 4분기 중 0번 컨센서스 상회 (Sep 2026 -9.1%, Jun 2026 -87.5%, Mar 2026 -14.3%, Dec 2025 -8.8%)
+- 밸류: PER 496.5배 (후행 12개월 EPS $0.73)
+
+### META — Meta Platforms Inc.
+- 사유: 관심종목, 거래대금상위 | 섹터: Technology | 업종: Computer Software: Programming Data Processing
+- 주가 $659.07 (-4.04%), 시총 $1.68T, 거래대금 $10.80B
+- 프리마켓 +0.99% (직전 정규장 종가 대비, 체결 구간 58개)
+- 추세: 5일 +1.17%, 20일 +6.69%, 20일선대비 +5.87%, 60일선대비 +0.33%
+- 위치: 52주위치 57.1, 52주고점 대비 -14.3%, 거래량 20일평균의 0.23배, 20일 변동성 3.15%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 +13.5%, Jun 2026 -13.0%, Mar 2026 +8.9%, Dec 2025 +8.2%)
+- 밸류: PER 22.1배 (후행 12개월 EPS $29.77)
+
+### MSFT — Microsoft Corporation
+- 사유: 관심종목, 거래대금상위 | 섹터: Technology | 업종: Computer Software: Prepackaged Software
+- 주가 $428.18 (-2.67%), 시총 $3.18T, 거래대금 $11.62B
+- 프리마켓 +0.87% (직전 정규장 종가 대비, 체결 구간 62개)
+- 추세: 5일 -9.77%, 20일 -16.93%, 20일선대비 -9.01%, 60일선대비 -15.26%
+- 위치: 52주위치 38.6, 52주고점 대비 -23.0%, 거래량 20일평균의 0.19배, 20일 변동성 2.07%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Sep 2026 +3.8%, Jun 2026 +12.6%, Mar 2026 +4.9%, Dec 2025 +6.7%)
+- 밸류: PER 23.7배 (후행 12개월 EPS $18.04)
+
+### AAPL — Apple Inc.
+- 사유: 관심종목, 거래대금상위 | 섹터: Technology | 업종: Computer Manufacturing
+- 주가 $332.63 (-1.78%), 시총 $4.83T, 거래대금 $15.57B
+- 프리마켓 +0.93% (직전 정규장 종가 대비, 체결 구간 64개)
+- 추세: 5일 -7.01%, 20일 -6.67%, 20일선대비 -5.39%, 60일선대비 -4.32%
+- 위치: 52주위치 73.1, 52주고점 대비 -8.8%, 거래량 20일평균의 0.19배, 20일 변동성 1.22%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Sep 2026 +3.5%, Jun 2026 +1.6%, Mar 2026 +4.7%, Dec 2025 +7.2%)
+- 밸류: PER 37.8배 (후행 12개월 EPS $8.81)
+
+### AVGO — Broadcom Inc.
+- 사유: 관심종목, 거래대금상위 | 섹터: Technology | 업종: Semiconductors
+- 주가 $348.11 (-0.77%), 시총 $1.66T, 거래대금 $12.70B
+- 프리마켓 +0.07% (직전 정규장 종가 대비, 체결 구간 64개)
+- 추세: 5일 +12.71%, 20일 +5.49%, 20일선대비 +7.32%, 60일선대비 +4.20%
+- 위치: 52주위치 34.0, 52주고점 대비 -28.9%, 거래량 20일평균의 0.18배, 20일 변동성 4.49%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Oct 2026 +4.3%, Jul 2026 +7.1%, Apr 2026 +7.4%, Jan 2026 +5.4%)
+- 밸류: PER 33.0배 (후행 12개월 EPS $10.56)
+
+### GOOGL — Alphabet Inc.
+- 사유: 관심종목, 거래대금상위 | 섹터: Technology | 업종: Computer Software: Programming Data Processing
+- 주가 $266.60 (-0.84%), 시총 $3.28T, 거래대금 $8.94B
+- 프리마켓 +0.77% (직전 정규장 종가 대비, 체결 구간 64개)
+- 추세: 5일 -6.28%, 20일 -6.00%, 20일선대비 -4.80%, 60일선대비 -13.64%
+- 위치: 52주위치 3.2, 52주고점 대비 -34.7%, 거래량 20일평균의 0.12배, 20일 변동성 2.77%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 -27.9%, Jun 2026 +216.3%, Mar 2026 +93.6%, Dec 2025 +9.7%)
+- 밸류: PER 13.9배 (후행 12개월 EPS $19.16)
+
+### AMZN — Amazon.com Inc.
+- 사유: 관심종목, 거래대금상위 | 섹터: Consumer Discretionary | 업종: Catalog/Specialty Distribution
+- 주가 $253.27 (+0.35%), 시총 $2.74T, 거래대금 $9.73B
+- 프리마켓 +1.00% (직전 정규장 종가 대비, 체결 구간 60개)
+- 추세: 5일 -1.57%, 20일 -0.93%, 20일선대비 -0.18%, 60일선대비 -0.04%
+- 위치: 52주위치 65.1, 52주고점 대비 -11.1%, 거래량 20일평균의 0.18배, 20일 변동성 2.34%
+- 실적 서프라이즈: 최근 4분기 중 1번 컨센서스 상회 (Sep 2026 -6.0%, Jun 2026 +2.7%, Mar 2026 -2.5%, Dec 2025 -1.5%)
+- 밸류: PER 34.8배 (후행 12개월 EPS $7.28)
+
+### FMX — Fomento Economico Mexicano S.A.B. de C.V.
+- 사유: 관심종목 | 섹터: Consumer Staples | 업종: Beverages (Production/Distribution)
+- 주가 $118.99 (-0.64%), 시총 $41B, 거래대금 $0.05B
+- 프리마켓 -1.97% (직전 정규장 종가 대비, 체결 구간 9개)
+- 추세: 5일 -5.15%, 20일 -8.17%, 20일선대비 -4.23%, 60일선대비 -3.31%
+- 위치: 52주위치 51.2, 52주고점 대비 -14.8%, 거래량 20일평균의 0.11배, 20일 변동성 1.63%
+- 실적 서프라이즈: 최근 4분기 중 2번 컨센서스 상회 (Sep 2026 -6.8%, Jun 2026 +13.4%, Mar 2026 +41.5%, Dec 2025 -38.7%)
+- 밸류: PER 30.7배 (후행 12개월 EPS $3.87)
+
+### ORKA — Oruka Therapeutics Inc.
+- 사유: 급등, 섹터대표:Health Care | 섹터: Health Care | 업종: Biotechnology: In Vitro & In Vivo Diagnostic Substances
+- 주가 $109.38 (+16.27%), 시총 $7B, 거래대금 $0.65B
+- 프리마켓 +0.59% (직전 정규장 종가 대비, 체결 구간 6개)
+- 추세: 5일 +15.89%, 20일 +11.62%, 20일선대비 +9.00%, 60일선대비 +18.99%
+- 위치: 52주위치 91.5, 52주고점 대비 -6.7%, 거래량 20일평균의 0.28배, 20일 변동성 4.47%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 +7.3%, Jun 2026 -12.2%, Mar 2026 +7.7%, Dec 2025 +26.2%)
+- 밸류: 후행 12개월 EPS $-2.11 — 적자라 PER 없음
+
+### MAAS — Maase Inc.
+- 사유: 급등, 섹터대표:Finance | 섹터: Finance | 업종: Investment Managers
+- 주가 $17.13 (+12.92%), 시총 $8B, 거래대금 $0.00B
+- 추세: 5일 +19.92%, 20일 +72.47%, 20일선대비 +36.86%, 60일선대비 +36.34%
+- 위치: 52주위치 62.4, 52주고점 대비 -31.6%, 거래량 20일평균의 0.32배, 20일 변동성 7.81%
+
+### PRM — Perimeter Group Inc.
+- 사유: 급등, 섹터대표:Industrials | 섹터: Industrials | 업종: Major Chemicals
+- 주가 $31.49 (+11.47%), 시총 $5B, 거래대금 $0.33B
+- 프리마켓 +2.01% (직전 정규장 종가 대비, 체결 구간 2개)
+- 추세: 5일 +9.55%, 20일 +6.83%, 20일선대비 +6.56%, 60일선대비 +9.74%
+- 위치: 52주위치 62.2, 52주고점 대비 -17.6%, 거래량 20일평균의 0.59배, 20일 변동성 4.39%
+- 실적 서프라이즈: 최근 4분기 중 2번 컨센서스 상회 (Sep 2026 -10.5%, Jun 2026 -18.6%, Mar 2026 +200.0%, Dec 2025 +44.4%)
+- 밸류: PER 22.7배 (후행 12개월 EPS $1.39)
+
+### TTWO — Take-Two Interactive Software Inc.
+- 사유: 급락, 섹터대표:Technology | 섹터: Technology | 업종: Computer Software: Prepackaged Software
+- 주가 $210.07 (-9.44%), 시총 $39B, 거래대금 $1.06B
+- 프리마켓 +0.93% (직전 정규장 종가 대비, 체결 구간 20개)
+- 추세: 5일 -12.32%, 20일 -2.55%, 20일선대비 -7.39%, 60일선대비 -2.14%
+- 위치: 52주위치 29.4, 52주고점 대비 -21.8%, 거래량 20일평균의 0.18배, 20일 변동성 3.8%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 +24.5%, Jun 2026 -112.5%, Mar 2026 +142.1%, Dec 2025 +107.5%)
+- 밸류: PER 111.1배 (후행 12개월 EPS $1.89)
+
+### FRO — Frontline Plc
+- 사유: 급락, 섹터대표:Consumer Discretionary | 섹터: Consumer Discretionary | 업종: Marine Transportation
+- 주가 $41.53 (-7.17%), 시총 $9B, 거래대금 $0.16B
+- 프리마켓 -0.81% (직전 정규장 종가 대비, 체결 구간 28개)
+- 추세: 5일 -18.98%, 20일 -8.03%, 20일선대비 -10.85%, 60일선대비 -15.89%
+- 위치: 52주위치 54.3, 52주고점 대비 -30.1%, 거래량 20일평균의 0.2배, 20일 변동성 3.16%
+
+### PCG — Pacific Gas & Electric Co.
+- 사유: 급등, 섹터대표:Utilities | 섹터: Utilities | 업종: Power Generation
+- 주가 $14.42 (+6.11%), 시총 $39B, 거래대금 $0.59B
+- 프리마켓 -1.57% (직전 정규장 종가 대비, 체결 구간 6개)
+- 추세: 5일 +2.55%, 20일 +7.20%, 20일선대비 +3.19%, 60일선대비 +9.96%
+- 위치: 52주위치 39.2, 52주고점 대비 -23.5%, 거래량 20일평균의 0.2배, 20일 변동성 1.9%
+- 실적 서프라이즈: 최근 4분기 중 2번 컨센서스 상회 (Sep 2026 -2.4%, Jun 2026 +8.1%, Mar 2026 +10.3%, Dec 2025 +0.0%)
+- 밸류: PER 9.0배 (후행 12개월 EPS $1.6)
+
+### AUGO — Aura Minerals Inc. Common Shares
+- 사유: 급락, 섹터대표:Basic Materials | 섹터: Basic Materials | 업종: Metal Mining
+- 주가 $66.13 (-6.09%), 시총 $6B, 거래대금 $0.04B
+- 프리마켓 +0.84% (직전 정규장 종가 대비, 체결 구간 4개)
+- 추세: 5일 -5.44%, 20일 -4.16%, 20일선대비 -0.66%, 60일선대비 -12.66%
+- 위치: 52주위치 31.3, 52주고점 대비 -39.8%, 거래량 20일평균의 0.07배, 20일 변동성 4.88%
+- 실적 서프라이즈: 최근 4분기 중 0번 컨센서스 상회 (Sep 2026 -5.9%, Jun 2026 -10.2%, Mar 2026 -40.4%, Dec 2025 -42.5%)
+- 밸류: PER 13.7배 (후행 12개월 EPS $4.84)
+
+### BMY — Bristol-Myers Squibb Company
+- 사유: 급락 | 섹터: Health Care | 업종: Biotechnology: Pharmaceutical Preparations
+- 주가 $54.87 (-8.41%), 시총 $112B, 거래대금 $2.61B
+- 프리마켓 +1.56% (직전 정규장 종가 대비, 체결 구간 28개)
+- 추세: 5일 -13.48%, 20일 -14.65%, 20일선대비 -11.67%, 60일선대비 -12.21%
+- 위치: 52주위치 10.0, 52주고점 대비 -21.8%, 거래량 20일평균의 0.25배, 20일 변동성 2.66%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Sep 2026 +11.6%, Jun 2026 +28.3%, Mar 2026 +9.7%, Dec 2025 +9.6%)
+- 밸류: PER 8.8배 (후행 12개월 EPS $6.23)
+
+### STLA — Stellantis N.V. Common Shares
+- 사유: 급락 | 섹터: Industrials | 업종: Auto Manufacturing
+- 주가 $3.06 (-8.38%), 시총 $9B, 거래대금 $0.24B
+- 프리마켓 +2.14% (직전 정규장 종가 대비, 체결 구간 60개)
+- 추세: 5일 -5.71%, 20일 -17.65%, 20일선대비 -11.55%, 60일선대비 -25.16%
+- 위치: 52주위치 0.4, 52주고점 대비 -74.5%, 거래량 20일평균의 0.37배, 20일 변동성 3.75%
+- 실적 서프라이즈: 최근 2분기 중 1번 컨센서스 상회 (Sep 2026 +85.7%, Jun 2026 -65.8%)
+
+### LQDA — Liquidia Corporation
+- 사유: 급등 | 섹터: Health Care | 업종: Biotechnology: Pharmaceutical Preparations
+- 주가 $65.96 (+8.17%), 시총 $6B, 거래대금 $0.16B
+- 프리마켓 -1.79% (직전 정규장 종가 대비, 체결 구간 2개)
+- 추세: 5일 +5.26%, 20일 +19.15%, 20일선대비 +11.97%, 60일선대비 +36.01%
+- 위치: 52주위치 62.9, 52주고점 대비 -28.3%, 거래량 20일평균의 0.14배, 20일 변동성 3.02%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Sep 2026 +3.9%, Jun 2026 +5.7%, Mar 2026 +52.9%, Dec 2025 +87.5%)
+- 밸류: PER 29.8배 (후행 12개월 EPS $2.21)
+
+### LNC — Lincoln National Corporation
+- 사유: 급등 | 섹터: Finance | 업종: Life Insurance
+- 주가 $36.74 (+7.36%), 시총 $7B, 거래대금 $0.18B
+- 추세: 5일 -7.36%, 20일 -12.65%, 20일선대비 -8.96%, 60일선대비 -10.76%
+- 위치: 52주위치 25.5, 52주고점 대비 -24.2%, 거래량 20일평균의 0.12배, 20일 변동성 3.04%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 -12.2%, Jun 2026 +12.0%, Mar 2026 +1.8%, Dec 2025 +18.8%)
+- 밸류: PER 4.7배 (후행 12개월 EPS $7.83)
+
+### DDOG — Datadog Inc.
+- 사유: 급등 | 섹터: Technology | 업종: Computer Software: Prepackaged Software
+- 주가 $176.00 (+6.44%), 시총 $64B, 거래대금 $1.08B
+- 프리마켓 +0.14% (직전 정규장 종가 대비, 체결 구간 6개)
+- 추세: 5일 -5.52%, 20일 +3.23%, 20일선대비 +2.62%, 60일선대비 -19.70%
+- 위치: 52주위치 39.7, 52주고점 대비 -40.7%, 거래량 20일평균의 0.16배, 20일 변동성 4.74%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Sep 2026 +83.3%, Jun 2026 +38.5%, Mar 2026 +183.3%, Dec 2025 +7.1%)
+- 밸류: PER 212.0배 (후행 12개월 EPS $0.83)
+
+### ENTG — Entegris Inc.
+- 사유: 급락 | 섹터: Industrials | 업종: Plastic Products
+- 주가 $132.38 (-6.37%), 시총 $20B, 거래대금 $0.37B
+- 추세: 5일 -8.13%, 20일 -3.35%, 20일선대비 -5.30%, 60일선대비 -8.44%
+- 위치: 52주위치 50.1, 52주고점 대비 -27.6%, 거래량 20일평균의 0.09배, 20일 변동성 6.66%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Sep 2026 +18.3%, Jun 2026 +12.1%, Mar 2026 +14.7%, Dec 2025 +4.5%)
+- 밸류: PER 35.6배 (후행 12개월 EPS $3.72)
+
+### BLDR — Builders FirstSource Inc.
+- 사유: 급락 | 섹터: Consumer Discretionary | 업종: RETAIL: Building Materials
+- 주가 $50.71 (-6.25%), 시총 $5B, 거래대금 $0.10B
+- 프리마켓 +3.24% (직전 정규장 종가 대비, 체결 구간 6개)
+- 추세: 5일 -11.12%, 20일 -17.87%, 20일선대비 -13.30%, 60일선대비 -14.60%
+- 위치: 52주위치 0.1, 52주고점 대비 -62.4%, 거래량 20일평균의 0.26배, 20일 변동성 3.26%
+- 실적 서프라이즈: 최근 4분기 중 1번 컨센서스 상회 (Sep 2026 +34.8%, Jun 2026 -9.3%, Mar 2026 -30.8%, Dec 2025 -13.8%)
+- 밸류: PER 12.5배 (후행 12개월 EPS $4.07)
+
+### VCTR — Victory Capital Holdings Inc.
+- 사유: 급락 | 섹터: Finance | 업종: Investment Managers
+- 주가 $112.45 (-6.24%), 시총 $7B, 거래대금 $0.07B
+- 프리마켓 +3.10% (직전 정규장 종가 대비, 체결 구간 2개)
+- 추세: 5일 -12.54%, 20일 -7.68%, 20일선대비 -7.32%, 60일선대비 -3.77%
+- 위치: 52주위치 71.5, 52주고점 대비 -15.2%, 거래량 20일평균의 0.07배, 20일 변동성 2.88%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 -15.1%, Jun 2026 +16.3%, Mar 2026 +9.2%, Dec 2025 +7.4%)
+- 밸류: PER 15.6배 (후행 12개월 EPS $7.23)
+
+### VIK — Viking Holdings Ltd
+- 사유: 급락 | 섹터: Consumer Discretionary | 업종: Marine Transportation
+- 주가 $95.17 (-6.05%), 시총 $42B, 거래대금 $0.56B
+- 프리마켓 +2.17% (직전 정규장 종가 대비, 체결 구간 6개)
+- 추세: 5일 -5.12%, 20일 +6.25%, 20일선대비 -3.42%, 60일선대비 +7.50%
+- 위치: 52주위치 68.1, 52주고점 대비 -12.9%, 거래량 20일평균의 0.06배, 20일 변동성 3.16%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 -9.8%, Jun 2026 +4.8%, Mar 2026 +8.3%, Dec 2025 +24.1%)
+- 밸류: PER 31.9배 (후행 12개월 EPS $2.98)
+
+### QXO — QXO Inc.
+- 사유: 급락 | 섹터: Consumer Discretionary | 업종: RETAIL: Building Materials
+- 주가 $11.23 (-6.06%), 시총 $12B, 거래대금 $0.16B
+- 프리마켓 +1.76% (직전 정규장 종가 대비, 체결 구간 20개)
+- 추세: 5일 -2.76%, 20일 -7.70%, 20일선대비 -4.50%, 60일선대비 -4.65%
+- 위치: 52주위치 5.9, 52주고점 대비 -59.9%, 거래량 20일평균의 0.14배, 20일 변동성 4.69%
+- 실적 서프라이즈: 최근 4분기 중 0번 컨센서스 상회 (Sep 2026 +0.0%, Jun 2026 -11.1%, Mar 2026 -33.3%, Dec 2025 -33.3%)
+- 밸류: PER 102.1배 (후행 12개월 EPS $0.11)
+
+### INCY — Incyte Corp.
+- 사유: 급등 | 섹터: Health Care | 업종: Biotechnology: Commercial Physical & Biological Resarch
+- 주가 $123.45 (+5.89%), 시총 $25B, 거래대금 $0.27B
+- 추세: 5일 +2.57%, 20일 -0.36%, 20일선대비 +0.80%, 60일선대비 +1.43%
+- 위치: 52주위치 70.6, 52주고점 대비 -9.6%, 거래량 20일평균의 0.19배, 20일 변동성 2.41%
+- 실적 서프라이즈: 최근 4분기 중 3번 컨센서스 상회 (Sep 2026 +11.2%, Jun 2026 +59.1%, Mar 2026 +36.0%, Dec 2025 -4.9%)
+- 밸류: PER 58.2배 (후행 12개월 EPS $2.12)
+
+### KEP — Korea Electric Power Corporation
+- 사유: 급등 | 섹터: Utilities | 업종: Electric Utilities: Central
+- 주가 $10.57 (+5.91%), 시총 $14B, 거래대금 $0.01B
+- 프리마켓 +4.14% (직전 정규장 종가 대비, 체결 구간 5개)
+- 추세: 5일 +2.55%, 20일 +5.83%, 20일선대비 +5.64%, 60일선대비 -1.95%
+- 위치: 52주위치 8.7, 52주고점 대비 -56.2%, 거래량 20일평균의 0.08배, 20일 변동성 2.78%
+- 실적 서프라이즈: 최근 3분기 중 2번 컨센서스 상회 (Jun 2026 -57.6%, Mar 2026 +4.7%, Sep 2025 +1.4%)
+
+### MU — Micron Technology Inc.
+- 사유: 거래대금상위 | 섹터: Technology | 업종: Semiconductors
+- 주가 $738.97 (-2.35%), 시총 $837B, 거래대금 $31.10B
+- 프리마켓 -0.57% (직전 정규장 종가 대비, 체결 구간 66개)
+- 추세: 5일 +14.56%, 20일 +5.97%, 20일선대비 +9.10%, 60일선대비 -10.47%
+- 위치: 52주위치 52.3, 52주고점 대비 -39.3%, 거래량 20일평균의 0.32배, 20일 변동성 7.54%
+- 실적 서프라이즈: 최근 4분기 중 4번 컨센서스 상회 (Aug 2026 +5.7%, May 2026 +18.6%, Feb 2026 +39.8%, Nov 2025 +25.6%)
+- 밸류: PER 9.9배 (후행 12개월 EPS $74.77)
+
+## 실적 발표 예정 (오늘~내일)
+- 2026-12-17 MU (Micron Technology, Inc.) after-hours, 예상EPS $38.22, 시총 $857B
+- 2026-12-17 ACN (Accenture plc) pre-market, 예상EPS $3.90, 시총 $160B
+- 2026-12-17 CTAS (Cintas Corporation) pre-market, 예상EPS $1.36, 시총 $89B
+- 2026-12-17 NKE (Nike, Inc.) after-hours, 예상EPS $0.36, 시총 $51B
+- 2026-12-16 JBL (Jabil Inc.) pre-market, 예상EPS $3.54, 시총 $24B
+- 2026-12-16 LEN (Lennar Corporation) after-hours, 예상EPS $1.44, 시총 $18B
+- 2026-12-16 LEN.B (Lennar Corporation) after-hours, 예상EPS , 시총 $18B
+- 2026-12-17 GIS (General Mills, Inc.) pre-market, 예상EPS $0.95, 시총 $17B
+- 2026-12-17 KEP (Korea Electric Power Corporation) not-supplied, 예상EPS $1.17, 시총 $13B
+- 2026-12-17 FDS (FactSet Research Systems Inc.) pre-market, 예상EPS $5.03, 시총 $11B
+- 2026-12-16 TTC (Toro Company (The)) pre-market, 예상EPS $0.97, 시총 $10B
+- 2026-12-17 KMX (CarMax Inc) pre-market, 예상EPS $0.40, 시총 $7B
+- 2026-12-17 BB (BlackBerry Limited) after-hours, 예상EPS $0.04, 시총 $6B
+- 2026-12-16 ABM (ABM Industries Incorporated) pre-market, 예상EPS $1.24, 시총 $3B
+- 2026-12-16 MLKN (MillerKnoll, Inc.) after-hours, 예상EPS $0.45, 시총 $1B
+
+## 경제지표 (오늘~내일)
+- 2026-12-16 [United States] FOMC Member Bowman Speaks — 실제 &nbsp; / 예상   / 이전 &nbsp;
+- 2026-12-16 [United States] ADP Employment Change Weekly — 실제 1.30K / 예상   / 이전 12.00K
+- 2026-12-16 [United States] Core PPI — 실제 0.4% / 예상 0.2% / 이전 0.0%
+- 2026-12-16 [United States] Core PPI — 실제 4.9% / 예상 5.1% / 이전 4.7%
+- 2026-12-16 [United States] NY Empire State Manufacturing Index — 실제 15.90 / 예상 10.40 / 이전 7.80
+- 2026-12-16 [United States] PPI — 실제 -0.1% / 예상 -0.1% / 이전 0.1%
+- 2026-12-16 [United States] PPI — 실제 5.7% / 예상 5.9% / 이전 6.3%
+- 2026-12-16 [United States] PPI ex. Food/Energy/Transport — 실제 4.9% / 예상 5.0% / 이전 4.8%
+- 2026-12-16 [United States] PPI ex. Food/Energy/Transport — 실제 0.4% / 예상   / 이전 0.4%
+- 2026-12-16 [United States] Redbook — 실제 9.8% / 예상   / 이전 9.6%
+- 2026-12-16 [United States] FOMC Member Bowman Speaks — 실제 &nbsp; / 예상   / 이전 &nbsp;
+- 2026-12-16 [United States] FOMC Member Williams Speaks — 실제 &nbsp; / 예상   / 이전 &nbsp;
+
+## 센티먼트
+- 공포탐욕 지수: 23.6 (extreme fear), 전일 23.9 / 1주 전 29.3
+
+## 뉴스 (최근 3일)
+전체 441건에서 기간외·중복 제외 후 40건 선별 (티커 태깅 28건 포함).
+**뉴스 근거를 못 찾은 종목: AUGO, FMX, FRO, KEP, LQDA, MAAS, QXO, VCTR, VIK**
+이 종목들은 아래 뉴스 목록에 관련 기사가 없다. 움직임의 이유를
+추측하지 말고 '뉴스에 근거 없음'이라고 명시하라.
+형식: (날짜) [규칙판정] x보도매체수 <티커 또는 섹터> 제목
+- (2026-12-15) [긍정] x1 <AVGO> Chip stocks attempt comeback as Oracle earnings beat lifts AI trade
+    Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.
+- (2026-12-15) [긍정] x1 <META> Oracle Beats Earnings Estimates as Cloud Revenue Surges 80%
+    The software giant's AI infrastructure business drives strong quarterly growth, although spending continues to weigh on cash flow.
+- (2026-12-14) [긍정] x1 <DDOG> Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News
+    Key TakeawaysDatadog shares jumped 8% today with no company news, as Snowflake and other software stocks bounced back from Friday’s sell-off. Datadog guides to 
+- (2026-12-15) [긍정] x1 <AVGO,NVDA> NVIDIA Is Down This Week as Broadcom Gains. Is the AI Leadership Changing Hands?
+    A CEO exit, federal probes, and a Broadcom rally have rattled NVIDIA investors, yet the company's numbers keep accelerating. Which story is the market pricing i
+- (2026-12-15) [긍정] x1 <BMY> S&P 500 Today: What Investors Need to Know as the Stock Market Opens
+    Oracle beat revenue estimates and futures jumped, yet one number buried in its report has analysts worried about the AI trade. Before you trust the rally, find 
+- (2026-12-14) [긍정] x1 <DDOG> Cloudflare Soars 7%, Datadog Up 10% as Software Rebounds From a Sell-Off “Divorced From Economics”
+    Key TakeawaysCloudflare shares rose 7% this morning with no news of their own, as Datadog and Snowflake led a software rebound from last week’s AI sell-off. Cor
+- (2026-12-15) [중립] x4 <AVGO,NVDA> Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise
+    Key TakeawaysBroadcom’s AI chip revenue rose 245% to $22. 3 billion in its fiscal fourth quarter, and management raised its fiscal 2027 AI outlook to about $125
+- (2026-12-15) [약긍정] x1 <TSLA> Tesla stock jumps after EU votes to approve Assisted Driving
+    Tesla (TSLA) shares rose more than 2% in premarket trading Tuesday after it announced that European Union member states backed a plan to let the automaker roll 
+- (2026-12-15) [약긍정] x1 <AAPL> Factbox-Global finance industry grapples with surge in cyberattacks
+- (2026-12-15) [약긍정] x1 <TSLA> Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)
+    The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.
+- (2026-12-15) [약긍정] x1 <AVGO> Broadcom's Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business 'Terrible'
+    Broadcom (NASDAQ:AVGO) reported a 270% year-over-year jump in custom AI chip sales last quarter. Based on Broadcom’s figures, those chips generated about $16.7 
+- (2026-12-15) [약긍정] x1 <AVGO> Opti9 Accelerates Private Cloud Expansion with Carbon60 Acquisition and VMware Pinnacle Partner Designation
+    Opti9, a leading North American hybrid cloud, data protection, cybersecurity and managed services provider, today announced the acquisition of Carbon60's Canadi
+- (2026-12-15) [약긍정] x1 <BMY> Bristol-Myers Squibb Fell 13% This Month: This Wall Street Team Says 40% Gains to Follow in 2027
+    A failed stroke trial erased the blood thinner meant to replace Eliquis, and the stock suffered its worst day in nearly eight years. Yet one analyst still sees 
+- (2026-12-15) [약긍정] x2 <MU> GDDR7 for AI Inference GPU Market Forecast to Grow from $890 Million (2026) to $5.03 Billion by 2031, Profiling Samsung Electronics, SK hynix, Micron & 7 Other Key Players
+    16 Gb devices held 63.8% of 2025 revenue and North America 45.9%, while 32 Gb and above grows fastest as inference workloads demand more bandwidth and power eff
+- (2026-12-15) [약긍정] x2 <NVDA> AI GPU Chip Market Forecast to Grow from $288.4 Billion (2026) to $621.7 Billion by 2031, Profiling NVIDIA, AMD, Intel & 17 Other Key Players
+    Data center GPUs held 93.11% of 2025 revenue and training 52.33%, while inference and edge GPUs grow faster as enterprises fine-tune models and deploy AI in pro
+- (2026-12-15) [중립] x3 <GOOGL,META> Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.
+    A slower-moving accounting cost could decide who wins the AI boom.
+- (2026-12-14) [약긍정] x1 <PRM> Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion
+    Key TakeawaysPerimeter Group shares jumped 13% today after S&P Dow Jones Indices said it will replace Organon in the S&P SmallCap 600 on Dec. 16.
+- (2026-12-15) [약긍정] x1 <SKYD> Why Did Skydance Stock Rise?
+    Skydance stock rose 9.6% on Monday, December 14, on a day the stock market fell and the S&P 500 lost 1.2%. The earnings calendar and S&P's index announcements s
+- (2026-12-15) [약긍정] x1 <MSFT> Accelerating Azure Growth and Copilot Adoption Powered Microsoft Corporation (MSFT) in Q3
+    Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for “Brown Advisory Large-Cap Growth Strategy.” The letter can
+- (2026-12-15) [약긍정] x1 <AMZN> Outdoor Equipped and Vertx mark two years of partnership with 169% year-over-year growth on Amazon in 2026
+    Like any brand that has earned a loyal following, Vertx, a premium brand born from a need for everyday, low-profile tactical gear, has always been protective of
+- (2026-12-15) [약부정] x1 <BLDR> Builders FirstSource (BLDR) Stock Still Looks Expensive On Its 68% Slide
+    Builders FirstSource has seen a steep share price reset, which raises a blunt question for anyone looking at the stock today. Is the current valuation really in
+- (2026-12-15) [약긍정] x1 <INCY> Why Is Incyte Stock Going Up?
+    Incyte stock rose 5.9% on Monday, December 14, 2026. The S&P 500 fell 1.2% the same day. Incyte's gain came on positive test results in blood cancer, for an exp
+- (2026-12-15) [중립] x2 <BMY,SKYD,STLA> Company News for Dec 15, 2026
+    Companies in The News Are: SKYD,STLA,AFL,BMY
+- (2026-12-14) [약부정] x1 <TTWO> Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video. Is AI Coming for Video Game Makers?
+    Grand Theft Auto's publisher just launched its biggest game ever, yet its shares are sliding while rivals barely flinch. A new AI model, a delayed online mode, 
+- (2026-12-15) [중립] x1 <ORKA> AbbVie’s Skyrizi Is Dosed Quarterly. Oruka’s Once-a-Year Data Is “A New Treatment Paradigm”
+    Key TakeawaysOruka Therapeutics shares jumped 16% after 89% of patients fully clear on ORKA-001 at Week 28 stayed clear through Week 52 with no further doses. A
+- (2026-12-15) [중립] x1 <ENTG> Would You Have Held Entegris Stock All The Way Up?
+    Entegris stock is about 28% below its June high. Over the past ten years, though, $10,000 in it grew to about $75,600. The same money in the S&P 500 became abou
+- (2026-12-14) [중립] x1 <PCG> David Einhorn Bought These 3 Dividend Stocks Last Quarter
+    Key TakeawaysDavid Einhorn’s Greenlight Capital added to PG&E, Viatris and Comcast in the third quarter, and more than doubled its Comcast stake. All three trad
+- (2026-12-14) [중립] x1 <LNC> Better Dividend Stock: RLI vs. Lincoln National
+    Key TakeawaysRLI paid a $3. 00 special dividend on Dec.
+- (2026-12-15) [약긍정] x1 <Technology> The rise of the chip-dollar
+    De-dollarisation, postponed
+- (2026-12-14) [약긍정] x1 <Energy,Finance> UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally
+    Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises
+- (2026-12-15) [중립] x1 <Technology> AI boom adds to stubborn U.S. inflation, wholesale-price report shows
+    Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especiall
+- (2026-12-15) [중립] x1 <Utilities> iShares US Utilities ETF declares $0.7805 dividend
+- (2026-12-14) [중립] x1 <Energy> Biggest Middle Eastern oil producers lift output to prewar levels, says Opec
+    Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping
+- (2026-12-14) [중립] x1 <Technology> [ETF Battle] Semiconductors Are Inverse, Robots Are Rising …Mixed feelings ahead of CES - 뉴스웍스
+- (2026-12-15) [긍정] x1 Why Oracle’s earnings beat could bring good news for the AI trade
+    Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online
+- (2026-12-14) [긍정] x1 Oracle beats on earnings and guidance as cloud revenue jumps 80%
+    Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.
+- (2026-12-14) [긍정] x1 US stocks sink as ‘Santa rally’ fades
+    Wall Street reverses early gains at start of last full trading week of 2026
+- (2026-12-15) [약부정] x1 China's economy shows continued weakness in November as key economic indicators disappoint
+    China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.
+- (2026-12-15) [약긍정] x1 Punting on a Santa rally?
+    All I want for Christmas is equities
+- (2026-12-15) [약부정] x1 Top Traders Scoop Up Bank Stocks as Hana, Shinhan, Woori Tumble 8-10% - Seoul Economic Daily
+## 장 상태 — **중립** (신호 3개, 합계 -1)
+- (-1) 시총가중 등락 -0.96%
+- (-1) 상승비율 34.2% (1,699/4,963)
+- (+1) 프리마켓 중간 등락 (26종목) +0.93%
+
+**이 판정은 픽 점수에 들어가 있지 않다.** 픽은 종목 자체의 근거로만 뽑혔고, 이것은 그 위에 놓이는 배경이다. 장이 비우호인데 픽이 상승이면 그 사실을 함께 적어라 — 둘 중 하나를 지우지 마라.
+
+
+## 오늘의 픽 0종 (규칙으로 계산한 결과)
+**오를 근거가 두꺼운 후보가 2점 기준도 넘지 못했다.** 픽을
+지어내지 말고 '오늘은 근거가 쌓인 대상이 없었습니다'라고 쓰라.
+게이트 탈락:
+- SKYD — Skydance Corporation: 장중 수집이라 거래량이 20일 평균의 0.4배까지만 찼다 — 0.7배 미만은 판정을 접는다
+- NVDA — NVIDIA Corporation: 장중 수집이라 거래량이 20일 평균의 0.26배까지만 찼다 — 0.7배 미만은 판정을 접는다
+- TSLA — Tesla Inc.: 장중 수집이라 거래량이 20일 평균의 0.37배까지만 찼다 — 0.7배 미만은 판정을 접는다
+- META — Meta Platforms Inc.: 장중 수집이라 거래량이 20일 평균의 0.23배까지만 찼다 — 0.7배 미만은 판정을 접는다
+- MSFT — Microsoft Corporation: 장중 수집이라 거래량이 20일 평균의 0.19배까지만 찼다 — 0.7배 미만은 판정을 접는다
+- AAPL — Apple Inc.: 장중 수집이라 거래량이 20일 평균의 0.19배까지만 찼다 — 0.7배 미만은 판정을 접는다
+- AVGO — Broadcom Inc.: 장중 수집이라 거래량이 20일 평균의 0.18배까지만 찼다 — 0.7배 미만은 판정을 접는다
+- GOOGL — Alphabet Inc.: 장중 수집이라 거래량이 20일 평균의 0.12배까지만 찼다 — 0.7배 미만은 판정을 접는다
+
+---
+## 요청
+
+현재 2026-12-16 00:29 (한국시간). 미국 증시는 **장중**이며 약 5.5시간 뒤 마감된다. 남은 장에서 확인할 것을 중심으로 써라.
+
+**이미 지나간 장을 복기하지 마라.** 무슨 일이 있었는지 나열하는 글은
+쓸모가 없다. 위 데이터를 근거로 **다가올 장에서 무엇을 볼 것인지**를 써라.
+과거 수치는 그 판단의 근거로만 인용하라.
+
+### 1. 개장 전 브리핑
+3~4문장. 직전 세션 이후 바뀐 것 중 이번 장에 영향을 줄 것만.
+숫자 나열이 아니라 "그래서 이번 장은 어떤 상태에서 시작하는가"를 써라.
+
+**첫 문장은 위 '장 상태' 블록의 판정으로 시작한다.** 종목 근거가 두꺼워도
+장이 비우호면 읽는 쪽이 다르게 받아들여야 하는데, 그 말이 픽 뒤에 나오면
+이미 늦다. 판정과 신호 개수를 그대로 옮기고 **바꾸지 마라** — 그것도
+규칙이 계산한 값이다. 블록이 '알 수 없음'이면 "판정할 재료가 없었다"고
+쓰고, 그것을 "장이 잠잠하다"로 바꿔 쓰지 마라.
+
+### 2. 오늘의 픽
+**위 '오늘의 픽' 블록에 계산된 것을 그대로 쓴다.** 순서를 바꾸거나 다른
+대상으로 갈아치우지 마라. 고르는 일은 이미 규칙이 했다 — 여기서 할 일은
+그 결과를 사람 말로 옮기는 것이다. **각 픽은 `###` 제목으로 시작한다**
+(화면이 이 제목을 맨 위 칩으로 끌어올린다).
+
+### 1. [대상] — [상승 근거 / 하락 근거 / 피할 것]
+- 왜 이것인가: 계산된 근거를 숫자와 함께 한두 문장
+- 확인할 것: 이번 장에서 무엇을 보면 이 판단이 맞았는지 알 수 있는가
+- 오늘 볼 선: 블록의 '오늘 볼 선'을 **그대로 옮겨라** (가격까지)
+- (뒤에 깨지는 것이 있으면 한 줄로 덧붙이되, **한 장에 닿을 자리가
+  아니라는 사실을 반드시 함께 적어라**)
+
+지켜야 할 것:
+
+- **'피할 것'을 상승 픽처럼 쓰지 마라.** 그건 오를 종목이 아니라 내릴
+  근거가 두꺼운 종목이고, 상승 후보가 모자라 채운 자리다. 제목에서부터
+  구분되게 쓰고 상승 픽과 섞어서 나열하지 마라.
+- **반대 근거가 함께 있으면 양쪽을 다 적어라.** 블록의 근거 목록에는
+  부호가 붙어 있다. 플러스만 옮기면 글이 데이터보다 세진다.
+- **`※`로 붙은 경고를 빠뜨리지 마라.** 거래량이 한산하다·근거가 두어
+  개뿐이다·곧 실적이 나온다 같은 것들이고, 그게 빠지면 얇은 근거가
+  두꺼운 근거처럼 읽힌다.
+- **점수는 상승 확률이 아니라 근거의 두께다.** "오를 확률이 높다"가 아니라
+  "오를 근거가 이만큼 쌓였다"로 쓴다. 이 데이터는 설명치지 예측치가 아니다.
+- **'오늘 볼 선'은 손절선이 아니다.** 그 값이 무너지면 이 픽을 세운
+  근거 하나가 사라진다는 뜻이지, 팔라는 신호가 아니다. "159.40 아래로
+  빠지면 평소 하루 변동폭을 벗어난 하락입니다"까지 쓰고, 그때 무엇을
+  할지는 읽는 분 몫으로 남겨라. 손절가·목표가·비중은 쓰지 않는다.
+- **이동평균선을 오늘 볼 선처럼 쓰지 마라.** 많이 올라온 종목은 20일선까지
+  -20%가 남는데 그건 하루 변동폭의 서너 배라 한 장에 닿지 않는다. 블록이
+  '한 장에는 멀다'로 표시해 두었으니 그 말을 빼먹지 마라. 이건 오늘의
+  픽이고, 오늘 볼 선이 따로 있다.
+
+**블록에 나온 만큼만, 나온 전부를 써라.** 개수는 자산군마다 다르고 날마다
+바뀐다 — 주식은 후보에서 3종을 고르지만 선물은 고정 대상을 그대로 내므로
+코인 2종, 매크로 4종(금·WTI원유·나스닥·유로달러)이다. 블록 제목에 몇 종인지
+찍혀 있으니 그 수를 따르고, **하나라도 빼먹지 마라.** 적게 나왔으면 그만큼만
+쓰고 이유를 한 줄로 적어라 — 자리를 채우려고 없는 근거를 만들지 마라.
+
+### 3. 오늘 주목할 것 (3~5개)
+**이것이 이 글의 핵심이다.** 각 항목을 아래 형식으로 써라.
+
+- **[대상]** — 왜 봐야 하는가 (데이터 근거 1~2개 숫자 인용)
+  · 확인할 것: 이번 장에서 구체적으로 무엇을 보면 되는가
+  · 갈림길: 어떻게 되면 어떻게 읽을 것인가
+
+대상은 종목·자산·지표 무엇이든 되지만, **반드시 위 데이터에 있는 것**이어야
+한다. 데이터에 없는 종목을 지어내지 마라. 선별 사유(급등/급락/거래대금상위/
+관심종목 등)와 포지셔닝 지표를 우선 근거로 삼아라.
+
+### 4. 시나리오
+"A가 나오면 B로 읽는다" 형태로 2~3개. 조건은 이번 장에서 실제로 관찰
+가능한 것이어야 한다(가격대·거래량·수급 방향 등).
+
+### 5. 예정된 이벤트
+실적 발표·경제지표 등 이번 장에 영향을 줄 일정. 데이터에 없으면 "데이터 없음".
+
+### 6. 경계할 것
+포지션 쏠림, 과열 구간, 관계가 깨진 지점 등 틀어질 수 있는 부분.
+
+### 참고 — 이 시장에서만 볼 수 있는 것
+- **선별 사유별로 다르게 읽어라.** '급등'/'급락'은 이벤트이므로 뉴스에서
+  근거를 찾되, 못 찾으면 "뉴스에 근거 없음"이라고 명시하라 — 그것도 정보다.
+  '거래대금상위'는 방향과 무관하게 자금이 몰렸다는 뜻이다.
+  '관심종목'은 조용해도 상태를 확인해 보고하라.
+- **섹터 로테이션**을 거래대금과 시총가중 등락률로 함께 보라. 거래대금이
+  큰데 등락이 마이너스면 자금은 도는데 성과가 안 나오는 것이다.
+- **실적·경제지표 캘린더**가 위에 있다. 이번 장에 발표되는 것을
+  '예정된 이벤트'에 반드시 반영하라.
+---
+
+**작성 규칙**
+- 각 주장에 위 데이터의 구체적 숫자를 인용하라.
+- 데이터에 없는 내용은 추측하지 말고 "데이터 없음"이라고 명시하라.
+- 규칙 기반 뉴스 판정은 단순 키워드 매칭이니 숫자와 배치되면 숫자를 따르라.
+- **방향은 '오늘의 픽'에 계산된 것만 쓴다.** 그 블록에 없는 대상에
+  방향을 붙이지 마라. 나머지 항목은 여전히 "무엇을 보라"까지가 범위다.
+- **사라·팔라·비중을 쓰지 마라.** 진입가·목표가·손절가·비중도 쓰지 마라.
+  방향 판정은 "이 데이터가 어느 쪽을 가리키는가"이지 매매 지시가 아니다.
+  '상승 우세'는 써도 되고 '지금 사십시오'는 안 된다.
+- 방향에는 반드시 **틀렸다고 볼 조건**을 함께 적어라. 조건 없는 방향은
+  나중에 맞았는지 틀렸는지 아무도 못 재고, 그러면 다음 판정이 나아지지 않는다.
+- 문체는 존댓말(~습니다)로 쓴다. 폰에서 읽으므로 문단은 짧게,
+  숫자 대조는 표로 정리하라.
+
+**용어 규칙 — 전문용어를 그대로 쓰지 마라**
+폰에서 훑어보는 글이다. 용어를 떠올려야 읽히는 문장은 실패한 문장이다.
+아래는 뜻으로 바꿔 쓴다. 굳이 용어를 남기려면 괄호에 넣어라.
+
+| 쓰지 마라 | 이렇게 |
+|---|---|
+| 플래트닝 | 장단기 금리차 축소 |
+| 스티프닝 | 장단기 금리차 확대 |
+| 백워데이션 | 지금 물건이 나중보다 비쌈 (공급 빠듯) |
+| 콘탱고 | 나중이 더 비쌈 (공급 여유) |
+| 재고가 타이트 | 재고 부족 |
+| 롱숏비 5.85 | 롱이 숏의 5.85배 |
+| 미결제약정(OI) | 미결제약정(=열려 있는 포지션 총량) 첫 등장 때만 풀어 쓴다 |
+| 52주위치 71 | 1년 범위에서 상단 (또는 고점권/저점권) |
+
+**숫자를 쓸 때는 그 숫자가 좋은지 나쁜지도 함께 적어라.**
+"ISM 55.6 (예상 54.0)"으로 끝내지 말고 "예상을 넘겨 경기가 강하다는
+뜻이고, 그만큼 금리 인하 기대는 뒤로 밀립니다"까지 쓴다.
