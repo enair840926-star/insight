@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "producer": "asset-insight",
- "generatedAt": "2026-12-24T04:46:54+09:00",
+ "generatedAt": "2026-12-24T10:35:56+09:00",
  "collectedAt": {
-  "macro": "2026-12-24T03:17:47",
+  "macro": "2026-12-24T10:33:40",
   "us": "2026-12-17T05:25:55"
  },
  "context": {
   "goldSpot": {
-   "last": 3602.76,
+   "last": 3608.32,
    "source": "gold-api.com XAU",
-   "asof": "2026-12-23T18:17:38Z",
-   "vsFutures": 14.74,
+   "asof": "2026-12-24T01:33:39Z",
+   "vsFutures": 15.68,
    "note": "현물이다. levels.XAUUSD_FUT는 COMEX 선물이라 수준이 다르다. 격차는 같은 스냅샷 안에서만 비교하라 — 만기·롤오버로 흔들린다."
   },
   "fearGreed": {
-   "value": 50.2,
+   "value": 48.7,
    "rating": "neutral",
    "weekAgo": 28.2
   },
@@ -27,7 +27,7 @@
    },
    {
     "label": "30Y-10Y",
-    "spreadBp": 39.9,
+    "spreadBp": 39.8,
     "inverted": false
    }
   ],
@@ -79,26 +79,16 @@
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcTZjVTRUUEhpRnVQNXJESDBhTGlKdkZ6TmQ3YU5xY2pLX0FyX1lMLWNkbmJ2aGtvOHlBVVB1ckw3TUQ1bHBhMjFlOVNlWkV3Slk2cTFaYVF6TEZ5bkMxZDVOVTVtUm5iSEtfc0V4enhHYktUeVkyWHB2eUdqUHRnUDgyTzdjZU1TVmc1TjVtVGJ2TlNyMEhPaEFaNmQ3bE16b0lBSW8xSGd2bmRTd255eWF4VE1zVmI1eWY3bDZiN0thMURVS0lTRHFpY0ZDMWYyMktFdnRTbk1lYmJwdEZITW1RelNINzVpV0gw?oc=5"
    },
    {
-    "date": "2026-12-23 18:16",
-    "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-    "source": "MarketWatch",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
-   },
-   {
-    "date": "2026-12-23 03:25",
-    "title": "WTI 원유 3.14% 급등 84.51달러… 국채금리는 보합 - CEO Economy",
-    "source": "구글뉴스:treasury yields",
+    "date": "2026-12-23 19:00",
+    "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+    "source": "OilPrice",
     "topics": [
-     "국채",
-     "원유"
+     "crude"
     ],
     "groups": [
-     "에너지",
-     "채권금리"
+     "에너지"
     ],
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ha0d5U2poYlVlNG9XYlpoY3FtOVBLZ2tnSExINHR5OHk5WDdrVlEyYUg4SFRIb1F6YS1fVC1yT0kzdFFNLThCd0tBak9TcFVwZ2ZpbDFMOW50TGZsV1NSOVRGQ3hkalBT?oc=5"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html"
    },
    {
     "date": "2026-12-21 05:00",
@@ -167,6 +157,14 @@
      "채권금리"
     ],
     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   },
+   {
+    "date": "2026-12-23 21:44",
+    "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+    "source": "MarketWatch",
+    "topics": [],
+    "groups": [],
+    "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
    },
    {
     "date": "2026-12-22 05:00",
@@ -243,18 +241,6 @@
     "link": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html"
    },
    {
-    "date": "2026-12-23 01:00",
-    "title": "Industry Surveys Point To Higher Oil for Longer",
-    "source": "OilPrice",
-    "topics": [
-     "oil price"
-    ],
-    "groups": [
-     "에너지"
-    ],
-    "link": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html"
-   },
-   {
     "date": "2026-12-21 21:26",
     "title": "Ero Copper faces extended Brazil mine shutdown",
     "source": "Mining.com",
@@ -267,16 +253,26 @@
     "link": "https://www.mining.com/ero-copper-faces-extended-brazil-mine-shutdown/"
    },
    {
-    "date": "2026-12-23 17:30",
-    "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran",
+    "date": "2026-12-23 22:31",
+    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
+    "source": "Investing원자재",
+    "topics": [],
+    "groups": [],
+    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750"
+   },
+   {
+    "date": "2026-12-23 21:22",
+    "title": "Gold prices volatile after U.S. inflation hotter than expected in November",
     "source": "Investing원자재",
     "topics": [
-     "oil price"
+     "inflation",
+     "gold price"
     ],
     "groups": [
-     "에너지"
+     "금속",
+     "채권금리"
     ],
-    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
+    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887"
    },
    {
     "date": "2026-12-23 16:06",
@@ -291,36 +287,6 @@
     "link": "https://www.investing.com/news/commodities-news/us-crude-and-fuel-stockpiles-rise-in-latest-weekly-eia-data-93CH-5102604"
    },
    {
-    "date": "2026-12-23 14:52",
-    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
-    "source": "Investing원자재",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750"
-   },
-   {
-    "date": "2026-12-23 14:00",
-    "title": "Gold prices reverse course after U.S. inflation hotter than expected in November",
-    "source": "Investing원자재",
-    "topics": [
-     "inflation",
-     "gold price"
-    ],
-    "groups": [
-     "금속",
-     "채권금리"
-    ],
-    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887"
-   },
-   {
-    "date": "2026-12-23 16:59",
-    "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-    "source": "MarketWatch",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-   },
-   {
     "date": "2026-12-21 14:42",
     "title": "미 국채 수익률 5% 복귀에 금·은 하락 - 뉴스 및 통계 - IndexBox",
     "source": "구글뉴스:treasury yields",
@@ -331,6 +297,19 @@
      "채권금리"
     ],
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVFTaG5HZDRha1piSGZmeW9FR1cxV1RpSVVUV3BfWVIxbVlCTklweXY5dkJlQWJDLU5XRTNJRjYzenpfWDNUMFgwMEQzOHc1TUVZWjZST0RGNXZEZGxWWml2R0Q2SnZsdFBJcXdDV2ZoUVZkM0R0ODFoWHBPM3N4cERFSS10UQ?oc=5"
+   },
+   {
+    "date": "2026-12-23 23:26",
+    "title": "Gold recovers above $3,600 despite soft US PCE inflation data - tmgm.com",
+    "source": "구글뉴스:treasury yields",
+    "topics": [
+     "inflation"
+    ],
+    "groups": [
+     "금속",
+     "채권금리"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1F6YnRVY2JQVFc3ODNXSjROb2pkbmFEdXBteFZ0MU1rZU9wUEQ4ZlJaSlJqVVlxZVhZT09vTm5wZ09Cc1hsQUZWVnMzX2k3RjNrNVNMWjRkZjRIOElkWkFBYXptNWFrek5UMDhpRi1tM1NxUHNSSG9qZlZXdEc5YzlIX0Z6dnVHOTJWeXZjT2JxN3J6NTV3NGw1ZWdNMUcwLUtLUnQ1WU5Wb0hUenVQM20zUWVvSC1VZ1J4bEtyRDh4cE9D?oc=5"
    },
    {
     "date": "2026-12-22 01:56",
@@ -392,12 +371,40 @@
     "link": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html"
    },
    {
-    "date": "2026-12-23 08:40",
-    "title": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
-    "source": "OilPrice",
-    "topics": [],
-    "groups": [],
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html"
+    "date": "2026-12-23 17:30",
+    "title": "Seabridge regains KSM approval, faces new legal challenge",
+    "source": "Mining.com",
+    "topics": [
+     "copper"
+    ],
+    "groups": [
+     "금속"
+    ],
+    "link": "https://www.mining.com/seabridge-regains-ksm-approval-faces-new-legal-challenge/"
+   },
+   {
+    "date": "2026-12-23 12:30",
+    "title": "Gunnison Copper sets 2027 Arizona development targets",
+    "source": "Mining.com",
+    "topics": [
+     "copper"
+    ],
+    "groups": [
+     "금속"
+    ],
+    "link": "https://www.mining.com/gunnison-copper-sets-2027-arizona-development-targets/"
+   },
+   {
+    "date": "2026-12-23 12:00",
+    "title": "Climate risks could cut Chile copper projects value by 58%",
+    "source": "Mining.com",
+    "topics": [
+     "copper"
+    ],
+    "groups": [
+     "금속"
+    ],
+    "link": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/"
    }
   ],
   "newsNote": "서수형 팩터(fedPolicy·safeHaven·opec·geopolitics·ecbPolicy 등) 판단용 원재료다. 400여 건에서 추린 것이며 호재·악재 판정은 붙이지 않았다 — 읽고 판단하는 것은 매크로 데스크 몫이다."
@@ -405,25 +412,25 @@
  "contract": "숫자만 제공한다. stance·direction 같은 판정은 넣지 않는다. 매크로 데스크 엔진이 자기 밴드로 판정해야 스코어보드가 자기 룰셋을 채점한다.",
  "factors": {
   "usRates": {
-   "value": 1.8,
+   "value": 1.7,
    "unit": "bp",
-   "fact": "미 10년물 5.028% (전일 5.010%)",
+   "fact": "미 10년물 5.028% (전일 5.011%)",
    "source": "Yahoo ^TNX",
-   "asof": "2026-12-24T03:17:47"
+   "asof": "2026-12-24T10:33:40"
   },
   "riskAppetite": {
-   "value": -0.8,
+   "value": -1.67,
    "unit": "pt",
-   "fact": "VIX 16.2 (전일 17.00)",
+   "fact": "VIX 15.68 (전일 17.35)",
    "source": "Yahoo ^VIX",
-   "asof": "2026-12-24T03:17:47"
+   "asof": "2026-12-24T10:33:40"
   },
   "dollar": {
-   "value": 0.17,
+   "value": 0.21,
    "unit": "%",
-   "fact": "달러인덱스 106.344 (전일 대비 +0.17%)",
+   "fact": "달러인덱스 106.338 (전일 대비 +0.21%)",
    "source": "Yahoo DX-Y.NYB",
-   "asof": "2026-12-24T03:17:47"
+   "asof": "2026-12-24T10:33:40"
   },
   "breadth": {
    "value": 29.7,
@@ -433,63 +440,63 @@
    "asof": "2026-12-17T05:25:55"
   },
   "rateDiff": {
-   "value": -0.6,
+   "value": -0.7,
    "unit": "bp",
-   "fact": "미 10년물 5.028% − 유로존 3.2798% = 175bp (전일 175bp)",
+   "fact": "미 10년물 5.028% − 유로존 3.2798% = 175bp (전일 176bp)",
    "source": "Yahoo ^TNX / ECB Data Portal YC B.U2.EUR SR_10Y 2026-12-22",
-   "asof": "2026-12-24T03:17:47"
+   "asof": "2026-12-24T10:33:40"
   }
  },
  "levels": {
   "XAUUSD_FUT": {
-   "last": 3617.5,
-   "prevClose": 3607.300048828125,
+   "last": 3624.0,
+   "prevClose": 3618.60009765625,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2026-12-24T03:17:47",
-   "note": "금 · 당일 +0.28% · 선물 Gold Feb 27"
+   "asof": "2026-12-24T10:33:40",
+   "note": "금 · 당일 +0.15% · 선물 Gold Feb 27"
   },
   "USOIL_FUT": {
-   "last": 81.46,
-   "prevClose": 84.33999633789062,
+   "last": 81.29,
+   "prevClose": 81.29000091552734,
    "contract": "Crude Oil Feb 27",
    "source": "Yahoo CL=F",
-   "asof": "2026-12-24T03:17:47",
-   "note": "WTI원유 · 당일 -3.41% · 선물 Crude Oil Feb 27"
+   "asof": "2026-12-24T10:33:40",
+   "note": "WTI원유 · 당일 -0.00% · 선물 Crude Oil Feb 27"
   },
   "EURUSD": {
    "last": 1.0678,
-   "prevClose": 1.0706638097763062,
+   "prevClose": 1.070297122001648,
    "contract": null,
    "source": "Yahoo EURUSD=X",
-   "asof": "2026-12-24T03:17:47",
-   "note": "유로달러 · 당일 -0.27%"
+   "asof": "2026-12-24T10:33:40",
+   "note": "유로달러 · 당일 -0.23%"
   },
   "NAS100": {
-   "last": 28011.0,
-   "prevClose": 27814.5,
+   "last": 28116.75,
+   "prevClose": 28142.5,
    "contract": "Nasdaq 100 Mar 27",
    "source": "Yahoo NQ=F",
-   "asof": "2026-12-24T03:17:47",
-   "note": "나스닥선물 · 당일 +0.71% · 선물 Nasdaq 100 Mar 27"
+   "asof": "2026-12-24T10:33:40",
+   "note": "나스닥선물 · 당일 -0.09% · 선물 Nasdaq 100 Mar 27"
   },
   "XAUUSD": {
-   "last": 3617.5,
-   "prevClose": 3607.300048828125,
+   "last": 3624.0,
+   "prevClose": 3618.60009765625,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2026-12-24T03:17:47",
-   "note": "금 · 당일 +0.28% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2026-12-24T10:33:40",
+   "note": "금 · 당일 +0.15% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "XAUUSD_FUT"
   },
   "USOIL": {
-   "last": 81.46,
-   "prevClose": 84.33999633789062,
+   "last": 81.29,
+   "prevClose": 81.29000091552734,
    "contract": "Crude Oil Feb 27",
    "source": "Yahoo CL=F",
-   "asof": "2026-12-24T03:17:47",
-   "note": "WTI원유 · 당일 -3.41% · 선물 Crude Oil Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2026-12-24T10:33:40",
+   "note": "WTI원유 · 당일 -0.00% · 선물 Crude Oil Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "USOIL_FUT"
   }
