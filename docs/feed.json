@@ -1,50 +1,68 @@
 {
  "schema": 1,
  "producer": "asset-insight",
- "generatedAt": "2026-12-28T10:27:43+09:00",
+ "generatedAt": "2026-12-29T06:49:18+09:00",
  "collectedAt": {
-  "macro": "2026-12-28T10:25:31",
+  "macro": "2026-12-29T06:47:05",
   "us": "2026-12-17T05:25:55"
  },
  "context": {
   "goldSpot": {
-   "last": 3625.43,
+   "last": 3593.19,
    "source": "gold-api.com XAU",
-   "asof": "2026-12-28T01:25:16Z",
-   "vsFutures": 25.27,
+   "asof": "2026-12-28T21:46:52Z",
+   "vsFutures": 13.21,
    "note": "현물이다. levels.XAUUSD_FUT는 COMEX 선물이라 수준이 다르다. 격차는 같은 스냅샷 안에서만 비교하라 — 만기·롤오버로 흔들린다."
   },
   "fearGreed": {
-   "value": 54.3,
+   "value": 52.3,
    "rating": "neutral",
-   "weekAgo": 37.4
+   "weekAgo": 43.3
   },
   "yieldCurve": [
    {
     "label": "10Y-2Y",
-    "spreadBp": 69.8,
+    "spreadBp": 72.6,
     "inverted": false
    },
    {
     "label": "30Y-10Y",
-    "spreadBp": 40.4,
+    "spreadBp": 40.2,
     "inverted": false
    }
   ],
   "news": [
    {
-    "date": "2026-12-25 00:59",
-    "title": "미 달러인덱스 7.9% 상승, 원화는 달러 대비 강세 - Traders Union",
+    "date": "2026-12-28 05:53",
+    "title": "United States Dollar Index rises on FOMC caution, US-China chip tensions - tmgm.com",
     "source": "구글뉴스:dollar index",
     "topics": [
-     "달러인덱스",
-     "원화"
+     "fomc",
+     "dollar index"
     ],
     "groups": [
      "금속",
+     "지수선물",
+     "채권금리",
      "환율"
     ],
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0drbGhJWElqNTB6aG54akJRSm9oejBGRzBuWkFOVVRiRnVKbmJsOFJSLU00WEstelFWUm0yQ0RzeTlsdjhBdjBSVi1MWS0tYzBGLUd0Unhta1ZNR3NISnd0NFlJMFoyQ2xIQmtIbWpaLVZ0aHJYYnU4elFHQjFDSkNTX2tKODY3Vks5OTMyTUhPbTBjc3hNb3BXSQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOHlwd3dibjJEcTRVeGRTeTJjZEhJMk8zTGR2RDNuT2VULVVWNUpkOWpjX3BEQ0RZM0VDcWpjdE9POWhUOFUyd3R5ekdqdjEwTUlCaHVJekRCTjY1S1FRbkppdXRqZFgwcm5JRS1xN3N6UHc3WFhnQjBHbTV2VkVLMjRBekNuS3ZUM2xzRmVnYmhlREZoVlVUVE1ILU9BeG4yMXZpTXNnZW5xM0dSM1J2TnRLVWh4YlJoWmdFT252aDQ1aE9fQkFtUXhlWDBES0V3LV9r?oc=5"
+   },
+   {
+    "date": "2026-12-28 18:34",
+    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
+    "source": "Investing원자재",
+    "topics": [
+     "rate hike",
+     "gold price"
+    ],
+    "groups": [
+     "금속",
+     "지수선물",
+     "채권금리",
+     "환율"
+    ],
+    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
    },
    {
     "date": "2026-12-27 05:00",
@@ -55,18 +73,32 @@
     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
    },
    {
-    "date": "2026-12-25 04:32",
-    "title": "美 달러인덱스 올해 7.9% 상승…글로벌 강달러 속 원화 가치 7.8% 올라 - 폴리뉴스 Polinews",
-    "source": "구글뉴스:dollar index",
+    "date": "2026-12-28 15:30",
+    "title": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
+    "source": "OilPrice",
     "topics": [
-     "달러인덱스",
-     "원화"
+     "crude",
+     "barrel"
     ],
     "groups": [
-     "금속",
+     "에너지"
+    ],
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html"
+   },
+   {
+    "date": "2026-12-28 20:59",
+    "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+    "source": "MarketWatch",
+    "topics": [
+     "federal reserve",
+     "rate hike"
+    ],
+    "groups": [
+     "지수선물",
+     "채권금리",
      "환율"
     ],
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyN2xQNWt4bXpQd1UtUnlTbWUwSWtMVjhnQjhrLTdfUDcwTlNCdmpYUkRuTzNvUjUxWVhzREJtbHJ6aDM4QzZTekoyZ2hlSllJQUdDOC1UUzQybmNnNmZNaUNkRTZGREJYdFp5d2FR?oc=5"
+    "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
    },
    {
     "date": "2026-12-26 05:00",
@@ -77,24 +109,49 @@
     "link": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1"
    },
    {
-    "date": "2026-12-25 00:56",
-    "title": "달러 가치 상승률 4년만에 최고…원화 강세도 두드러져 - 서울경제",
+    "date": "2026-12-28 09:17",
+    "title": "US Dollar Index Price Forecast: Breakout in making near 106.50 - tmgm.com",
     "source": "구글뉴스:dollar index",
     "topics": [
-     "원화"
+     "dollar index"
     ],
     "groups": [
+     "금속",
      "환율"
     ],
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UR2U3Wm1WSHVyekFTWGlGSkFtT0ZGYXNYNFBFX0t3ZzNLaEdvWWFpYUJTakxRalpTS2dsYkdTd0JhMzB6YkFGRzFFS21NMGNsdG040gFTQVVfeXFMT1RHZTdabVZIdXJ6QVNYaUZKQW1PRkZhc1g0UEVfS3dnM0toR29ZYWlhQlNqTFFqWlNLZ2xiR1N3QmEzMHpiQUZHMUVLbU0wY2x0bTg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUtGMHBTN3JhYVhSeHVGVS0yZmRrTVdXVHBMaF9fam01S1EtNU5IMlJPWERnQkM5Ym96bF9iODJJRXh4Z3IzR2QxRVdUWVU5c0FJRVBGT2xfWGt6bzNZRXhvSGlKWkJkOXo3cndCNkEtVF9GUW9vYk51aGgxc2wzRzVPLU1jdlZxNUtaSlVYUk9HSEtaSUVOcWJfYTY2TjgzZld2YVZVSWJETnQ0a0JudzBtY0U2b2dPYTZLSFlJalVGQW9R?oc=5"
    },
    {
-    "date": "2026-12-27 18:29",
-    "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+    "date": "2026-12-28 19:30",
+    "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+    "source": "OilPrice",
+    "topics": [
+     "crude"
+    ],
+    "groups": [
+     "에너지"
+    ],
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html"
+   },
+   {
+    "date": "2026-12-28 12:30",
+    "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
+    "source": "OilPrice",
+    "topics": [
+     "natural gas"
+    ],
+    "groups": [
+     "에너지"
+    ],
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html"
+   },
+   {
+    "date": "2026-12-28 20:55",
+    "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
     "source": "MarketWatch",
     "topics": [],
     "groups": [],
-    "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories"
+    "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories"
    },
    {
     "date": "2026-12-27 17:00",
@@ -113,32 +170,94 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYjhzdS1Ha04zekRwN3BfcjIxVjZ3ZGtSV2U4cWM3dTVFVGxhLTIzYW84T0JqTGpRS2NpdDlOMXQzQmdHMThidjF2cFNMVklxamQyNHE1UjI4UEh2X0paX2Nfakd5XzIxVEhNd3dGLTB6SnlOYmkwak0wWFF2Y3V0T0gteGNWUG8wLTkySmtoaGFOYkZtMkRUcHk2Q1JJQ0QydFJv?oc=5"
    },
    {
-    "date": "2026-12-25 12:02",
-    "title": "달러 7.9% 뛴 해에 원화는 7.8% 강세…반도체·금리·네고의 힘 - 시사프리즘",
-    "source": "구글뉴스:dollar index",
-    "topics": [
-     "원화"
-    ],
-    "groups": [
-     "환율"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QamdmMTYtMWFtTHVVX0tzY1BDblA1UjFtOTczTjZQS0hzR1dUOHpDb2RKRTUzNXM5VTZ3LXVFajY0NmNUVlJlYmNlZkxxc3NJN0FZQXMtRnAzSzVTQmJwVEZoN0NvTlVq?oc=5"
+    "date": "2026-12-28 07:57",
+    "title": "WTI rallies beyond $81.00 as Trump confirms precision strike against Cuba - tmgm.com",
+    "source": "구글뉴스:oil price OPEC",
+    "topics": [],
+    "groups": [],
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUThfUU9IUzc4NndkNDRyb0l0N1ZRV2xYaGxKaFhQOXY3bzhEYjcxdUpfQ2M5V0hSSWVqZzRJYjd2dXZaUEdYejVpN1JZMEFsX0lmcmFaTVdPMUJ1aHZseHJ3T3luUEFqb2d0bW9LRTF3UHRlRVlZZml2T1hjbC1naVNZRFVIU1hNcG85UVdfbzV1S195YVRRQXBhSEtEbkF3RVRva3VwZ25tR3Y1bmJ1Vk03QVlOUkFuZm55cGt4NmhfSmthYTh4TGlBdmU2R3oyTUQ0?oc=5"
    },
    {
-    "date": "2026-12-27 00:00",
-    "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+    "date": "2026-12-28 11:38",
+    "title": "달러인덱스 21개월 만에 최고, 원달러 환율은 왜 1,330원대일까 - EBC Financial Group",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "환율",
+     "달러인덱스"
+    ],
+    "groups": [
+     "금속",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92eGpnaVFmRDZsNXpQbEtkNmYtZkNhc0xELVRIYlJKSHEtMTZmT3NDbzNoWFVVajdHV2hMOXdlckYwb1UwZWtJaWR3SXFUMGJwR3dCNTNnMmkyNTBDd0NaQ3lKc3dVMTNVY01uYVVqUQ?oc=5"
+   },
+   {
+    "date": "2026-12-28 05:50",
+    "title": "미국 달러 지수, 2026년 8% 상승···2027년에도 강세 이어갈까? - Benzinga",
+    "source": "구글뉴스:dollar index",
+    "topics": [],
+    "groups": [],
+    "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcHFKQjNSVll1V1k0MDF6WmJMdE0zc3Ffc3k1STh5alV5N3VXWGd0SU1uSHFzc0ZFTnZiVEtrNUFwY2pFTEt2dEN3MjNrVzAxVWZ4RzdQcTFaakRmdDhTYW14TFMtMTlRbEU2WWZwSTJ6bm9BU25LYXllTzJmb2p0TE1nbjdnaV9BV2hGVnhxYmpheDlISlVwNnFOT2hTZFB2UW1rT2hFZXdKMEZRWkIwWU9qWFlldTRyTlNlR0t6cGZzOGJmVVVzRnJiVC05czJGLXFxOHRuSXo3UHpjUE9KclRWbEg1XzBuYTlzck9XQ05udnpMNFpYekVXcmphVWwtYTRyd2lSdHc2LXpGR2Y3Rnc3eWxENkpFeVgyWGRZYWE4YUZBQ1REOWJfbXVYdm43emVEQng2R1YxcnVXT0ZzcVFpZlZMcFlG?oc=5"
+   },
+   {
+    "date": "2026-12-28 20:00",
+    "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
     "source": "OilPrice",
     "topics": [
-     "opec",
+     "natural gas"
+    ],
+    "groups": [
+     "에너지"
+    ],
+    "link": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html"
+   },
+   {
+    "date": "2026-12-28 18:00",
+    "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+    "source": "OilPrice",
+    "topics": [
+     "natural gas"
+    ],
+    "groups": [
+     "에너지"
+    ],
+    "link": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html"
+   },
+   {
+    "date": "2026-12-28 16:00",
+    "title": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+    "source": "OilPrice",
+    "topics": [],
+    "groups": [],
+    "link": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html"
+   },
+   {
+    "date": "2026-12-28 15:00",
+    "title": "The 10 Biggest Energy Stories of 2026",
+    "source": "OilPrice",
+    "topics": [
+     "crude",
      "barrel"
     ],
     "groups": [
      "에너지"
     ],
-    "link": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html"
+    "link": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html"
    },
    {
-    "date": "2026-12-28 01:22",
+    "date": "2026-12-28 20:42",
+    "title": "Oil prices settle lower, shaking off US strike on Cuba",
+    "source": "Investing원자재",
+    "topics": [
+     "oil price"
+    ],
+    "groups": [
+     "에너지"
+    ],
+    "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234"
+   },
+   {
+    "date": "2026-12-28 02:01",
     "title": "Japan’s megabanks are betting billions on India’s credit boom",
     "source": "CNBC마켓",
     "topics": [],
@@ -146,20 +265,16 @@
     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
    },
    {
-    "date": "2026-12-25 05:00",
-    "title": "Wine investors toast gains after three years in the red",
+    "date": "2026-12-28 02:39",
+    "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
     "source": "FT마켓",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1"
-   },
-   {
-    "date": "2026-12-25 00:57",
-    "title": "Dollar Posts Biggest Annual Gain in Four Years - Seoul Economic Daily",
-    "source": "구글뉴스:dollar index",
-    "topics": [],
-    "groups": [],
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTdxRUtwbUYxTFBTX3pCNVVvZzgwcEE1czJfUHNuRFNGVVJRVGNiYTF4U2xFcXdqUEFxNWx1REVwX1htUjQ2bW1OYXJlSEppTzUwdGw5dW5QcFM2alo2OWFsVUlLSGwwZmRRb3BHbGRJUFBIRGtmQTFpQ1BUbjJDOTR2alVGNXJycjI3OXJjZw?oc=5"
+    "topics": [
+     "bullion"
+    ],
+    "groups": [
+     "금속"
+    ],
+    "link": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1"
    },
    {
     "date": "2026-12-28 00:45",
@@ -186,124 +301,52 @@
     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBncFFkMEhDeWJzZDVCX25yaVNWUkxEeE81bUZXY1BVTkY0b1hFR1paelp0VFBYM3BnWWZuWUxEVkI3YUlla1E?oc=5"
    },
    {
-    "date": "2026-12-25 07:08",
-    "title": "달러 8주 연속 상승세 종료…비트코인 51% 폭등 역사 재현될까 - 코인리더스",
-    "source": "구글뉴스:dollar index",
-    "topics": [],
-    "groups": [],
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13R2t6U1F1QXRzd1M0cVZPRWltMkloTnFjaERYTEdIWHJxb3JZYkgwd3NUUXg0N1Awa0FNdk11RlJ0ZlA4WmJNWXdR?oc=5"
-   },
-   {
-    "date": "2026-12-26 20:00",
-    "title": "The Hidden Cost of the World’s Nuclear Revival",
+    "date": "2026-12-28 19:00",
+    "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
     "source": "OilPrice",
     "topics": [],
     "groups": [],
-    "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html"
+    "link": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html"
    },
    {
-    "date": "2026-12-26 16:00",
-    "title": "7 Commodities That Could Choke the Clean Energy Boom",
+    "date": "2026-12-28 18:30",
+    "title": "India Adds Record Renewable Energy Capacity in 2026",
     "source": "OilPrice",
     "topics": [],
     "groups": [],
-    "link": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html"
    },
    {
-    "date": "2026-12-25 22:00",
-    "title": "World’s Largest Wind Farm Begins Operations in North Sea",
+    "date": "2026-12-28 17:30",
+    "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
     "source": "OilPrice",
     "topics": [],
     "groups": [],
-    "link": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html"
    },
    {
-    "date": "2026-12-25 20:00",
-    "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+    "date": "2026-12-28 17:00",
+    "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
     "source": "OilPrice",
     "topics": [],
     "groups": [],
-    "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html"
+    "link": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html"
    },
    {
-    "date": "2026-12-27 16:30",
-    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-    "source": "Investing원자재",
+    "date": "2026-12-28 16:30",
+    "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+    "source": "OilPrice",
     "topics": [],
     "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html"
    },
    {
-    "date": "2026-12-27 00:00",
-    "title": "Iraq puts security forces on highest alert after militia threat",
-    "source": "Investing원자재",
+    "date": "2026-12-28 14:00",
+    "title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+    "source": "OilPrice",
     "topics": [],
     "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146"
-   },
-   {
-    "date": "2026-12-26 16:04",
-    "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
-    "source": "Investing원자재",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159"
-   },
-   {
-    "date": "2026-12-26 13:18",
-    "title": "Seven killed in strike on school in Yemen’s Taiz, medical sources say",
-    "source": "Investing원자재",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148"
-   },
-   {
-    "date": "2026-12-26 04:24",
-    "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
-    "source": "Investing원자재",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130"
-   },
-   {
-    "date": "2026-12-26 00:36",
-    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-    "source": "Investing원자재",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115"
-   },
-   {
-    "date": "2026-12-25 17:18",
-    "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
-    "source": "Investing원자재",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074"
-   },
-   {
-    "date": "2026-12-28 01:02",
-    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "source": "MarketWatch",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
-   },
-   {
-    "date": "2026-12-28 00:30",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "source": "MarketWatch",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-   },
-   {
-    "date": "2026-12-28 00:15",
-    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-    "source": "MarketWatch",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+    "link": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html"
    }
   ],
   "newsNote": "서수형 팩터(fedPolicy·safeHaven·opec·geopolitics·ecbPolicy 등) 판단용 원재료다. 400여 건에서 추린 것이며 호재·악재 판정은 붙이지 않았다 — 읽고 판단하는 것은 매크로 데스크 몫이다."
@@ -311,25 +354,25 @@
  "contract": "숫자만 제공한다. stance·direction 같은 판정은 넣지 않는다. 매크로 데스크 엔진이 자기 밴드로 판정해야 스코어보드가 자기 룰셋을 채점한다.",
  "factors": {
   "usRates": {
-   "value": 0.0,
+   "value": 0.8,
    "unit": "bp",
-   "fact": "미 10년물 5.028% (전일 5.028%)",
+   "fact": "미 10년물 5.036% (전일 5.028%)",
    "source": "Yahoo ^TNX",
-   "asof": "2026-12-28T10:25:31"
+   "asof": "2026-12-29T06:47:05"
   },
   "riskAppetite": {
-   "value": -0.86,
+   "value": 0.61,
    "unit": "pt",
-   "fact": "VIX 14.82 (전일 15.68)",
+   "fact": "VIX 15.43 (전일 14.82)",
    "source": "Yahoo ^VIX",
-   "asof": "2026-12-28T10:25:31"
+   "asof": "2026-12-29T06:47:05"
   },
   "dollar": {
-   "value": 0.09,
+   "value": 0.34,
    "unit": "%",
-   "fact": "달러인덱스 106.153 (전일 대비 +0.09%)",
+   "fact": "달러인덱스 106.423 (전일 대비 +0.34%)",
    "source": "Yahoo DX-Y.NYB",
-   "asof": "2026-12-28T10:25:31"
+   "asof": "2026-12-29T06:47:05"
   },
   "breadth": {
    "value": 29.7,
@@ -339,63 +382,63 @@
    "asof": "2026-12-17T05:25:55"
   },
   "rateDiff": {
-   "value": -1.5,
+   "value": 0.3,
    "unit": "bp",
-   "fact": "미 10년물 5.028% − 유로존 3.2953% = 173bp (전일 175bp)",
-   "source": "Yahoo ^TNX / ECB Data Portal YC B.U2.EUR SR_10Y 2026-12-23",
-   "asof": "2026-12-28T10:25:31"
+   "fact": "미 10년물 5.036% − 유로존 3.3% = 174bp (전일 173bp)",
+   "source": "Yahoo ^TNX / ECB Data Portal YC B.U2.EUR SR_10Y 2026-12-24",
+   "asof": "2026-12-29T06:47:05"
   }
  },
  "levels": {
   "XAUUSD_FUT": {
-   "last": 3650.7,
+   "last": 3606.4,
    "prevClose": 3646.699951171875,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2026-12-28T10:25:31",
-   "note": "금 · 당일 +0.11% · 선물 Gold Feb 27"
+   "asof": "2026-12-29T06:47:05",
+   "note": "금 · 당일 -1.11% · 선물 Gold Feb 27"
   },
   "USOIL_FUT": {
-   "last": 79.96,
+   "last": 80.16,
    "prevClose": 80.93000030517578,
    "contract": "Crude Oil Feb 27",
    "source": "Yahoo CL=F",
-   "asof": "2026-12-28T10:25:31",
-   "note": "WTI원유 · 당일 -1.20% · 선물 Crude Oil Feb 27"
+   "asof": "2026-12-29T06:47:05",
+   "note": "WTI원유 · 당일 -0.95% · 선물 Crude Oil Feb 27"
   },
   "EURUSD": {
-   "last": 1.0701,
+   "last": 1.0672,
    "prevClose": 1.067463755607605,
    "contract": null,
    "source": "Yahoo EURUSD=X",
-   "asof": "2026-12-28T10:25:31",
-   "note": "유로달러 · 당일 +0.25%"
+   "asof": "2026-12-29T06:47:05",
+   "note": "유로달러 · 당일 -0.02%"
   },
   "NAS100": {
-   "last": 28129.25,
+   "last": 28204.0,
    "prevClose": 28272.5,
    "contract": "Nasdaq 100 Mar 27",
    "source": "Yahoo NQ=F",
-   "asof": "2026-12-28T10:25:31",
-   "note": "나스닥선물 · 당일 -0.51% · 선물 Nasdaq 100 Mar 27"
+   "asof": "2026-12-29T06:47:05",
+   "note": "나스닥선물 · 당일 -0.24% · 선물 Nasdaq 100 Mar 27"
   },
   "XAUUSD": {
-   "last": 3650.7,
+   "last": 3606.4,
    "prevClose": 3646.699951171875,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2026-12-28T10:25:31",
-   "note": "금 · 당일 +0.11% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2026-12-29T06:47:05",
+   "note": "금 · 당일 -1.11% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "XAUUSD_FUT"
   },
   "USOIL": {
-   "last": 79.96,
+   "last": 80.16,
    "prevClose": 80.93000030517578,
    "contract": "Crude Oil Feb 27",
    "source": "Yahoo CL=F",
-   "asof": "2026-12-28T10:25:31",
-   "note": "WTI원유 · 당일 -1.20% · 선물 Crude Oil Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2026-12-29T06:47:05",
+   "note": "WTI원유 · 당일 -0.95% · 선물 Crude Oil Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "USOIL_FUT"
   }
