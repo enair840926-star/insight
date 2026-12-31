@@ -1,0 +1,5522 @@
+{
+ "collected_at": "2027-01-01T04:09:54",
+ "market": "CRYPTO",
+ "derivatives_source": "okx",
+ "usdkrw": 1329.77,
+ "global": {
+  "total_market_cap_usd": 1814424588398.3203,
+  "total_volume_usd": 75071662246.32188,
+  "market_cap_change_24h_pct": -1.554538774856519,
+  "btc_dominance": 54.48,
+  "eth_dominance": 10.65,
+  "active_coins": 20502
+ },
+ "fear_greed": {
+  "value": 19,
+  "rating": "Extreme Fear",
+  "prev": 10,
+  "week_ago": 13
+ },
+ "selected": [
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "rank": 1,
+   "price": 49140,
+   "market_cap": 988915433185,
+   "volume_24h": 32959022745,
+   "change_1h": 0.1241,
+   "change_pct": 1.79309,
+   "change_7d": -0.8734,
+   "ath_change_pct": -61.0246,
+   "reasons": [
+    "관심코인",
+    "거래대금상위"
+   ],
+   "fut_symbol": "BTC-USDT-SWAP",
+   "fut_change_pct": 1.85,
+   "turnover": 9363346666.79776,
+   "mark_price": 49182.8,
+   "open_interest": 34588.132300000136,
+   "funding_rate": 0.0001,
+   "next_funding": "1798790400000",
+   "has_perp": true,
+   "long_short_account": 1.8027,
+   "long_account_pct": 64.32,
+   "long_short_top": 1.4492,
+   "long_top_pct": 59.17,
+   "taker_buy_sell": 0.9494,
+   "oi_change_7d_pct": -1.27,
+   "kimchi": {
+    "upbit_krw": 66306000.0,
+    "global_krw": 65401812,
+    "premium_pct": 1.38,
+    "upbit_change_pct": -1.4,
+    "upbit_turnover_krw": 197395942812.93817,
+    "high_52w": 143050000.0,
+    "low_52w": 56950000.0
+   }
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "rank": 2,
+   "price": 1581.68,
+   "market_cap": 193522194204,
+   "volume_24h": 10615304705,
+   "change_1h": 0.057,
+   "change_pct": 1.55209,
+   "change_7d": 0.5993,
+   "ath_change_pct": -68.02141,
+   "reasons": [
+    "관심코인",
+    "거래대금상위"
+   ],
+   "fut_symbol": "ETH-USDT-SWAP",
+   "fut_change_pct": 1.56,
+   "turnover": 6895836386.058729,
+   "mark_price": 1582.31,
+   "open_interest": 666446.9810000011,
+   "funding_rate": 3.3659903809e-06,
+   "next_funding": "1798790400000",
+   "has_perp": true,
+   "long_short_account": 2.2072,
+   "long_account_pct": 68.82,
+   "long_short_top": 1.7298,
+   "long_top_pct": 63.37,
+   "taker_buy_sell": 2.6152,
+   "oi_change_7d_pct": -2.77,
+   "kimchi": {
+    "upbit_krw": 2134000.0,
+    "global_krw": 2104108,
+    "premium_pct": 1.42,
+    "upbit_change_pct": -0.51,
+    "upbit_turnover_krw": 83853211408.406,
+    "high_52w": 4979000.0,
+    "low_52w": 1744000.0
+   }
+  },
+  {
+   "symbol": "SOL",
+   "name": "Solana",
+   "rank": 7,
+   "price": 59.19,
+   "market_cap": 35331266482,
+   "volume_24h": 3293702698,
+   "change_1h": -0.0936,
+   "change_pct": 0.89766,
+   "change_7d": -3.0641,
+   "ath_change_pct": -79.81988,
+   "reasons": [
+    "관심코인",
+    "거래대금상위"
+   ],
+   "fut_symbol": "SOL-USDT-SWAP",
+   "fut_change_pct": 0.9,
+   "turnover": 1048476040.9428,
+   "mark_price": 59.19,
+   "open_interest": 2989772.740000001,
+   "funding_rate": -1.00177686857e-05,
+   "next_funding": "1798790400000",
+   "has_perp": true,
+   "long_short_account": 3.4969,
+   "long_account_pct": 77.76,
+   "long_short_top": 1.2251,
+   "long_top_pct": 55.06,
+   "taker_buy_sell": 1.2866,
+   "oi_change_7d_pct": 1.27,
+   "kimchi": {
+    "upbit_krw": 79950.0,
+    "global_krw": 78709,
+    "premium_pct": 1.58,
+    "upbit_change_pct": -1.48,
+    "upbit_turnover_krw": 33210910089.16423,
+    "high_52w": 216800.0,
+    "low_52w": 73150.0
+   }
+  },
+  {
+   "symbol": "XRP",
+   "name": "XRP",
+   "rank": 6,
+   "price": 0.736626,
+   "market_cap": 46957428721,
+   "volume_24h": 1338462015,
+   "change_1h": 0.2601,
+   "change_pct": -0.7869,
+   "change_7d": -9.5654,
+   "ath_change_pct": -79.79841,
+   "reasons": [
+    "관심코인",
+    "거래대금상위"
+   ],
+   "fut_symbol": "XRP-USDT-SWAP",
+   "fut_change_pct": -0.77,
+   "turnover": 201289698.639,
+   "mark_price": 0.7366,
+   "open_interest": 83069423.0,
+   "funding_rate": 2.11919305726e-05,
+   "next_funding": "1798790400000",
+   "has_perp": true,
+   "long_short_account": 2.5818,
+   "long_account_pct": 72.08,
+   "long_short_top": 1.0966,
+   "long_top_pct": 52.3,
+   "taker_buy_sell": 1.05,
+   "oi_change_7d_pct": -10.62,
+   "kimchi": {
+    "upbit_krw": 1003.0,
+    "global_krw": 980,
+    "premium_pct": 2.4,
+    "upbit_change_pct": -1.47,
+    "upbit_turnover_krw": 96966291073.52281,
+    "high_52w": 3495.0,
+    "low_52w": 932.0
+   }
+  },
+  {
+   "symbol": "DOGE",
+   "name": "Dogecoin",
+   "rank": 15,
+   "price": 0.04596519,
+   "market_cap": 7225937631,
+   "volume_24h": 385969662,
+   "change_1h": 0.1132,
+   "change_pct": 0.45018,
+   "change_7d": -8.8352,
+   "ath_change_pct": -93.71698,
+   "reasons": [
+    "관심코인",
+    "거래대금상위"
+   ],
+   "fut_symbol": "DOGE-USDT-SWAP",
+   "fut_change_pct": 0.5,
+   "turnover": 169282367.6962,
+   "mark_price": 0.04598,
+   "open_interest": 1045824099.9999998,
+   "funding_rate": 0.0001,
+   "next_funding": "1798790400000",
+   "has_perp": true,
+   "long_short_account": 3.1721,
+   "long_account_pct": 76.03,
+   "long_short_top": 1.1752,
+   "long_top_pct": 54.03,
+   "taker_buy_sell": 1.1584,
+   "oi_change_7d_pct": -2.13,
+   "kimchi": {
+    "upbit_krw": 62.1,
+    "global_krw": 61,
+    "premium_pct": 1.57,
+    "upbit_change_pct": -1.9,
+    "upbit_turnover_krw": 9604917493.67718,
+    "high_52w": 227.0,
+    "low_52w": 57.8
+   }
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "rank": 10,
+   "price": 1025.55,
+   "market_cap": 17537752073,
+   "volume_24h": 1219337222,
+   "change_1h": 1.1952,
+   "change_pct": 8.86292,
+   "change_7d": 31.4427,
+   "ath_change_pct": -67.87039,
+   "reasons": [
+    "급등",
+    "거래대금상위"
+   ],
+   "fut_symbol": "ZEC-USDT-SWAP",
+   "fut_change_pct": 8.72,
+   "turnover": 2810969355.8394,
+   "mark_price": 1025.69,
+   "open_interest": 201569.07,
+   "funding_rate": 0.0001,
+   "next_funding": "1798790400000",
+   "has_perp": true,
+   "long_short_account": 0.5421,
+   "long_account_pct": 35.15,
+   "long_short_top": 0.4262,
+   "long_top_pct": 29.89,
+   "taker_buy_sell": 1.4517,
+   "oi_change_7d_pct": 34.59
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "rank": 11,
+   "price": 69.88,
+   "market_cap": 16410345496,
+   "volume_24h": 1045517371,
+   "change_1h": 0.3855,
+   "change_pct": 8.0405,
+   "change_7d": 1.2418,
+   "ath_change_pct": -28.66472,
+   "reasons": [
+    "급등",
+    "거래대금상위"
+   ],
+   "fut_symbol": "HYPE-USDT-SWAP",
+   "fut_change_pct": 8.0,
+   "turnover": 252503792.78250003,
+   "mark_price": 69.909,
+   "open_interest": 1251522.1,
+   "funding_rate": 0.0001,
+   "next_funding": "1798790400000",
+   "has_perp": true,
+   "long_short_account": 1.6795,
+   "long_account_pct": 62.68,
+   "long_short_top": 0.9791,
+   "long_top_pct": 49.47,
+   "taker_buy_sell": 1.6467,
+   "oi_change_7d_pct": -12.7,
+   "kimchi": {
+    "upbit_krw": 93900.0,
+    "global_krw": 92963,
+    "premium_pct": 1.01,
+    "upbit_change_pct": 5.62,
+    "upbit_turnover_krw": 4681201183.153823,
+    "high_52w": 102500.0,
+    "low_52w": 75700.0
+   }
+  },
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "rank": 82,
+   "price": 0.075014,
+   "market_cap": 605793907,
+   "volume_24h": 358332977,
+   "change_1h": 0.8153,
+   "change_pct": 5.4148,
+   "change_7d": 14.2779,
+   "ath_change_pct": -98.3004,
+   "reasons": [
+    "급등",
+    "거래대금상위"
+   ],
+   "fut_symbol": "STRK-USDT-SWAP",
+   "fut_change_pct": 4.79,
+   "turnover": 492671139.77993,
+   "mark_price": 0.07499,
+   "open_interest": 247672481.0,
+   "has_perp": true,
+   "long_short_account": 0.758,
+   "long_account_pct": 43.12,
+   "long_short_top": 1.1119,
+   "long_top_pct": 52.65,
+   "taker_buy_sell": 1.0742,
+   "oi_change_7d_pct": 19.69,
+   "funding_rate": 5e-05,
+   "next_funding": "1798761600000",
+   "kimchi": {
+    "upbit_krw": 100.0,
+    "global_krw": 100,
+    "premium_pct": 0.28,
+    "upbit_change_pct": 1.21,
+    "upbit_turnover_krw": 25378928158.67894,
+    "high_52w": 115.0,
+    "low_52w": 49.0
+   }
+  },
+  {
+   "symbol": "MAGMA",
+   "name": "Magma Finance",
+   "rank": 95,
+   "price": 2.67,
+   "market_cap": 507858283,
+   "volume_24h": 139549025,
+   "change_1h": 5.6225,
+   "change_pct": -50.56087,
+   "change_7d": 1123.6202,
+   "ath_change_pct": -64.7003,
+   "reasons": [
+    "급락"
+   ],
+   "has_perp": false
+  },
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "rank": 68,
+   "price": 0.34575,
+   "market_cap": 800471217,
+   "volume_24h": 3744851,
+   "change_1h": -4.6893,
+   "change_pct": -30.33826,
+   "change_7d": -33.9113,
+   "ath_change_pct": -93.87337,
+   "reasons": [
+    "급락"
+   ],
+   "has_perp": false
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "rank": 60,
+   "price": 4.1,
+   "market_cap": 1132013525,
+   "volume_24h": 32066401,
+   "change_1h": 1.8738,
+   "change_pct": -9.53348,
+   "change_7d": 4.1087,
+   "ath_change_pct": -23.09454,
+   "reasons": [
+    "급락"
+   ],
+   "fut_symbol": "PIEVERSE-USDT-SWAP",
+   "fut_change_pct": -8.89,
+   "turnover": 51091650.6336,
+   "mark_price": 4.1056,
+   "open_interest": 4142894.0,
+   "has_perp": true,
+   "long_short_account": 0.263,
+   "long_account_pct": 20.82,
+   "long_short_top": 0.7313,
+   "long_top_pct": 42.24,
+   "taker_buy_sell": 1.3581,
+   "oi_change_7d_pct": -7.11,
+   "funding_rate": 5e-05,
+   "next_funding": "1798761600000",
+   "kimchi": {
+    "upbit_krw": 5500.0,
+    "global_krw": 5460,
+    "premium_pct": 0.74,
+    "upbit_change_pct": -4.68,
+    "upbit_turnover_krw": 6723944432.706228,
+    "high_52w": 7330.0,
+    "low_52w": 862.0
+   }
+  },
+  {
+   "symbol": "WLD",
+   "name": "Worldcoin",
+   "rank": 66,
+   "price": 0.224923,
+   "market_cap": 868489623,
+   "volume_24h": 164179531,
+   "change_1h": -0.1376,
+   "change_pct": -8.11357,
+   "change_7d": -15.5579,
+   "ath_change_pct": -98.08423,
+   "reasons": [
+    "급락"
+   ],
+   "fut_symbol": "WLD-USDT-SWAP",
+   "fut_change_pct": -8.17,
+   "turnover": 97300284.9525,
+   "mark_price": 0.2247,
+   "open_interest": 77336675.0,
+   "has_perp": true,
+   "long_short_account": 3.1938,
+   "long_account_pct": 76.16,
+   "long_short_top": 1.8646,
+   "long_top_pct": 65.09,
+   "taker_buy_sell": 1.3111,
+   "oi_change_7d_pct": -11.0,
+   "funding_rate": -0.0006695507539319,
+   "next_funding": "1798790400000",
+   "kimchi": {
+    "upbit_krw": 314.0,
+    "global_krw": 299,
+    "premium_pct": 5.09,
+    "upbit_change_pct": -10.03,
+    "upbit_turnover_krw": 13247957112.602491,
+    "high_52w": 1086.0,
+    "low_52w": 240.0
+   }
+  },
+  {
+   "symbol": "ATOM",
+   "name": "Cosmos Hub",
+   "rank": 93,
+   "price": 0.952439,
+   "market_cap": 523765963,
+   "volume_24h": 41856226,
+   "change_1h": 0.6618,
+   "change_pct": 5.79516,
+   "change_7d": -1.0091,
+   "ath_change_pct": -97.82771,
+   "reasons": [
+    "급등"
+   ],
+   "fut_symbol": "ATOM-USDT-SWAP",
+   "fut_change_pct": 5.72,
+   "turnover": 8226635.2836,
+   "mark_price": 0.9521,
+   "open_interest": 3346186.0,
+   "has_perp": true,
+   "long_short_account": 1.632,
+   "long_account_pct": 62.01,
+   "long_short_top": 1.1707,
+   "long_top_pct": 53.93,
+   "taker_buy_sell": 2.6126,
+   "oi_change_7d_pct": 23.8,
+   "funding_rate": -0.0001153320612644,
+   "next_funding": "1798790400000",
+   "kimchi": {
+    "upbit_krw": 1281.0,
+    "global_krw": 1266,
+    "premium_pct": 1.18,
+    "upbit_change_pct": 3.64,
+    "upbit_turnover_krw": 5435979074.522652,
+    "high_52w": 3954.0,
+    "low_52w": 1200.0
+   }
+  },
+  {
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "rank": 55,
+   "price": 0.00362265,
+   "market_cap": 1255470847,
+   "volume_24h": 189890907,
+   "change_1h": 0.6683,
+   "change_pct": 5.68938,
+   "change_7d": 19.1842,
+   "ath_change_pct": -58.92266,
+   "reasons": [
+    "급등"
+   ],
+   "fut_symbol": "PUMP-USDT-SWAP",
+   "fut_change_pct": 5.6,
+   "turnover": 104893852.37099999,
+   "mark_price": 0.003619,
+   "open_interest": 4880879000.0,
+   "has_perp": true,
+   "long_short_account": 2.1705,
+   "long_account_pct": 68.46,
+   "long_short_top": 0.7692,
+   "long_top_pct": 43.48,
+   "taker_buy_sell": 1.0967,
+   "oi_change_7d_pct": 13.94,
+   "funding_rate": -5.99460111635e-05,
+   "next_funding": "1798790400000",
+   "kimchi": {
+    "upbit_krw": 4.88,
+    "global_krw": 5,
+    "premium_pct": 1.4,
+    "upbit_change_pct": 4.05,
+    "upbit_turnover_krw": 3357581380.3106527,
+    "high_52w": 9.22,
+    "low_52w": 1.76
+   }
+  },
+  {
+   "symbol": "JST",
+   "name": "JUST",
+   "rank": 57,
+   "price": 0.175769,
+   "market_cap": 1172558989,
+   "volume_24h": 20718309,
+   "change_1h": 0.6721,
+   "change_pct": -5.02052,
+   "change_7d": 4.4959,
+   "ath_change_pct": -9.73581,
+   "reasons": [
+    "급락"
+   ],
+   "has_perp": false,
+   "kimchi": {
+    "upbit_krw": 237.0,
+    "global_krw": 234,
+    "premium_pct": 1.4,
+    "upbit_change_pct": -5.95,
+    "upbit_turnover_krw": 679541615.8244295,
+    "high_52w": 263.0,
+    "low_52w": 55.7
+   }
+  },
+  {
+   "symbol": "RAIN",
+   "name": "Rain",
+   "rank": 59,
+   "price": 0.00140118,
+   "market_cap": 1159598296,
+   "volume_24h": 5838132,
+   "change_1h": -0.0294,
+   "change_pct": -4.59822,
+   "change_7d": -12.2775,
+   "ath_change_pct": -92.8012,
+   "reasons": [
+    "급락"
+   ],
+   "has_perp": false
+  },
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "rank": 77,
+   "price": 0.04004812,
+   "market_cap": 665095087,
+   "volume_24h": 14531607,
+   "change_1h": -0.6449,
+   "change_pct": -4.58689,
+   "change_7d": 10.2895,
+   "ath_change_pct": -66.2124,
+   "reasons": [
+    "급락"
+   ],
+   "fut_symbol": "NIGHT-USDT-SWAP",
+   "fut_change_pct": -4.76,
+   "turnover": 3562113.9938999997,
+   "mark_price": 0.039963,
+   "open_interest": 76026100.0,
+   "has_perp": true,
+   "long_short_account": 0.7881,
+   "long_account_pct": 44.07,
+   "long_short_top": 1.5,
+   "long_top_pct": 60.0,
+   "taker_buy_sell": 0.5591,
+   "oi_change_7d_pct": 6.68,
+   "funding_rate": 5e-05,
+   "next_funding": "1798761600000"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "rank": 62,
+   "price": 0.112162,
+   "market_cap": 1019353405,
+   "volume_24h": 90969924,
+   "change_1h": 2.605,
+   "change_pct": -4.14791,
+   "change_7d": 0.0069,
+   "ath_change_pct": -96.8504,
+   "reasons": [
+    "급락"
+   ],
+   "fut_symbol": "ALGO-USDT-SWAP",
+   "fut_change_pct": -4.27,
+   "turnover": 16536676.8,
+   "mark_price": 0.112,
+   "open_interest": 53248190.0,
+   "has_perp": true,
+   "long_short_account": 0.5274,
+   "long_account_pct": 34.53,
+   "long_short_top": 1.3667,
+   "long_top_pct": 57.75,
+   "taker_buy_sell": 1.6002,
+   "oi_change_7d_pct": -5.92,
+   "funding_rate": -0.0002830044593554,
+   "next_funding": "1798790400000",
+   "kimchi": {
+    "upbit_krw": 151.0,
+    "global_krw": 149,
+    "premium_pct": 1.39,
+    "upbit_change_pct": -4.43,
+    "upbit_turnover_krw": 5459328845.157441,
+    "high_52w": 211.0,
+    "low_52w": 95.8
+   }
+  }
+ ],
+ "aggregate": {
+  "counted": 93,
+  "up": 59,
+  "down": 34,
+  "up_ratio": 63.4,
+  "median_change_pct": 0.24,
+  "avg_funding_bp": 0.091,
+  "positive_funding_ratio": 66.7,
+  "not_selected": 75
+ },
+ "kimchi": {
+  "BTC": {
+   "upbit_krw": 66306000.0,
+   "global_krw": 65401812,
+   "premium_pct": 1.38,
+   "upbit_change_pct": -1.4,
+   "upbit_turnover_krw": 197395942812.93817,
+   "high_52w": 143050000.0,
+   "low_52w": 56950000.0
+  },
+  "ETH": {
+   "upbit_krw": 2134000.0,
+   "global_krw": 2104108,
+   "premium_pct": 1.42,
+   "upbit_change_pct": -0.51,
+   "upbit_turnover_krw": 83853211408.406,
+   "high_52w": 4979000.0,
+   "low_52w": 1744000.0
+  },
+  "SOL": {
+   "upbit_krw": 79950.0,
+   "global_krw": 78709,
+   "premium_pct": 1.58,
+   "upbit_change_pct": -1.48,
+   "upbit_turnover_krw": 33210910089.16423,
+   "high_52w": 216800.0,
+   "low_52w": 73150.0
+  },
+  "XRP": {
+   "upbit_krw": 1003.0,
+   "global_krw": 980,
+   "premium_pct": 2.4,
+   "upbit_change_pct": -1.47,
+   "upbit_turnover_krw": 96966291073.52281,
+   "high_52w": 3495.0,
+   "low_52w": 932.0
+  },
+  "DOGE": {
+   "upbit_krw": 62.1,
+   "global_krw": 61,
+   "premium_pct": 1.57,
+   "upbit_change_pct": -1.9,
+   "upbit_turnover_krw": 9604917493.67718,
+   "high_52w": 227.0,
+   "low_52w": 57.8
+  },
+  "HYPE": {
+   "upbit_krw": 93900.0,
+   "global_krw": 92963,
+   "premium_pct": 1.01,
+   "upbit_change_pct": 5.62,
+   "upbit_turnover_krw": 4681201183.153823,
+   "high_52w": 102500.0,
+   "low_52w": 75700.0
+  },
+  "STRK": {
+   "upbit_krw": 100.0,
+   "global_krw": 100,
+   "premium_pct": 0.28,
+   "upbit_change_pct": 1.21,
+   "upbit_turnover_krw": 25378928158.67894,
+   "high_52w": 115.0,
+   "low_52w": 49.0
+  },
+  "PIEVERSE": {
+   "upbit_krw": 5500.0,
+   "global_krw": 5460,
+   "premium_pct": 0.74,
+   "upbit_change_pct": -4.68,
+   "upbit_turnover_krw": 6723944432.706228,
+   "high_52w": 7330.0,
+   "low_52w": 862.0
+  },
+  "WLD": {
+   "upbit_krw": 314.0,
+   "global_krw": 299,
+   "premium_pct": 5.09,
+   "upbit_change_pct": -10.03,
+   "upbit_turnover_krw": 13247957112.602491,
+   "high_52w": 1086.0,
+   "low_52w": 240.0
+  },
+  "ATOM": {
+   "upbit_krw": 1281.0,
+   "global_krw": 1266,
+   "premium_pct": 1.18,
+   "upbit_change_pct": 3.64,
+   "upbit_turnover_krw": 5435979074.522652,
+   "high_52w": 3954.0,
+   "low_52w": 1200.0
+  },
+  "PUMP": {
+   "upbit_krw": 4.88,
+   "global_krw": 5,
+   "premium_pct": 1.4,
+   "upbit_change_pct": 4.05,
+   "upbit_turnover_krw": 3357581380.3106527,
+   "high_52w": 9.22,
+   "low_52w": 1.76
+  },
+  "JST": {
+   "upbit_krw": 237.0,
+   "global_krw": 234,
+   "premium_pct": 1.4,
+   "upbit_change_pct": -5.95,
+   "upbit_turnover_krw": 679541615.8244295,
+   "high_52w": 263.0,
+   "low_52w": 55.7
+  },
+  "ALGO": {
+   "upbit_krw": 151.0,
+   "global_krw": 149,
+   "premium_pct": 1.39,
+   "upbit_change_pct": -4.43,
+   "upbit_turnover_krw": 5459328845.157441,
+   "high_52w": 211.0,
+   "low_52w": 95.8
+  }
+ },
+ "news_stats": {
+  "collected": 534,
+  "stale_removed": 297,
+  "undated": 0,
+  "duplicates_removed": 13,
+  "after_dedupe": 224,
+  "coin_tagged": 171,
+  "selected_for_llm": 35,
+  "selected_coin": 20,
+  "covered": [
+   "BTC",
+   "DOGE",
+   "ETH",
+   "HYPE",
+   "JST",
+   "MAGMA",
+   "NIGHT",
+   "PIEVERSE",
+   "PUMP",
+   "RAIN",
+   "SOL",
+   "STRK",
+   "WLD",
+   "XRP",
+   "ZEC"
+  ],
+  "uncovered": [
+   "ALGO",
+   "ATOM",
+   "M"
+  ],
+  "label_dist": {
+   "중립": 154,
+   "약부정": 17,
+   "약긍정": 46,
+   "부정": 2,
+   "긍정": 5
+  }
+ },
+ "news_selected": [
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "비트코인, 미 이란 공습 검토에도 5만달러선 유지(종합)",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 미국의 이란 추가 공습 가능성에도 장중 5만1000달러선을 돌파했다. 현물 상장지수펀드(ETF)로 자금이 다시 유입되고 대규모 숏(매도) 포지션 청산이 발생하면서 연말 깜짝 랠리가 펼쳐졌다. 31일(현지시각) 코인마켓캡에 따르면 비트코인은 전일 대비 4.45% 상승한 5만828.84달러에 거래됐다. 비트코인은 전날 4만8200달러선까지 밀렸다가 가파르게 반등하며 장중 5만1500달러를 넘어섰다. 지난 9일 이후 22일 만에 5만1000달러선을 회복한 뒤 상승폭을 일부 반납했다. [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185724?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 13:57",
+   "score": 5,
+   "score_hits": [
+    "+돌파",
+    "+상승",
+    "+반등",
+    "+회복"
+   ],
+   "label": "긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "21셰어즈 이더리움 스태킹 ETF, 내년 1월 상장폐지 및 펀드 청산 결정 - 데이터투자",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4MTFaLURaTVFCNE95QVBnZWotSk1sdDJqeE14eUd0dnU2N3liemlkV1JZOTFxcTYzNVVWYmgzbzNudW5qWkNQTWZSMjB3Qk8zaW9femI4djByOXNkSDVhV0JFaU1BVTUxMDIyakdpa1lyMGs?oc=5",
+   "published": "2026-12-29 21:08",
+   "score": -3,
+   "score_hits": [
+    "-상장폐지"
+   ],
+   "label": "부정",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:DOGE",
+   "source_type": "google",
+   "title": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100,000 in 2027 - TradingView",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOX1N0VXVwSGZOaDVYN2szcTV6N01XZ0NlMkhlZUd6WGtTNVFQQjUzR05tejI1blR0aGNfOGRmd3R0MldlY3AxbVhOWjExaUlXTktsTFJKUkwtMVgyVktJRENiYkNTVTFZTGJSaHl6VTlFZFJvaDdUVFpHbEJ5NDNkeGN3ei1LR2lrN1R2c2loSzRXZnU1eS1uRFlmbWhMY19DWjF3bmRVaUh2X1h2SkJVdWpBNk5XQkwxYktxdFY2QXAtUkFMTFluOEJHWEljeEtFZ0k2RXRIUDVudXpWLWxkeU5wWC1HeXpDazVRQXNQcVdkSFNTWXBWNzZFSHhXZUNhaHB6dVdrdw?oc=5",
+   "published": "2026-12-31 01:54",
+   "coins": [
+    "BTC",
+    "DOGE",
+    "ETH",
+    "XRP"
+   ],
+   "score": 3,
+   "score_hits": [
+    "+upgrade",
+    "+rise"
+   ],
+   "label": "긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:ETH",
+   "source_type": "google",
+   "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show - CoinDesk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5",
+   "published": "2026-12-31 16:26",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+jumps"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
+   "summary": "[멕시코=심영재 특파원] 리플이 미국 연방 신탁은행 인가를 획득하면서 엑스알피(XRP)의 연방준비제도(Fed·연준) 결제망 진입 가능성에 관심이 쏠리고 있다. 다만 이번 인가의 직접적인 수혜는 달러 기반 스테이블코인 리플USD(RLUSD)와 디지털자산(가상자산) 수탁 사업에 집중될 것이라는 분석이 나왔다. 31일(현지시각) 미국 금융전문매체 24/7월스트리트에 따르면 미국 통화감독청(OCC)은 지난 10월26일 리플 내셔널 트러스트 뱅크(Ripple National Trust Bank)의 설립을 최종 승인했다. 지난달 30일 OCC가 공개한 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 17:26",
+   "score": 2,
+   "score_hits": [
+    "+수혜"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "XRP"
+   ],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": true,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:WLD",
+   "source_type": "google",
+   "title": "Worldcoin jumps 40.8% while active addresses barely move, Santiment says - Crypto Briefing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Yc3BrMGp1R3FMcTZ4Q0IwZ1gzNGUzaEFIbXVPRThhbkpwS29JYVBxNV83TEdsSWFhd2NTTF9kTTBQNDVKWjRjdUF2aDFmcGRxZ1BEN1g0ekJlLXNFbm5JTHlzeUZGVmJPSWF1U1BGVkNnS0lJNy1JNWN3?oc=5",
+   "published": "2026-12-31 01:36",
+   "coins": [
+    "WLD"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+jumps"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:ZEC",
+   "source_type": "google",
+   "title": "Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally - Yahoo Finance",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3VDRmxiTGpkSmZQVjlhU1E5T1J4T2hrZGZna080bV83bEhjT2FfZEtsRDNlMEVpYmV6SU5xWHhHQXo5VGhmWENKWWRVYWI5cnFsRnFQWjJLcHhIU2sxMC1vVHRqT0d4TmQ4WW1FcGpjOHRiQk45YlRQM0xvSWFPTFNDSld4ZWhjdjRRbnprT3NSNk9uNkxn?oc=5",
+   "published": "2026-12-31 13:43",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+rally"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "published": "2026-12-30 17:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "DOGE",
+    "ETH",
+    "SOL"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 3
+  },
+  {
+   "source": "구글:MAGMA",
+   "source_type": "google",
+   "title": "Magma Finance Price Prediction: MAGMA Surges 318% as Upbit Adds Trading Pairs: What’s Next? - CryptoRank",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbXJ2LWY5Y2lHX0J2V1FkZjFFWm1GNFBWbmpoMUppZHYtcnBTQTJqQThBckFYcnpBWVNUc1AwaGNrVE5Bd0dHc1hDY3VDLURlM2l4SEdmZ2hLOEVjaUJDZi1GMmJxem54d1BDd0dBTGZoOWhlT3I5dEFsZTVYRjZtSGhUUUtselo2bW1HNkF1aUs5T3VkeHVETXlwZWo2am93VVhic0dqMnd6SS16c04zZ2ZKZnhKSmRrLUlfUkZJUVozdw?oc=5",
+   "published": "2026-12-30 11:29",
+   "coins": [
+    "MAGMA"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+surges"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "published": "2026-12-30 17:46",
+   "score": -2,
+   "score_hits": [
+    "-sinks"
+   ],
+   "label": "약부정",
+   "coins": [
+    "RAIN"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "21Shares, ETH·SOL·DOGE 펀드 포함 미국 암호화폐 ETF 폐쇄 9개로 확대 - Cryptopolitan",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QUnlqNW5mZVh6NkU3SjV5LUFaQ2RGd2VVNUhIdEZ0WVI0Q1d6eFZuUTZ5b1ZHdG1nVWhlZGRzWkp6YzBVQUd3SDZ0bnZjbHdsNTBvaFdiRHE5dXRzLVBuM1YxU29aNTlFQ1Jsd3ZpM0YyUVBY?oc=5",
+   "published": "2026-12-30 04:53",
+   "score": 1,
+   "score_hits": [
+    "+확대"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "DOGE",
+    "ETH",
+    "SOL"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 피에버스(PIEVERSE) 15% 급락…4.44달러 회복이 관건 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtcnVibVN1aXJDd2owUkhIUEFzaXE4YWNxd0lzZDFjRXF5NHBXY2J3T0NCT2N6WlV3QWV6TEowZ3pEaE91QUdLUGJB?oc=5",
+   "published": "2026-12-31 13:04",
+   "score": -1,
+   "score_hits": [
+    "+회복",
+    "-급락"
+   ],
+   "label": "약부정",
+   "coins": [
+    "PIEVERSE"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:PUMP",
+   "source_type": "google",
+   "title": "Pump.fun Figures Show 6.6-Fold Rise in Average Daily Perps Volume - The Defiant",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUNhNk5KOFI1MmJFc0lhcmR0Z1lDbmF2dTBFSUlJb1lteHppQkRQZ2ZmOVM2TlQ4ek5tSWc0bnU5RUV3R2NQRWV5M1BTZjBUYm0wOHNzMWhDdzNkQmZWeDl0YnFabkF1MkNmWE9xbldGd0tkcDA5bVBUYUZUZ3VMZGVURm44NUd4ZHNGcUw4dk1LM0lmdmZPZFJFZXpDdw?oc=5",
+   "published": "2026-12-31 19:07",
+   "coins": [
+    "PUMP"
+   ],
+   "score": 1,
+   "score_hits": [
+    "+rise"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 16:59",
+   "score": -1,
+   "score_hits": [
+    "-warns"
+   ],
+   "label": "약부정",
+   "coins": [
+    "ETH",
+    "JST",
+    "RAIN"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:WLD",
+   "source_type": "google",
+   "title": "WLD slides around 10.5% as price holds near $0.2237 session support - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDlHWHN4MGUtMDhrbXY2bWtTMUU1R0w5bHp0SGwwbFNxek9iWUZsLXBTZHlqdnlqSTB2T21VcloyVzFfSWx5R01jLU5VUnotWU5QUFVmS2FEel8zRUt3YkpCUWtYcjVLSVFhSzNRMzBmWWl0VjBpTjJHckR6ZE1rQ1dIdUFkT1ByQkpwcTl3Ujc4aHNOTDlmdlJ4VFM5R091?oc=5",
+   "published": "2026-12-31 17:09",
+   "coins": [
+    "WLD"
+   ],
+   "score": -1,
+   "score_hits": [
+    "-slides"
+   ],
+   "label": "약부정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:MAGMA",
+   "source_type": "google",
+   "title": "Magma Finance's MAGMA token surges about 1,800% in a week amid manipulation concerns - PrimeXBT",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQW1iRlR5Q1I5Tkp2Y0dJcm91ZjdpUWM2THRyN2hJWXZldHlVcDUyV1lDQUxWNm5admJYel9NbTlZaUY3TEwtWER1TFNSelJrTUJBTFc5Zy1QYWtpV2tMU2hURGwzd2ctczNjUTZ4ZHp4d0NtaTdYSW40UVdOb0hMS0phWkVjNk9SZnhaSUJWdERSSm92eHhiTnNFRzNOdHhsWGFneGRRMGwxelU?oc=5",
+   "published": "2026-12-31 16:03",
+   "coins": [
+    "MAGMA"
+   ],
+   "score": 1,
+   "score_hits": [
+    "+surges",
+    "-concerns"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 하이퍼리퀴드(HYPE) 9.61% 솟았다…BTC 5만 1,000달러 변수 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZUVRhRkFjMG5IcV81UjZHeVppTHdCWEtRTklGRUFXWUVPa2tKal8tUlI3TC1oYmM4RzBTbkdLLXlEMzNMWXJXNmpn?oc=5",
+   "published": "2026-12-31 13:02",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "HYPE"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글:STRK",
+   "source_type": "google",
+   "title": "United States dollar - Starknet (USD - STRK) price chart - Business Insider",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNNndpeGl1SVc1dGdfcG50aUNwVUdFRk5MUDQ2dl96S0dnQkpSWnJEMmNKQldWYmNzZUN3STM2QnJOamtNNGZ1Q3ZaaW5Ub2x0b09rZ2prSS1XMUoyUU1GYlExRENZQQ?oc=5",
+   "published": "2026-12-31 04:51",
+   "coins": [
+    "STRK"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:NIGHT",
+   "source_type": "google",
+   "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January - CryptoSlate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkxBZlZoZzVoVnBXSnZ5VmFzbTRpcVNlZmdHTEFzdFpFUHV5SjBqNUp6ZjFoeUVZYXllaXltTy0ydUpNLXVTSlhBWVo5SHUzRHk3a2dMRDh6bzQ2ckcwbXNvMEUyY1RoWjYtaDRZaXZQbkVsV1g4Rjh1TDk2eEN0aGV4aVJNUHpndndhNzNfY2VnWE9PSVBmeXZXSFlmUjJ5VkJFVzBuWlBKdW9MLTRBa1pmM1lFUQ?oc=5",
+   "published": "2026-12-31 12:00",
+   "coins": [
+    "BTC",
+    "NIGHT"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:PIEVERSE",
+   "source_type": "google",
+   "title": "1 PIEVERSE to P27 - Pieverse Token to P27 Live Exchange Rate - Bleap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HNHM3bGVHM295TnhBMngyVFRQZTFCMUxLYzFFc0Nuc3Z4WWNTZXY5VURXWkxKWlY5ME1HRVNVUmZkOWRZRnV0RlZjZVFzVjdET3pSenMtb3M5dzZtVHVPSTNUVFAyZw?oc=5",
+   "published": "2026-12-31 09:16",
+   "coins": [
+    "PIEVERSE"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "ETF 자금 유출과 펀드 청산: 지지선이 주목받는 가운데 ETH는 최근 상승분을 지킬 수 있을까? 주간 전망 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWtVLTZxX1R5eGlYeURCT1JkREVwaFptSUJaNmtuMEVUdzBlTm9iRXdHay0wT1VJTmo2SEVxNlpRMDNsLVd1RzJpeV95LUhFS1VjbG1tUjVDUkdlLXQwQW42NUtmcjdmUlZYc2U3bERGQlZFdGNLS2ZYUlpqdnQ1VnVTNWM4MGpQQU82QXJ1VFlfTXVzbHZjZjFZV3Y4M0xrb1hLdQ?oc=5",
+   "published": "2026-12-30 10:22",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "블랙록, 현물 ETF 연초 수익률 마이너스…토큰화 확대 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81OVZnZHVFYzhVRTNJa3otdnhzMUdzZlBLQzhjcTZtMS1hR1lvMzVQbTJMS0h2TUZMVjZGZUJya2hpZE0wZmxybVIyemRHZjRsOEkxNU5mczVEWXhNR2c4QtIBZkFVX3lxTFA2cDNvVHJWWlVQYkhrdU4ybTltSERadW13MDFFc3ZpekZyRlZySE9ZQm9qYXgtY0V2RGdqRExScm4yYkFEdHFPNVJEQkc3M3NwS2lxSlExc2JKTnc2LXNybGJLZF9GQQ?oc=5",
+   "published": "2026-12-30 15:35",
+   "score": 1,
+   "score_hits": [
+    "+확대"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+   "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "published": "2026-12-30 17:22",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "규제",
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+   "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 18:00",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+   "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+   "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 12:40",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+   "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+   "published": "2026-12-31 14:54",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+   "summary": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+   "published": "2026-12-31 14:37",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 카르다노(ADA) 숏 청산에 뛰었다…0.1280달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0bUMyMjJXbldRMFpYaWp6SjFBNTJxZzRyb3hDejFEci00V3hnb1pXaWppUFljV3NUSlotSDgwdEpkX2NuX1psb1pB?oc=5",
+   "published": "2026-12-31 06:04",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 유니스왑(UNI) 숏 청산 타고 뛰었다…5.23달러 넘을까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WbXJHNEJ6SUo1RzJwelgyY055WXUtcDk0bDFCcHdma29Gdjd6bFJEVWxPRndfekVOLXgzd3htZFVSU2d6VS1oc2tn?oc=5",
+   "published": "2026-12-31 13:08",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:BTC",
+   "source_type": "google",
+   "title": "Crypto Hack Losses Tripled to Record $10 Billion in 2026 - PYMNTS.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnVncUVLUFNMZ1hpQ3NoTlFJUWlGOTFWRXFQNDdRUGhtbHlfMVM3NnpGZVVYVHFKSzlCWERFaUVQdGtSdS00Yno1MEt2R3R6aGtXUC1SWEp0cU81N3g0cTNFWjVEQkJGWm1sNklfZm1hNVROOWxPV3MtVUJGYUlfTnVuYnRZRGpiU3ptNktaVUdra3g0VnRYZ21mWC1wYkVD?oc=5",
+   "published": "2026-12-31 18:59",
+   "coins": [],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+   "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+   "published": "2026-12-30 01:07",
+   "score": -2,
+   "score_hits": [
+    "-lawsuit"
+   ],
+   "label": "약부정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 바이낸스코인(BNB) 반등…460.28달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xa1dWcVNhOV94b2gza25oc1ZlSU9yMDd5dDlPMzFlazNoaVNobFBlRkZ1ZlEwSUVoZE51MktHTkNSLW1nV054enNn?oc=5",
+   "published": "2026-12-31 06:13",
+   "score": 1,
+   "score_hits": [
+    "+반등"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+   "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+   "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+   "published": "2026-12-29 09:17",
+   "score": 2,
+   "score_hits": [
+    "+acquisition"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 캔톤(CC) 급락 딛고 10% 뛰었다…0.0924달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85ZWpHcmxXdHYzSktaQjBubmNUajk2eHAzSE80SXdZeXloNmZqNmVhY0IzYkFFY1h6Z1J1bGJVR2lIMEtZdG9aS2Vn?oc=5",
+   "published": "2026-12-29 13:04",
+   "score": -2,
+   "score_hits": [
+    "-급락"
+   ],
+   "label": "약부정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:MAGMA",
+   "source_type": "google",
+   "title": "Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest - BeInCrypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcDRZSDN6elpJUUFaa0U1aHRYM0ZyQldFeFYtMlBfb1hTbERlVjVKVi1uNTZNMVdHOW9LdkxCcUlXQVlhUVZha1dkS2FBaWd1a2RNeEtiQmk4NUNvS2QyQmxneVc?oc=5",
+   "published": "2026-12-31 10:59",
+   "coins": [],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  }
+ ],
+ "news_all": [
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+   "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 18:00",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+   "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 17:32",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 16:59",
+   "score": -1,
+   "score_hits": [
+    "-warns"
+   ],
+   "label": "약부정",
+   "coins": [
+    "ETH",
+    "JST",
+    "RAIN"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 14:10",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "규제"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+   "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+   "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 12:40",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+   "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 12:30",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 10:25",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 08:38",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+   "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 05:09",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31 02:14",
+   "score": 2,
+   "score_hits": [
+    "+rally"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
+   "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 23:26",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+   "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 22:11",
+   "score": -1,
+   "score_hits": [
+    "-concerns"
+   ],
+   "label": "약부정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 21:46",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+   "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 20:04",
+   "score": 1,
+   "score_hits": [
+    "+gains"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "ZEC"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+   "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 19:38",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 19:09",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bittensor co-founder pledges to repay users after $39M hack",
+   "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
+   "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 18:25",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 16:21",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 15:59",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+   "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
+   "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 13:48",
+   "score": 2,
+   "score_hits": [
+    "+upgrade"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "ZEC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+   "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
+   "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 13:07",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
+   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 13:03",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 11:44",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
+   "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 11:00",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "기관자금"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
+   "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+   "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 10:25",
+   "score": -2,
+   "score_hits": [
+    "-weak",
+    "-pressure"
+   ],
+   "label": "약부정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 10:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+   "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
+   "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 08:09",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+   "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 07:44",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 03:58",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "SOL"
+   ],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "source_type": "rss",
+   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30 01:54",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+   "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+   "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+   "published": "2026-12-31 18:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+   "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+   "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+   "published": "2026-12-31 16:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+   "summary": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+   "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+   "published": "2026-12-31 14:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "summary": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "published": "2026-12-30 20:56",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "RAIN"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+   "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
+   "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+   "published": "2026-12-30 18:46",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "published": "2026-12-30 17:46",
+   "score": -2,
+   "score_hits": [
+    "-sinks"
+   ],
+   "label": "약부정",
+   "coins": [
+    "RAIN"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "published": "2026-12-30 17:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "DOGE",
+    "ETH",
+    "SOL"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 3
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+   "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "published": "2026-12-30 16:36",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "SOL"
+   ],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+   "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+   "published": "2026-12-30 11:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "published": "2026-12-29 21:36",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+   "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
+   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "published": "2026-12-29 20:34",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+   "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
+   "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "published": "2026-12-29 20:08",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+   "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
+   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+   "published": "2026-12-29 19:16",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+   "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
+   "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+   "published": "2026-12-29 18:31",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+   "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
+   "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+   "published": "2026-12-29 17:30",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+   "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+   "published": "2026-12-29 16:34",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+   "summary": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
+   "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+   "published": "2026-12-29 12:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "Decrypt",
+   "source_type": "rss",
+   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+   "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
+   "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+   "published": "2026-12-29 12:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+   "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+   "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+   "published": "2026-12-31 19:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+   "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+   "published": "2026-12-31 17:41",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+   "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries. In 2026, Treasuries peaked in […]",
+   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+   "published": "2026-12-31 17:00",
+   "score": 2,
+   "score_hits": [
+    "+rises",
+    "+growth"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+   "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+   "published": "2026-12-31 14:54",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+   "summary": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+   "published": "2026-12-31 14:37",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+   "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+   "published": "2026-12-31 09:13",
+   "score": -3,
+   "score_hits": [
+    "-fraud"
+   ],
+   "label": "부정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+   "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
+   "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+   "published": "2026-12-31 07:42",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+   "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "published": "2026-12-30 22:31",
+   "score": 1,
+   "score_hits": [
+    "+recovery"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+   "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+   "published": "2026-12-30 22:00",
+   "score": 2,
+   "score_hits": [
+    "+upgrade"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+   "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+   "published": "2026-12-30 19:13",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "The Trillion-Dollar Haircut",
+   "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024. Centralized exchange (CEX) activity also declined alongside price, with […]",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+   "published": "2026-12-30 17:35",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+   "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "published": "2026-12-30 17:22",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "규제",
+    "스테이블코인"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+   "summary": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+   "published": "2026-12-30 15:40",
+   "score": 1,
+   "score_hits": [
+    "+beats"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+   "summary": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+   "published": "2026-12-30 14:46",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+   "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
+   "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+   "published": "2026-12-30 09:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+   "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+   "published": "2026-12-30 01:07",
+   "score": -2,
+   "score_hits": [
+    "-lawsuit"
+   ],
+   "label": "약부정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+   "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+   "published": "2026-12-29 18:54",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+   "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "published": "2026-12-29 16:17",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+   "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+   "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+   "published": "2026-12-29 09:17",
+   "score": 2,
+   "score_hits": [
+    "+acquisition"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "TheBlock",
+   "source_type": "rss",
+   "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+   "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+   "published": "2026-12-29 08:12",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "메타 AI 수장 “인간은 너무 멍청해”…녹취 유출에 사과",
+   "summary": "[블록미디어 이정화 기자] 메타의 인공지능(AI) 사업을 총괄하는 알렉산더 왕 최고AI책임자(CAIO)가 인간의 지적 능력을 비하하고 AI가 기업가를 대체할 것이라는 취지로 발언한 녹취가 공개되면서 논란에 휩싸였다. 소수의 빅테크 기업이 전 세계 부를 흡수할 가능성도 언급했다. 지난 30일(현지시각) 디크립트에 따르면 왕은 올해 여름 스타트업 창업자들이 참석한 비공개 행사에서 “인간은 너무 멍청하다. AI는 분명 인간보다 사업을 더 잘하게 될 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185759?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 19:07",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "미 핀센, MEXC 자금이체 금지 내년 2월로 재연기",
+   "summary": "[블록미디어 이정화 기자] 미국 재무부 산하 금융범죄단속네트워크(FinCEN·핀센)가 글로벌 디지털자산 거래소 MEXC에 대한 자금이체 금지 조치 시행을 내년 2월8일로 연기했다. 이번이 두 번째 30일 유예다. 31일(현지시각) 크립토폴리탄에 따르면 핀센은 전날 수정 명령을 통해 내년 1월9일로 예정됐던 MEXC 관련 자금이체 금지 조치의 시행일을 2월8일로 변경했다. 제나 카사노바 핀센 국장 대행이 서명한 수정 명령은 시행일을 제외한 지난달 6일 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185752?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 19:05",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "세일러 “2140년 비트코인 발행 끝나도 네트워크 더 강해진다”",
+   "summary": "[멕시코=심영재 특파원] 대표적인 비트코인(BTC) 강세론자인 마이클 세일러 스트래티지 회장이 마지막 비트코인이 채굴되는 2140년에도 네트워크가 정상적으로 작동하며 보안은 더욱 강화될 것이라고 전망했다. 비트코인 창시자 사토시 나카모토의 것으로 추정되는 비트코인도 이동하지 않을 것으로 내다봤다. 31일(현지시각) 비트코인닷컴에 따르면 세일러 회장은 지난 24일 X(옛 트위터)를 통해 “2140년에 대한 나의 예측은 마지막 비트코인이 채굴되고 나서도 다음 블록은 여전히 생성된다는 것”이라고 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185746?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 19:03",
+   "score": 1,
+   "score_hits": [
+    "+강세"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "트론, 내년 1월25일까지 노드 의무 업그레이드",
+   "summary": "[블록미디어 이정화 기자] 블록체인 플랫폼 트론(TRON)이 거래 보안과 네트워크 운영 효율성을 강화하기 위한 의무 업그레이드에 나섰다. 자체 내장형 거래소인 뱅코르(Bancor)의 단계적 폐쇄 방안도 추진한다. 31일(현지시각) 크립토폴리탄에 따르면 트론 개발자 커뮤니티는 지난 21일 새로운 노드 운영 소프트웨어인 ‘그레이트보야지(GreatVoyage) v4.8.3’을 공개했다. 노드 운영자는 내년 1월25일 오후 11시59분(싱가포르 시각)까지 업그레이드를 완료해야 한다. 기한을 넘기면 블록체인 네트워크와의 동기화가 중단될 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185741?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 19:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "이란 공습 우려에 다우 710p 하락…비트코인 4만9000달러 방어",
+   "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕증시가 미국의 이란 추가 공습 가능성과 국제유가 급등 여파로 나흘 연속 하락세를 이어갔다. 반면 비트코인은 장중 5만1000달러를 돌파한 뒤 상승폭을 일부 반납했지만 뉴욕증시와 차별화된 흐름을 나타냈다. CNBC에 따르면, 뉴욕증시 오후 1시 무렵 다우존스30산업평균지수는 전장보다 710.74포인트(1.42%) 하락한 4만9251.8을 기록했다. 스탠더드앤드푸어스(S&P)500지수는 110.59포인트(1.51%) 내린 7220.85를, 기술주 중심의 나스닥종합지수는 435.46포인트(1.76%) 떨어진 2만4294.4를 나타냈다. [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185811?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 18:18",
+   "score": 3,
+   "score_hits": [
+    "+급등",
+    "+돌파",
+    "+상승",
+    "-하락",
+    "-우려"
+   ],
+   "label": "긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
+   "summary": "[멕시코=심영재 특파원] 리플이 미국 연방 신탁은행 인가를 획득하면서 엑스알피(XRP)의 연방준비제도(Fed·연준) 결제망 진입 가능성에 관심이 쏠리고 있다. 다만 이번 인가의 직접적인 수혜는 달러 기반 스테이블코인 리플USD(RLUSD)와 디지털자산(가상자산) 수탁 사업에 집중될 것이라는 분석이 나왔다. 31일(현지시각) 미국 금융전문매체 24/7월스트리트에 따르면 미국 통화감독청(OCC)은 지난 10월26일 리플 내셔널 트러스트 뱅크(Ripple National Trust Bank)의 설립을 최종 승인했다. 지난달 30일 OCC가 공개한 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 17:26",
+   "score": 2,
+   "score_hits": [
+    "+수혜"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "XRP"
+   ],
+   "topics": [
+    "스테이블코인"
+   ],
+   "is_macro": true,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "비트코인 5만달러 회복에도 활성 주소 8년 만에 최저",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 5만달러선을 회복했지만 네트워크 활성 주소 수는 약 8년 만에 최저 수준으로 떨어졌다. 거래 수수료도 2020년 1월 이후 최저치를 기록하면서 최근 가격 반등이 온체인 수요 회복보다 거래소 내 매수세에 주로 의존하고 있다는 분석이 나왔다. 31일(현지시각) 코인텔레그래프에 따르면 온체인 분석 플랫폼 크립토퀀트의 기고자 크립토온체인(CryptoOnchain)은 지난 29일 기준 비트코인 일일 활성 주소의 7일 이동평균이 57만3500개로 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185731?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 14:09",
+   "score": 2,
+   "score_hits": [
+    "+반등",
+    "+회복"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "비트코인, 미 이란 공습 검토에도 5만달러선 유지(종합)",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 미국의 이란 추가 공습 가능성에도 장중 5만1000달러선을 돌파했다. 현물 상장지수펀드(ETF)로 자금이 다시 유입되고 대규모 숏(매도) 포지션 청산이 발생하면서 연말 깜짝 랠리가 펼쳐졌다. 31일(현지시각) 코인마켓캡에 따르면 비트코인은 전일 대비 4.45% 상승한 5만828.84달러에 거래됐다. 비트코인은 전날 4만8200달러선까지 밀렸다가 가파르게 반등하며 장중 5만1500달러를 넘어섰다. 지난 9일 이후 22일 만에 5만1000달러선을 회복한 뒤 상승폭을 일부 반납했다. [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185724?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 13:57",
+   "score": 5,
+   "score_hits": [
+    "+돌파",
+    "+상승",
+    "+반등",
+    "+회복"
+   ],
+   "label": "긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "비트코인 거래 순서 따라 양도차익 ‘4배’ 차이",
+   "summary": "[멕시코=심영재 특파원] 캐나다에서 동일한 가격과 수량으로 비트코인(BTC)을 매매하더라도 거래 순서에 따라 양도차익이 최대 4배까지 달라지는 사례가 제시됐다. 내년부터 디지털자산 거래정보 보고제도가 시행되지만 거래소가 제출하는 연간 거래 내역만으로는 정확한 양도차익을 산출하기 어렵다는 분석이다. 31일(현지시각) 크립토슬레이트는 캐나다 국세청(CRA)의 과세 규정을 적용한 가상 거래 사례를 통해 매매 순서에 따른 양도차익 차이를 분석했다. 매수 먼저 하면 5000달러…매도 먼저 하면 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185720?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 13:41",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "블록미디어",
+   "source_type": "rss",
+   "title": "2026년 디지털자산 승자는 ‘바이백·프라이버시’⋯펀더멘털이 갈랐다",
+   "summary": "[블록미디어 양원모 기자] 2026년 디지털자산(가상자산) 시장에서 비트코인(BTC)보다 높은 수익률을 기록한 토큰은 분석 대상의 26%에 그쳤다. 시장 전반이 약세를 보인 가운데 자체 토큰 매입(바이백)과 거래 수수료 수익, 프라이버시 기능 등 뚜렷한 가치 창출 요인을 갖춘 프로젝트들이 상대적으로 선전했다. 비트코인이 시장의 방향을 결정했지만 개별 토큰의 성과는 펀더멘털과 독자적인 성장 동력에 따라 갈렸다는 분석이다. 그레이스케일 리서치는 30일 공개한 [...]",
+   "link": "https://www.blockmedia.co.kr/archives/1185499?utm_source=general&utm_medium=rss",
+   "published": "2026-12-31 12:30",
+   "score": 0,
+   "score_hits": [
+    "+성장",
+    "-약세"
+   ],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "비트코인, BTC 숏 포지션 3억5,000만 달러 청산되며 잠시 5만1,000달러 돌파 - TradingView",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UdlB5ek1VaFNXWFo4OUF0anVFVE1UdnotTTRCUW13amFUT0FvQnVTaExRUldlam5PeHdwX09SSTFOcHZWYlhuNzRaLXVva1B2WEhzWDlaYU5ZcTdzRlNXcWtNbjhraUNWMGV2Rjl3WQ?oc=5",
+   "published": "2026-12-31 05:26",
+   "score": 2,
+   "score_hits": [
+    "+돌파"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "Bitcoin pulls back 61.20% from the October 2025 peak and opens a deviation of 18.42 percentage po... - CryptoQuant",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS0ZDTWtFcEV3d0JvaGpDRWFrRWsxYnVkeVBrUHgtMFBOcEc2bWxrOHVIcmxheTZZQ0dqZ1ozNTdvU0FReUlidGF6am1iMFZLNENSM1VnZEd6bUI3ekgxd0xwZk1hbU5tOWFXMThNQTl5V1hfT29zdFp1emZWUUYtSVpQN29sS2lsZ2E1RVYyN2JrbkhiN3BPRlNWQnZfa3VsT3FVcnU2dDE5R3lYanN1Tmg1S2Fkc2JNSjNnT201THdONW5sMFgwMTF5c3ZzT2pDclhEMDE5Q0JMYlYwN1RIN1FWLUJlZw?oc=5",
+   "published": "2026-12-30 19:03",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "Bitcoin Price Forecast: CryptoQuant sees BTC reaching $84K in 2027 as bottoming continues - tmgm.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSjNJTVRSLXlLWTdFMkEzeXlWeE1mcGhMbnV4RWJWUWVYQnNtcnBialVSbVN4eWhUcUROdE5HS2tsT0JiVEc0WHRQeTNuMklHZmtiazVFNFU3dGN1ZE5tZWg4NWFzRXh3VjdGbVljZ2tSOGg2ODdOM3p1T1U4RUFMUmtIaUVqaDVVQ2Mxc3pLMTlfLXg2azZnOURfT2xGeTlLeHA5RHpsR1Y1NlFFMnI0clRoRTFfNHRILXNMMFBzVHJUU3M2NWVhdmdyM2VHRGFMcGlkZURBM1E2NVd1Z2J1dkwwRTZoS2tO?oc=5",
+   "published": "2026-12-31 07:58",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "비트코인 시세 오늘 상승 이유는? 양자 타협과 스퀴즈 - FinanceFeeds",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yN29uek9fWnNKOW5sS1o3SU9YOWEzS1JsZTlGSFhSMmdoeHJyR3hpQ0dkcDJkWmtzaV9ISldDRVpqOFI0ZWVXM3FjNU90RkRES3djb2NJN0dVOEdPR3c1SkczXzlvcGNjSmw0d3RiSmkzaDlZYWlQM3doc21Wdw?oc=5",
+   "published": "2026-12-31 08:00",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "Bitcoin Seen Stuck in $40,000-$50,000 Range Through First Half of 2027 - Seoul Economic Daily",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0pxM2tubkt6ZXY3eWJuOFpOTG40eGtpMlkybFVQSG5WZmtZNzY3R3U5bEx2OHh1LVo1RkctdDNLb3VhVHd1VzZQeVhOeGZXTDA0MjhFMXliT01WdTFJLVVpa3ZxcFgzbWJOeFF4cFlrekNjcTNEVE5UbFF4ZnNLTWppemlpdjBydG5JRF9XbUxWX29aakhEdXAyNFhzNXFEOVE?oc=5",
+   "published": "2026-12-30 09:14",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "Crypto Today: Bitcoin, Ethereum, Ripple – Relief rebound builds strength - tmgm.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0ljeUYwQ1dzQjNDcjl3aVBjajBDeEVfQl9HRE5VbUgtamZIdW5NWGZxelcwNTNVN1V4ekI3Nlc3NGpsN21SZFF4Q0pXOVhWRmR0SVFiR3hIeFZHUmFha0pOck9JMVJVOW4zSnN6Snozb1lHVXFVcUhsbXdHc3ZvRXJlczhOcmJzYld5eFRwbmtBNV9TV2l4QlBOZzFRM0JtbGtlMjFiVWh2SUplUlBLMUltQk81X2J4RVBwWmZ3SlR6T3BIMmNvd0dzYVFZZw?oc=5",
+   "published": "2026-12-31 10:59",
+   "score": 1,
+   "score_hits": [
+    "+rebound"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "Bitcoin Price Forecast: BTC eyes $51K breakout as ETF inflows and spot demand recover - tmgm.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbGZfcUxaTGFEZDZadmtYSFBpbnRYWFJVNzh6QzV3UFMzdnJHZ0FxTl93aVBFQVJyb1ZZOW1jWlh3bUhoRVloQzJfTFA0R05XUXpkRVRScjVEemp4a3RlbHR0VlBIaG9kd3ltWDM1UFdjQmptOHhYaEoxc3QwbFJVVE1IbGU3THMxNlhyckI3TjVpY1JUMm5EUWZkU2Mxcm5CakJMWlYyd0M5bEhwX1gzRmxxaE5JckxoYklxTTZwUml0b2xCR2tkQzRqUHFoU2hDMVd1cWxWSlVMeHlLQXRQMy1qWQ?oc=5",
+   "published": "2026-12-30 01:08",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "솔라나·XRP·비트코인, 개당 가격만으론 가치 판단 어려워 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0ZGJ5NDZfY3BLeWx4aUFqZllxQ3B3QWYxMXV3Q2NvSXNEUzctaXNaeTlISFhyWkxWLU1NVm5DcFR6YnRSdGlaOUtRM1J2TEVfRVZZRGV0VWRTRkZuMlJCcdIBZkFVX3lxTFBPU3NOamR3cFh1YW5HYVMwYkp6NjN0RnlxY0Njb0ZKODI1dzBhTVlsb0s5UWQ4ZTlXdWRHUGxmel9BZzNmS3dGQ1gxclphdzFNb2FUS25JMWdCRDVXbndmNy1hYnlzZw?oc=5",
+   "published": "2026-12-31 12:17",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "SOL",
+    "XRP"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "이더리움 가격 전망: 상승세 속 $1,682 저항선 돌파에 주목 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE9uQVRLOG9QbktHOUNzUFVxQmJEWVJkRUREbXE1VlFsZzdZSnpNdG1yNTJubldNS2hlZmM1OXIyTTZRT3NFLVd3NnpBUThXZlV3T2gzeW9sSHlhUWx4VVVyLXlmUGlKUXJKRHM1VVVRa2RTenBjbUJCaTU5N2pMYnlyWC1FZGsyVTR2UTJlQmNZR2Y1MjFiUlNHWmJDTzYyS2N3Mg?oc=5",
+   "published": "2026-12-31 06:13",
+   "score": 3,
+   "score_hits": [
+    "+돌파",
+    "+상승"
+   ],
+   "label": "긍정",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "Core 기술적 분석: 매도세가 우세한 가운데 가격이 $0.0073 지지선을 시험 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmw3ZFlEbEZqcGFqLS1YeUhBVGlBSmRrTU5CeFRrdU0wYnlTbVBLYlQyZkVxUkoyTGtISjN2S2NkWmNyb0doemk2SjZrSVlRV0cxYUFFRVhESnBmajV3YTlPV1FNRDMyZ0E4Z2xFNEwwcFRqRmdjN0RYU09LQlRNZk13VjNqcExoOERZVFF3dG1TRUdvRnY1NnJNaU9lY3V6VmcyRnNR?oc=5",
+   "published": "2026-12-31 08:25",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "오늘 비트코인(BTC) 가격: 양자 내성 강화로 5만 1천 달러 돌파하며 새로운 상승세 시작 - Brave New Coin",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2Ryd0oyNE04c1VhWXRtdU1fcTc3RlQxc2pyS0RFVW5xZUx3QW9CWVQwMk9jQ3Jua2hnOU1FeWk1NG0tT2VqeEw5VGhIamRBT2NSWW1UUjZxaF80ZkdGSXRVZXFVcFFVNkJIdDBnWkhSZG5Uajl5SDFWNVR0US1mNGg1Y3FRcm56S3AxR3k3U3NkYS1LWnd0OGdsdVUzYVdMTl9zNDlpeDJESVFlQUN0MV80SXNZc0VTTS1tQ09TVQ?oc=5",
+   "published": "2026-12-31 04:12",
+   "score": 3,
+   "score_hits": [
+    "+돌파",
+    "+상승"
+   ],
+   "label": "긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "AAVE 97.94달러: CMC 데이터에서 주목받는 가격 변동과 거래대금 | 주요 뉴스 | 코인마켓캡 - CoinMarketCap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wUzJLVlc1Tm5WV1hPRHVTZHFWYkdvZG1fdXdlN3dNYjdVMUQwenNyOHV5VmJkTTBkVUlkLXN5Z1VwWEZMcTZrWHVIb3Q3SjBPR2tQYmFIYzUxN1NnbVJmWkdWOU1qc0tRYUREUjVPR3BCb1Z4?oc=5",
+   "published": "2026-12-31 00:33",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "은 가격 전망: 반등 주춤에 40.60달러 지지선 위태 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUTAyRTdqR09ZRVNtajlVa2lYTGpoV1hmbV82V3VNV19jczBmQUFoc0h4T0tkdHZRWkxBRy00NFRiV2RMRWFnX2N3bTR5aGRZYzdTclpvY1VablJZLWd2amNkM2ItNGFlVEp2NkVvN1ZfS3k3SGd0MmR1WHhvQ3BPUHU1ekJHcFdNSVhpOXdRRFE4VExZWmNMLXQ1d1I?oc=5",
+   "published": "2026-12-30 15:46",
+   "score": 1,
+   "score_hits": [
+    "+반등"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "주요 암호화폐 3종 가격 전망: 비트코인, 이더리움, 리플 – BTC·ETH·XRP 매수세 약화 - www.tmgm.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZEQyODltcGVUdmxjR1hEektuOG9Wa3BmazkwXzkzc29WNTdyLWtYaExzU21BdTA0QmtkV29MMl9XVFhzTm83T1hHNzlDUXgwQmlrMmFnandaeVhrZ0VidHBOaHF1WjdwTWNpSnE4UmxtNF9HU295QUI0UjVXVFhKdzYwLWh1M2ZDdFVvd1NpZTUtNjlJM18walVjWHV4ZjJ5ck5TQ2l0aGJiUDZSTFZ6dFhaU3RFZkU5RmExOXIyTTREYXFHSmJxaGxJc3liUE45eDJfU2Z2dFJYc2x0WUhaZzhhaWJSenM?oc=5",
+   "published": "2026-12-30 04:57",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:bitcoin price",
+   "source_type": "google",
+   "title": "비트코인은 2026년에 사상 최대 가격 하락을 경험할 것으로 예상됩니다. - Vietnam.vn",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wcFpJeV9ndEc4YS1PN2Joc200cTNaV2RJLUxUaDFMZzJKSndxb3RSWFNpLTAyQTlJdEtqenpJOHZJR2NPRUNoZVU0TjFMZ05PMFVlemV2bmxtZWVadVlLMnZvOFdiM01keklDb1hIb1l4UQ?oc=5",
+   "published": "2026-12-30 12:54",
+   "score": 2,
+   "score_hits": [
+    "+사상 최대",
+    "-하락"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "美 이더리움 현물 ETF, 2190만달러 순유입…이틀 연속 유출세 끊어 - 블루밍비트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YMnY1S3lLc3ppME5kWGtRY2t2bnV5TmRPeDlpNlVGaS00c1Z0SWw5bk1LVE1rV04yTFdYcHRUaUhVcGc2QmlraWN6cUJRdU5B?oc=5",
+   "published": "2026-12-31 05:09",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "이더리움(ETH), 반등해도 지속 가능성 의문...ETF는 '순유출' - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XUEVoMlQwSVNUc1RYZ041NTExNktQdVllMTdtWFktZzZONEdpcV9PZU95TnVvOE5HTGxBeF95cGYyYkdyWDJIazNB?oc=5",
+   "published": "2026-12-30 22:00",
+   "score": 1,
+   "score_hits": [
+    "+반등"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "21셰어스, 도지코인·이더리움·솔라나 ETF 청산…미국 ETF 라인업 대부분 정리 - CoinDesk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblYyRHlLZ2JBTkFmVU9VazlZMTZ2d0F3RUIxU3AzR3NzZnBBQ2hCTTVmLWx2S1M5VXlQbW9MT21hUGgxNlhoSUpFTjVRcm1KNHFSN0M2bnMzcVJLSkJmVzExTUdJNmJmdzR6NC1LVmVpeVEyQWhmTGtPc0JzZEhLd2dScWtrUkNSdHRQLTRhYzRTcTRqVEpiSC1Ubm53UTFsQmg4Smp5TXJ3MjU3cmRoVFBkWUlvaE5SRnRCamJBQ2M?oc=5",
+   "published": "2026-12-30 05:04",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "DOGE",
+    "ETH",
+    "SOL"
+   ],
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "블랙록 2026 암호화폐 요약: ETF 손실 대 토큰화 성장 - Bitcoin News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLUpOaGppTFlQdGlUc3Z2MHhaUXI5bXBvU1cwNVV2UXBSdEUzNmZsTFB5Tm1RZ1VwZnV1VUdCZDdJRmhEVVZiN1k0ZGJpZDJhbFZyOHVtd3FVLV93cEhKRndEQ3hCTjRac1J0RkNBemthMkxBT0w2YzRxTEplV29QNWFVSXNnYnQtS3BkdmhkWmhLenZ3Zi03TGROcFFxY1hXejBKbHJwUVU2XzQ?oc=5",
+   "published": "2026-12-30 18:56",
+   "score": -1,
+   "score_hits": [
+    "+성장",
+    "-손실"
+   ],
+   "label": "약부정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "이더리움 저점 반등…3가지 신호, 여전한 압박 - BeInCrypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mcmlzVFd4aDYyelEwQkZSMi0xTFBpX2hCN08zYnhwRTkxY1otRjBsQ3lQeU1pMklHdVdnd2UwZlNSSGpQR09nMDVVSDY0LVpuZFNwZk1hVU16U1lZZl9oNTVNcHYzbjlCaTdmZXRjU0RwX2VIYTFDUDVB?oc=5",
+   "published": "2026-12-30 10:50",
+   "score": 1,
+   "score_hits": [
+    "+반등"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "ETF 자금 유출과 펀드 청산: 지지선이 주목받는 가운데 ETH는 최근 상승분을 지킬 수 있을까? 주간 전망 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWtVLTZxX1R5eGlYeURCT1JkREVwaFptSUJaNmtuMEVUdzBlTm9iRXdHay0wT1VJTmo2SEVxNlpRMDNsLVd1RzJpeV95LUhFS1VjbG1tUjVDUkdlLXQwQW42NUtmcjdmUlZYc2U3bERGQlZFdGNLS2ZYUlpqdnQ1VnVTNWM4MGpQQU82QXJ1VFlfTXVzbHZjZjFZV3Y4M0xrb1hLdQ?oc=5",
+   "published": "2026-12-30 10:22",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "블랙록($BLK) ETHB, 4180만달러·약 557억원 유출 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUY2pJSXBxV29OUkk2T1VTa2hvQ2E1MnVZSG54eURyUFBiYjdqTzViM3FHVWhiVktBYmEtVVFRcTdxVVA5Y0cxRHJCbEJHb2I1dXY3WWN5djNVS28zY0pIQdIBZkFVX3lxTFBiNlVwYTJmcUFHWjMzdjl6bmpqa1FYOHRKU21XY2RJTXVqWjNfYVBSY2RPSDJtWjNhcE9MRkg1NXp1RnRSRkoxTVBtcTFBRkJkMnRKTkx2SmNxS3NSVDdSMV9Ha3NUZw?oc=5",
+   "published": "2026-12-31 13:32",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "[ETF 플로우] 비트코인(BTC) ETF 707억 순유입 전환…이더리움(ETH) 3일 만에 유입 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jaUFPWGZOTEgwUGpmWU1ZU1c2Mk5TdHprdmctVjdlQWtsYjlIQTNuZkpTYmZNeGZKenNTY3dWMWlySkJMci0tcTdB?oc=5",
+   "published": "2026-12-31 05:31",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "2026년 솔라나 ETF: 19억 1천만 달러 정점에서 연말 침체 - Bitcoin News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVktzaVdJZW5LdEdFLUNpdkcxaWUwNHR4bHpFS1BPQ3p0endJQUltMHFBSVZ4d1NxcDg4YkVfXzhidFZNQmh4ZXBfWXY0VGIxZjU1QzZiSkdhTVEzQVVXT0M5bU81Wnc0ZVN3MmRha3FOeGVsTG1sTVprYVJrQVpTRnZhXzVWVTJwdGJVVE5TV0dGNHRVSFNwczFkMzVqY1F6cGNxeXpGVWlYaDJ6VzRmbWlB?oc=5",
+   "published": "2026-12-30 00:16",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "美 이더리움 현물 ETF, 약 266억원 순유출…2거래일 연속 - 블루밍비트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wbDJKTGNpV21EMXBGQWQ0bkVXQ0l1ZE11VThnSTJqcVRUckM1TnJma1lUMVFCWGV6SGh6TDNZV1c5OWw5bzh0NUxEQkViWTRC?oc=5",
+   "published": "2026-12-30 05:31",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "[ETF 플로우] 비트코인(BTC) ETF 1,964억 3일째 순유입…이더리움(ETH)은 유출 전환 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pRFFGa0JJTEFUQTNDeXRDenVoc0FHRjFPR09kLXc3TUpKSHBWUkkyUXdtbG14bzZaYy1hYkFma0doNDg5M1U4T1RR?oc=5",
+   "published": "2026-12-29 05:31",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "美 이더리움 현물 ETF, 129억원 순유출…그레이스케일서 자금 이탈 - 블루밍비트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pLTFfSWdkd1dvLWZoRFpyNThpNlZrUDZXVUF0MDZxTmo5Wi1rUDlRemVwVG8wNDhjb3ZwNjdTdGJfZEJ1bzFROWkwUWhtc1F2?oc=5",
+   "published": "2026-12-29 05:26",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "알트코인 선방…BTC·ETH ETF 자금 흐름 엇갈려 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjMyd0JzT2lNMHJYVngyTng2UUlNUTZJMk1fNmVfdTN6MGVSWWRGMTA3UlY5XzNuZVFWYXptcWJyVXVfOEstSm5sNDdodFdUWEVfWmhwek52UEhKX3BXWHREUy1yM0M5Yk92cl9SYWlCS1JMLXM0cV9DSFNsTkpBSm5FcmVHclRvalpkWVE1a0NEQQ?oc=5",
+   "published": "2026-12-29 08:47",
+   "score": 1,
+   "score_hits": [
+    "+선방"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "XRP ETF 2026년: 5억 8,500만 달러 유입, 최대 유출, 블랙록 기준 - Bitcoin News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkNwaC1CV0taUHl3OVJrNWhmOUh5ek80S0lUTlAtOU04Y1p0blNHYUh2U3U5OWNnRUlnTDYtUEdhbXlTRjBrLVRPcGkyQm5aSDh3M1Q3Z2VGbFRZMlUyY1FTSnJjdlR3THJXV2xZdVMxTUQ1QmQyaUFTbTMzaHVtYnR5MVZRUFJkUEszX1o1U1hUWVZkc3FjY3hLbHlrNW43blIzbVhwdlFZM1U3?oc=5",
+   "published": "2026-12-30 04:16",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "이더리움·솔라나 ETF 1월 28일 끝…청산은 2월 4일 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10OC1OTVlFcmQwMGJFakZBbW9yZEwzellXQzBfdHlELUZpY2pJSDhMejdCcndldmZiSEJyeVN0UHdkMy14anp1VmdB?oc=5",
+   "published": "2026-12-30 04:27",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "미국 비트코인·이더리움 현물 ETF, 하루 만에 동반 순유입 전환 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1p2VjJqa2dGTDE2OGl1VTNnaXQ5OW9zR1ZCSmV5REdLenlMVjhMaHVKcjlaZE0xVFh6ZE9seUo0NWRXR2pXZXIwUWRaUzc5TDQwYWtOdVFxWERYdGtiNWFNNENua3hieHY4LVNBWVN4d1RjRVVIcUFyYnQ2MDlHQUo4LXp3T29qaEJydUxqYWhXUlNfSmZfakVFYm9lS25Hal9wYXhB?oc=5",
+   "published": "2026-12-31 07:11",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "21Shares, ETH·SOL·DOGE 펀드 포함 미국 암호화폐 ETF 폐쇄 9개로 확대 - Cryptopolitan",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QUnlqNW5mZVh6NkU3SjV5LUFaQ2RGd2VVNUhIdEZ0WVI0Q1d6eFZuUTZ5b1ZHdG1nVWhlZGRzWkp6YzBVQUd3SDZ0bnZjbHdsNTBvaFdiRHE5dXRzLVBuM1YxU29aNTlFQ1Jsd3ZpM0YyUVBY?oc=5",
+   "published": "2026-12-30 04:53",
+   "score": 1,
+   "score_hits": [
+    "+확대"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "DOGE",
+    "ETH",
+    "SOL"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "[저녁 뉴스브리핑] 미 현물 비트코인 ETF에 1억4780만달러 유입 外 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93RG92VGozNllETzlzazZaQWYxaEI3MllyTGw4SElVRFlKdTFZUFFPR09DZkIxcnlXMmhKbjU0ZENCaVdmMUpvRHMtVGZVMm8xb1ZqQWlVTXPSAV5BVV95cUxPczFJclNSTTAzS1VaT2c3RlVuS1l5LTJLVFdlblV3bVRfSWVobmRhYWZNTERUU3VzaHV3X2N1TTE3UnFyemZlaDJTMDNTVXh1dEMxX01Va3ZkWGNIemZ3?oc=5",
+   "published": "2026-12-29 07:02",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "블랙록, 현물 ETF 연초 수익률 마이너스…토큰화 확대 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81OVZnZHVFYzhVRTNJa3otdnhzMUdzZlBLQzhjcTZtMS1hR1lvMzVQbTJMS0h2TUZMVjZGZUJya2hpZE0wZmxybVIyemRHZjRsOEkxNU5mczVEWXhNR2c4QtIBZkFVX3lxTFA2cDNvVHJWWlVQYkhrdU4ybTltSERadW13MDFFc3ZpekZyRlZySE9ZQm9qYXgtY0V2RGdqRExScm4yYkFEdHFPNVJEQkc3M3NwS2lxSlExc2JKTnc2LXNybGJLZF9GQQ?oc=5",
+   "published": "2026-12-30 15:35",
+   "score": 1,
+   "score_hits": [
+    "+확대"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "21셰어즈 이더리움 스태킹 ETF, 내년 1월 상장폐지 및 펀드 청산 결정 - 데이터투자",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4MTFaLURaTVFCNE95QVBnZWotSk1sdDJqeE14eUd0dnU2N3liemlkV1JZOTFxcTYzNVVWYmgzbzNudW5qWkNQTWZSMjB3Qk8zaW9femI4djByOXNkSDVhV0JFaU1BVTUxMDIyakdpa1lyMGs?oc=5",
+   "published": "2026-12-29 21:08",
+   "score": -3,
+   "score_hits": [
+    "-상장폐지"
+   ],
+   "label": "부정",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:ethereum ETF",
+   "source_type": "google",
+   "title": "지정학적 리스크와 시장 유동성이 이더리움의 상승폭을 제한할 수 있습니다 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbTRfQzVvU3JETjFEalpwXzA2d2VBbmJMaTd3SjYteVZ1dEFGS3JIcjlNRVVuMnFMZkYxRVVVSFJkaWJfdnJ1XzE3aUtCdW1IdGJITllQWTJJNFdDSzFrbFc3RHdOSVd1NXJOem9WTjFCM3g4UVI5OE9WSDVWalhCUUJlcHF1cjN3MG1peEJtV0ZQMFhkcmQ0Vzh3?oc=5",
+   "published": "2026-12-30 17:57",
+   "score": 0,
+   "score_hits": [
+    "+상승",
+    "-리스크"
+   ],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "2026년12월31일(목) 비트코인 시황 - 네이버 프리미엄콘텐츠",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1ZaUlFoSk5qVUF2eGVLanZrN1RKcF9XYW5RY0o1QWxGWjlOU1RvYlExRk52NEJGcVlJNGtyZko2ZEVUTEhTdksxUWE0QzBLdTZvNXRpODdNUVJjaEVUS2ZpUzZpZ1UtZHdLTm9yOWJHYjhWQWt0OTNhbUNValdXVEh3?oc=5",
+   "published": "2026-12-31 08:23",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 비트코인(BTC) 숏 털렸다…5만 1,371달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDN1AwRlJ4T3BzOUJoUTd3NmgyWmw3djVyRy1BVG81SzNJSWNfYkVveDJDR0U4c2Y4UTVjTm1zX0Y0dU5KZDV5UFpR?oc=5",
+   "published": "2026-12-31 06:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "BTC 시세: 쿠바 관련 우려로 채권금리 오르자 비트코인·금 하락…ZEC 7% 급등 - CoinDesk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjVvNXRYMkVfY2RJQ0lOY28yNDhwWWJvMmV5ZGVvUG0wT01hMUQ4VFdrazNHM3lFckxrb3REWkk1M25SUFVWaE1QLUdOYnJOMGVIblgydUJLNEt2NTBsZTBCdmRUNmF0RkFJc21hVUYydlk0S3BwTnJGLXVUalNqMUVsZ3JsbTI0RHhLT2tWN05ZTVRRek5FVGxGcmZNeFhIdlJ0Z2NLaXZrLXZCakgwZ0JfcjhPYWNmV1dhYU05SG91Zw?oc=5",
+   "published": "2026-12-30 09:18",
+   "score": 0,
+   "score_hits": [
+    "+급등",
+    "-하락",
+    "-우려"
+   ],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "topics": [
+    "매크로"
+   ],
+   "is_macro": true,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[자정 시세브리핑] 암호화폐 시장 상승세… 비트코인 50,690달러, 이더리움 1,634달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uWHVZRFZYX2xRZ2l3X1dwS3NVdzU0b1d6Z1laaHFqNlhMUEZ0Nzh1enRtOHZaWGp2cS1EUTZsbFAyd05tMVhXVGFDMzJFLXRSVFZwUnFGV1rSAV5BVV95cUxOaGEzQXJMVnZDSXJGS0hHY19wOVh1YkxEb3h0cks0TDVWMWFtZU1ZZ29lQ2Y0SEkxVkZBQVFldU5pUW9ZOXZ4MmRfdUZ6dDI3QUROTlpvRnhubG1PcFZ3?oc=5",
+   "published": "2026-12-31 15:04",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 하이퍼리퀴드(HYPE) 9.61% 솟았다…BTC 5만 1,000달러 변수 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZUVRhRkFjMG5IcV81UjZHeVppTHdCWEtRTklGRUFXWUVPa2tKal8tUlI3TC1oYmM4RzBTbkdLLXlEMzNMWXJXNmpn?oc=5",
+   "published": "2026-12-31 13:02",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "HYPE"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[저녁 시세브리핑] 암호화폐 시장 상승세… 비트코인 50,875달러, 이더리움 1,640달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTS0d4bUlnaHgtZ0Y0dl9UWnpyQnpfeHl3UWt3cjN6Y3NaN3JxcFhfYTBnV0xyRjdJR1p1N2I1VWVOZkRrOTZKNzI5V1k4TEZidDB6VFd2N2LSAV5BVV95cUxPSXFxcnhHcFpndW5MSG8wQ25Da1VGdXhPcERTVnlBd3ROUU1TdWtfMTZjMVhJeUtuUHVSVVRHanREVUFtZkkycHRPQlI5TUJTdjVaaDJibDRvTmpTY0p3?oc=5",
+   "published": "2026-12-31 07:01",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 비트코인(BTC) 4% 뛰었다…4만 8,000달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51Z2w2RWRSZW5ZbWNWX0JsSUMtWjFOTnFIamliVFpacHhvZTlvT3hKNzVvZEd4RDJycVdfTjUteTRnODhMQzh3c1Vn?oc=5",
+   "published": "2026-12-31 00:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 캔톤(CC) 전 고점 뚫었다…0.1016달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wRGtrMUFiYWlyaXhtNnFmZmlNNm9TZEVoUk1SdU15aEp4Q0ZXNE1PTUFXV0xWSXpaVnNpU0pvT2hYRWtYNUVtckpB?oc=5",
+   "published": "2026-12-31 13:09",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 솔라나(SOL) 반등장 올라탔다…61.22달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93V1BLZEMydi1hTDNTT0ZzbHRjV0VwWllDQ21qS0hYSm5FMENKbnFZVVZVRU1HRzBEbWd3WkxJNGtieDlEQTVwZEln?oc=5",
+   "published": "2026-12-31 06:06",
+   "score": 1,
+   "score_hits": [
+    "+반등"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "SOL"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 니어프로토콜(NEAR) 9% 뛰었다…인텐츠 효과에 2.69달러 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5oWHY2VG1VTDhydkdSS1UyaGxuRmpvZWd0T282RFM5bHhIU0lRS1lLS09sdHZ3MEhBUnRrMWFVRGJuZVo3UFU0UUlR?oc=5",
+   "published": "2026-12-31 13:05",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 도지코인(DOGE) 3% 올랐다…0.0483달러 넘을까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96b2VZQnc4R2d0dFpUWmZDbkFZVE1pRWUyamh1SjBTTkVtcTQxekVPeC1idkhFTWZ6and0UHI3RUI3cU1RLVJhYTZB?oc=5",
+   "published": "2026-12-31 06:05",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "DOGE"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 이더리움(ETH) 5.01% 뛰었다…1,652.64달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDNlRSeDhoLW51NUkzWGkwNnR3R0J5ekhtVHphLVFNdnNNUko1cVJscnlaUVI5UkVJT2ljdVNpbWNFRGlXNTFFMU9n?oc=5",
+   "published": "2026-12-31 06:02",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 펌프펀(PUMP) 7.95% 치솟았다…0.0036달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE52MXZyTVAyelJBejF4NzkycWZDNVB2SWVHTWQ5T2c3eDVjUjBTS1RUam8xRDRDYmZSdjNwVWsxQ000ajBSNl96VEtR?oc=5",
+   "published": "2026-12-31 13:07",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "PUMP"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 바이낸스코인(BNB) 반등…460.28달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xa1dWcVNhOV94b2gza25oc1ZlSU9yMDd5dDlPMzFlazNoaVNobFBlRkZ1ZlEwSUVoZE51MktHTkNSLW1nV054enNn?oc=5",
+   "published": "2026-12-31 06:13",
+   "score": 1,
+   "score_hits": [
+    "+반등"
+   ],
+   "label": "약긍정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 비트코인(BTC) 0.47% 하락…쿠바 충격에 4만 8,000달러 지지 시험대 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2VVktUlNBajhmSnFXcjd6WW1hWVpZZFVTWUN0bnljX2xuam9tcDV0LWRPWDJMWmtPSTVmQjBrT1B4Y0pLZE5PaXp3?oc=5",
+   "published": "2026-12-29 00:07",
+   "score": -1,
+   "score_hits": [
+    "-하락"
+   ],
+   "label": "약부정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 피에버스(PIEVERSE) 15% 급락…4.44달러 회복이 관건 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtcnVibVN1aXJDd2owUkhIUEFzaXE4YWNxd0lzZDFjRXF5NHBXY2J3T0NCT2N6WlV3QWV6TEowZ3pEaE91QUdLUGJB?oc=5",
+   "published": "2026-12-31 13:04",
+   "score": -1,
+   "score_hits": [
+    "+회복",
+    "-급락"
+   ],
+   "label": "약부정",
+   "coins": [
+    "PIEVERSE"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "'+23%' 코스피, '-43%' 비트코인...올해 전세계 자산 성적표 - 디지털애셋",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qeVQ5eW9ZRWJJSDBJaFhyMko3ODFLVGNSY3FIQU10Smd4eDdLeWlrbGFJcVNEOW5zb0dqWERuUXRfU1N3bUJ5V0IwdDNVRHNxb2dTcGJFbkpfQnROQWlkbjFOYmJzY2Z3REZjLUtFaUNrQQ?oc=5",
+   "published": "2026-12-31 01:05",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 카르다노(ADA) 숏 청산에 뛰었다…0.1280달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0bUMyMjJXbldRMFpYaWp6SjFBNTJxZzRyb3hDejFEci00V3hnb1pXaWppUFljV3NUSlotSDgwdEpkX2NuX1psb1pB?oc=5",
+   "published": "2026-12-31 06:04",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 비트코인(BTC) 밀렸다…4만 8,087달러 되찾을까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14LXo5bnd6clNmREsxek1jNGpRQUwtamN1TG96SXNFSUlJUkJnanRGcE5CYmdvNXhuYmJRcG1NQlhvajJ6THB5SjJR?oc=5",
+   "published": "2026-12-30 00:06",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 지캐시(ZEC) 11% 뛰었다…양자내성 재료에 1,042달러 선 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fRV9UbzZyVk90M3NRbXhZQ1Z4TzJubnJrYUgyQzVZOENtWTdhXzl5T3o2NkRaSHRpelZnUDVZNHcwdnlQcFBoRDln?oc=5",
+   "published": "2026-12-31 06:11",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ZEC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 비트코인(BTC) 4만 8,647달러 숨고르기…연준 의사록이 변수 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11YW92NDg1QjhQakVrLXlDV1JWcnhWZlJCTFVQengtNF9kdG9Wc3pDSXVQRWdUdGJLX3EyekI2WmNORzVVb3JneXhn?oc=5",
+   "published": "2026-12-30 06:04",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": true,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인, 2027년 상승 동력 되찾을까 ‘관전 포인트는’ - 경향게임스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51dlo3M2Njd3A4SWh3UjN2WDU4SFgxam5MYVNSNVlOV0I2UHVxVVZJeW1FYTd6TzJpbGFXMU05MVdTaFFTV0lMd21xRzBVRVlDRnk5SV8xX0NrMjhJVXBnTFFpVkhMQnpBVjZNdQ?oc=5",
+   "published": "2026-12-31 02:25",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 지캐시(ZEC) 10% 뛰었다…'히노키' 재료에 1,055달러 터치 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1veDRhMFUwR2FWS3NlRmpCMlRnN3FoODRLeWxPeDlwLXpmaXEwMXZYd3lTUC01Z1JzdDJ4eFFaUXc1M2F4M3lOWm9R?oc=5",
+   "published": "2026-12-31 13:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ZEC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "오늘 비트코인 가격이 5.2% 오른 이유는 무엇인가요? - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNVdFVlVZTm1tTGZwZ05ETk1IUWRvc2JjdE16UFpxNVFWaDhWSlZidDdmSmZQRHhfeDVBNENwMXdZdjVuY01tR3NrZVd2eFF1bk81QWNYU3NlQlpxMHQ2ZlliU3JzYzdYeVlxS2lYb0hDRmFzTU0tOTlzWWtaUGs2QlJIV25TbXRzRkhHeVJEZm9TR1ZhSGN0Mi12S0FyVWZ2ekZENA?oc=5",
+   "published": "2026-12-31 08:08",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 유니스왑(UNI) 숏 청산 타고 뛰었다…5.23달러 넘을까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WbXJHNEJ6SUo1RzJwelgyY055WXUtcDk0bDFCcHdma29Gdjd6bFJEVWxPRndfekVOLXgzd3htZFVSU2d6VS1oc2tn?oc=5",
+   "published": "2026-12-31 13:08",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[저녁 시세브리핑] 암호화폐 시장 약세… 비트코인 48,570달러, 이더리움 1,569달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qRC12cnJVbF9kSEVRSS1jX3dSRmJXWHYtMmlORjA1MmxHeEdxQTBPdElVbmo4b3FZNnRncnhmTDJudGhvNzFyM0xDRTBsMkZsaGtVN2hkUnPSAV5BVV95cUxPR1NzM1loV0pBV1cwRlVfbWpIc1owbFlpSmx5SE5iNFd6RUFicWZLb1cxUmozZXVRdUd0M0V4aEhBNmlIV054NnVSMDNtbm9Fd3BOZzBWNDUyTDR5Zlpn?oc=5",
+   "published": "2026-12-30 07:01",
+   "score": -1,
+   "score_hits": [
+    "-약세"
+   ],
+   "label": "약부정",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 48,298달러, 이더리움 1,549달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rWXlXX281bWIyaWpvYW1YNlowS2EyX1dnQzNmUWR0S2dQTVRZdmxEUEFlZkVMNW5qT1FNZ3E1LWNSWTRQSmY0NktHQy13d3M0T1BNU3FCS3PSAV5BVV95cUxObkkzbXpKNUZRTlN1RzM4WWRkX1lZbnh0TnIya21rT21LaVU3QkxqV0NvYnRVeEZqenVzeElrU1NKcUwzQWRReDg2bmpPODg1aWdidG9YOWVxR09nTWFR?oc=5",
+   "published": "2026-12-29 15:04",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 시바이누(SHIB) 0.000002991달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83NWVOOV9yU3I5YWpabU9DLTdyWUV0amNJUEZRVGM1amtJVmxFeElQODZlcnVZc3EybmstVDIzSG14azdhME1iVFpB?oc=5",
+   "published": "2026-12-31 06:09",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 이더리움(ETH) 3.95% 뛰었다…1,597달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tUllpNTZNczE4dGtVNlZVcE5UenBTWmQ1UWRsWFhOMGZ4cEt1VzhCWS0yZTBKcC1BZXU1VHNOdy1acHRfM2xYVjln?oc=5",
+   "published": "2026-12-31 00:03",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인, 4480만달러 롱 포지션 청산 구간 추정 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84WWhRNFhrdG9IX2lfSDhWd2xOZ0pGRFpQNFA2cEtwQ3RiWDV0VXN1ZjZOY0c3ZzBhWF9GWGxTa05OQmJIUEloWU5mUzRIVzRRaFNnaEs2aG51SXd6ZTllZtIBZkFVX3lxTE1aaTlxb3d5UlplVjd4QXV1dFNraWhiQVVkV21PV3FEVWZocVRfdUJoODlya2VwMU9KV0trS2tPeENCZEVEdXhRR09FTUZ5ekNQeXNmZExLY2J2MEVlalI1bGpPc1VsUQ?oc=5",
+   "published": "2026-12-31 17:02",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[모닝 시세브리핑] 암호화폐 시장 하락세… 비트코인 47,836달러, 이더리움 1,531달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yU2Y1Njczd3ZKdGpONHZMV0RWVmRlN1VTUW1kSDl6YXhic1FST3l0T0c0NDY2QTlXUmV4S0c4SS12clQ5dkVXaDBYbjAxVUJiaW5TZkJ2UXnSAV5BVV95cUxNM2EydUsza2hOczlhSWpQUDZEZGRnYWs0c0tlTnRDRFdvMU9EaXNIM0IycG1nSktuNFc0ZFo2NUU1ZGtnNFJkaE9jZXhybHhNcUxMS3djSENZR0ZvSl93?oc=5",
+   "published": "2026-12-29 20:01",
+   "score": -1,
+   "score_hits": [
+    "-하락"
+   ],
+   "label": "약부정",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 48,373달러, 이더리움 1,560달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zVUxwYUIwc2Q2QVBwbFdyNkhYeE5yanFJVDJtS2pnVUxLdnhjVmFWNk5pUGFLSHVoUGg1Y0FZclRmd214a3NYQ3NGVHR2OTR3T09KSzJDYmHSAV5BVV95cUxQVGVNODRVcXAyN2o4QTNhZllJZU9rOU5xRTBhYUhpTFdYU09DUHpwSnVjUVduazR6R2ZjM0djSExrN3p6TWN5dHVyVlJHaTZUTUN2NXRUdWlkaVllNmln?oc=5",
+   "published": "2026-12-30 20:01",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "솔라나, 24시간 1.78% 상승…비트코인·이더리움보다 낮아 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9peHl4cERXLUlKckYtN2gwM0N5LXRJU1VUZjlmM2IzUnZIQzlfenBJaE5WNEhWUV81Q2g0aF9laHBnQzgxQnpmRUVFTnBFRXpIbWlkcGRSZVhENnZ3cmlMNdIBZkFVX3lxTE5fS3dmLTJfR3ZLN0FUU1FfbHY5M210YzEzNGV0cUNMZHhaZG1fbXkzXzdfVU1Ja1BMeDIxd2pQUzVKcE1ZQjNydW5YQy1udXV6Z29SVlJ2Ny1fZ1BfTlZuUjdPaG4yQQ?oc=5",
+   "published": "2026-12-31 11:51",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인, 실현가격 회복 뒤 6만8600달러 저항선 제시 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QaGs0TlBOU25IZzY5RFZVYzZZS2NWMHp3SWFvY0ozVkdtbHVfSWJGZExQNzBta2lQWm4zVDJDa3VwRnBKczIxUTBHLTVBSXh4Y1BLOU5MOWFqbC1TNkJNedIBZkFVX3lxTE8xM3BCeEZNSnNpaHZocHJaa09XZUpTenhVX3lzTUpWU2NEQmpLUTJ2VGxYWHE3YkJqdUpmNTF5NGkweE42djJyaDBKcHFsWG9pZXgyUnd6bWhkdThIdXl0WWhVZXFSQQ?oc=5",
+   "published": "2026-12-31 17:12",
+   "score": 1,
+   "score_hits": [
+    "+회복"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[저녁 시세브리핑] 암호화폐 시장 혼조세… 비트코인 48,877달러, 이더리움 1,570달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TcGoxblVzU1RucEc0LW9DVngxNGZtR1BSNUxtVzhETU8xWkZNeERuWEVkZDNjV2hoYlFjcFVjZjNsWmwyaFFWS2wwRnlta2kxb2drYlRHUWrSAV5BVV95cUxQY3J3ZjhWWmg5MHBkc2t5aW40RzdjNUxxenI2RHg5OXpOalRYZngwWkI1VVk4aUREZDhmcXJGSThDbXFBX3dhVWhCZkRMMWZ6S3dINDBkeWh1b1dlbkd3?oc=5",
+   "published": "2026-12-29 07:02",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[비트코인·리플 시세] 비트코인 2.93% 반등…리플 주간 3.3% 하락 - 톱스타뉴스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ROEhaYzVPTk5ldzFSYy1QQzVnRzk4c0tHbHhEVGIxeE5QX0hGbGZNZy1jY0FDR1Y4ZTVlWnJoTFlkWXctUHRUMGdsUk94S3JnTGI4aDV6Q3lnOE56dWVDaVZkRmliOXNKNHRSQ2YyakpGUQ?oc=5",
+   "published": "2026-12-30 22:46",
+   "score": 0,
+   "score_hits": [
+    "+반등",
+    "-하락"
+   ],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "2026년12월30일(수) 비트코인 시황 - 네이버 프리미엄콘텐츠",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQVkwOW9CUU1IbjBEWi1Ic3ZCOTdqcWlDOTNKYklMUE5RaVhMajM3UVRHU2hKX3VKTkJXWHhoOXphNjRZOHR3RUxUZUxfYW1yVkdfU2RjR3lnNlZwQ3dsczdBRjRnd3Bidy1ITDJUeVFlUzlnQS1yZGdieE1xdFBKLVh3?oc=5",
+   "published": "2026-12-29 23:44",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[자정 시세브리핑] 암호화폐 시장 상승세… 비트코인 49,008달러, 이더리움 1,583달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UMExXaml5TW5RLUVZUUJMMG5WT3JuY0c3OUlrMFlvX2psR2FTTURYTzBVMXU2b0VuaU1pZzFhT3FXOXd3eXNubEx2cmM3Q1doeDY5ODFkMlXSAV5BVV95cUxOdVRZVmNsbG54emdNTjFtSkJZZDNJVmRuVy1VMEJ6V01JRGk2R3hwcmFfeTBtZjZoZU1Wd1dOb1FnM29ocmtsVGlUdDhuR1VmdENTYUp2MmRLTV9QZHln?oc=5",
+   "published": "2026-12-30 15:03",
+   "score": 1,
+   "score_hits": [
+    "+상승"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[오후 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,193달러, 이더리움 1,544달러 - 토큰포스트",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCM3hOX0RhTU5FOV9DOGNyUEQtTmxZUkFqaUFRWkgtVTdmTjRWQ0JyS25kLVNOZE54a09wUU85cDY1T211U1hFT2N0bFVmM3lIUFVueEtLOC3SAV5BVV95cUxNR3R3eFNtUjhLQUpCVFp6R09YM09UYWpJeDRDUzVxWWNwQjltQUFMMHc4NnI3aVRwcnVCbmpoR0JWVHNCanJrOGlDc1M2Z256RTB4Rm1KZVRtdjJKV1JR?oc=5",
+   "published": "2026-12-30 03:01",
+   "score": -1,
+   "score_hits": [
+    "-하락"
+   ],
+   "label": "약부정",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 리플(XRP) 숏 청산 타고 반등…0.7861달러 넘을까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VcWp1UWFNbFBzbUVpRmsxc1NIV2V5ckVjdFl2c2JNdFRRWm5jRjJLbmhkYTZDWW9zOEo5QzU5S1BCQ245SHR1RHVB?oc=5",
+   "published": "2026-12-31 06:08",
+   "score": 1,
+   "score_hits": [
+    "+반등"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "XRP"
+   ],
+   "topics": [
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 도지코인(DOGE) 0.0467달러 밀렸다…금리·ETF 악재 겹쳐 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zVTdVLXk1MDVWcXFyb3BFT1BOYWNFdmZCcER5U2pjYjV3WkZTWHJPMXg3UFhlV1Y1Q1c2S1FOcUtHNWJzdENfbGpR?oc=5",
+   "published": "2026-12-30 06:01",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "DOGE"
+   ],
+   "topics": [
+    "ETF/제도권",
+    "매크로"
+   ],
+   "is_macro": true,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "Re 가격, 차트, 시가총액 | 코인마켓캡 - CoinMarketCap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96eDNZVVBaYTg2Y3RYdUZZVTkyWDhwaGlvRjdXZWVlZnlYVGNiaDRKNHdYLWpMQWZ0aVJ4RE1hYy1HT1VVLXJUOTcxVFNmQkN0dG8tb19LZ2lNNmpsRlAzSS1n?oc=5",
+   "published": "2026-12-31 08:22",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인 5만 달러 회복, “양자 저항 연합”이 2026년 마지막 날 암호화폐 시세 주도 - 深潮TechFlow",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRDZtQThJYmVDX090WWhTeDlRTG5JRUUxNzhyb3dyYlVUMXgyYXJZa1h6bGxRbkpJVlpMRFM2UUEyeTN6VjdReHExMDhCT1hyNXFiTG0yX2lyVW5yTloyTnBuTUp0NHZCMjN3dUFxVVFZaENua2VnR09UTDJnc2FLUTRqWWhnSVZCTXBLdDU5eHNpUFJkWEFkNkVhUFZYbnhiYjRtNw?oc=5",
+   "published": "2026-12-31 06:17",
+   "score": 1,
+   "score_hits": [
+    "+회복"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 리플(XRP) 금리 불안에 밀렸다…0.7561달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DdG9XZFNXU3VoUlREVFRUYVJjRW5lOWloQlY1c1JfUFozVW5MdDhWbFJnYktVRTREQXJncS1sZ1NmeW5hUVNFTUR3?oc=5",
+   "published": "2026-12-30 06:02",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "XRP"
+   ],
+   "topics": [
+    "매크로"
+   ],
+   "is_macro": true,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인도 이더리움처럼 금융 플랫폼 되나…레이어2 경쟁 본격화 - 핀포인트뉴스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9obTRRR3NsekpXRkUxMW50TFRqZjU4cU1rMVJGVTF1Vm1PVk1pTnFZMi0yajZhemIyZm93LUF2TUY5RWlid3JJdHFOOFBBZjZreGVVR3pRelFzVEc4ZktvcmRzOVB4VUhSM0F4UmpTcGstN0U?oc=5",
+   "published": "2026-12-31 00:38",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인 44%·리플 59% 하락…2026년 가상자산 시장 2년 연속 약세 - CBC뉴스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yTUxwenZQamhDT09IYjZWc1ozRkR6N0dOSVB3cDJQX3VRTWd1S3VhODlhRGJNUWZTcWhTRHdQUTZvYl82dHI1b0VhM2JMaTBpNlNHNWVWVUxqUmpqUWlpQlIzQnI4WnNj?oc=5",
+   "published": "2026-12-30 21:47",
+   "score": -2,
+   "score_hits": [
+    "-하락",
+    "-약세"
+   ],
+   "label": "약부정",
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 캔톤(CC) 급락 딛고 10% 뛰었다…0.0924달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85ZWpHcmxXdHYzSktaQjBubmNUajk2eHAzSE80SXdZeXloNmZqNmVhY0IzYkFFY1h6Z1J1bGJVR2lIMEtZdG9aS2Vn?oc=5",
+   "published": "2026-12-29 13:04",
+   "score": -2,
+   "score_hits": [
+    "-급락"
+   ],
+   "label": "약부정",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인 기술적 분석: 매수세 지속, $53,528 저항선 주목 - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEh0bm5oYnRYc25vNGlwdWF0YlN1b1hlX0pDNG1KZHpYbVFTci0xb2ROOXhIblpTQWtQR0U4VTZaNkpwWXN6cUtSejZUTF9jdlZBWThWUTB3X0tobjM3X2prV0RrYzNXMFBVNWdmdGl1Zjd6dXJ5d1FZMkpIYThhUF9Pd2tjYzRvcjB2SlhsWDR2OVJZOGI1MFJ3cTBhT1RHUVNtWDNtYw?oc=5",
+   "published": "2026-12-31 06:03",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 이더리움(ETH) 1,574.59달러 제자리…의사록 변수 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zRmZMZ3M2WHVUUENIYzU5UEY5R1Z1bGZiQlpKalR4NnRRbHlaQ1Qxd0s2NnY3Wk5jUFJFeUFPcUNuQktqaHQ3TkpB?oc=5",
+   "published": "2026-12-30 06:08",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인 연말연시 상승 공식 없나 ‘최근 11년 중 6차례 하락’ - 경향게임스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96OEVPZnZMSmExckFIekt1NEg3RzFXTTNPWXpRdmpXQ1U1eWpYY0xScU5jWHZaamR5RVBsZDB5elY1WEhPZTFLUEZZMnl0bG90RE1ldEFUU3lONnFuWEZMaU9jTXI4M3dUQnZpdg?oc=5",
+   "published": "2026-12-30 16:59",
+   "score": 0,
+   "score_hits": [
+    "+상승",
+    "-하락"
+   ],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 니어프로토콜(NEAR) 5% 뛰었다…2.10달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xcEtCTjBoNG5xRDFaV2U0NjhvY2FhSW5sUkpEUmhNZ2pnZVFfNEtCa2h5cWlyNHZjOVAtVFhsTDZsU2FZNktGMjBR?oc=5",
+   "published": "2026-12-29 13:09",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[오전 브리핑] 비트코인 6,489만원…4만8,000달러 선 하회 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HaVA4WmQzUUZLVFRWZjJCUDJodm1rRmZLZVFGVUYwMzBoX1ZFaC1UZFh2ZVc2bE5neWhDMG5CU1FQVjRjNUMxeTl3?oc=5",
+   "published": "2026-12-29 21:25",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[비트코인·리플 시세] 동반 하락…마그마파이낸스 거래액 비트코인 추월 - 톱스타뉴스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HeXcydjNsZUZTcTZ4eHVxdndBcFF1SnZKbjlOMGV2eVJGMlBSQy1aQWZBQ0Q3ZHk0SHJhX2w2am44N1M2YURhU3NkVkNQUjVuaEF2b0g2bElTb0ZkZkx4dkNERk1XclREY05ZNGlFSDJadw?oc=5",
+   "published": "2026-12-29 22:20",
+   "score": -1,
+   "score_hits": [
+    "-하락"
+   ],
+   "label": "약부정",
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "\"위기 오면 제일 먼저 처분\"…'나스닥 기술주' 닮아가는 비트코인 - 뉴시스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rTzk5d0VFN09QVDM3YmVRTVFvZm44R3NOQlVIc3BueDRRbk1BQnZwUlBTdk4zZGY5Qy0wOHJ4cWhzQ1Vtc09xZHVyNlNya0NqYmgteFZyX2I2U1Q3V2h1dtIBeEFVX3lxTFBaTkRnWWswN3FveXJpX1lXeHdFYWtvaTRLRWdhRGcta0RUaGZNY3lXSHV4M1FSWi1tOHloVjhzLTRrb2lKc1YwejlzN0t3RG9RVGJNaXBpRUMwU3dnQU1abFdwSk5oTmI0OENZREVpQWZQbUczZHJHNw?oc=5",
+   "published": "2026-12-30 15:00",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "비트코인 옵션시장 반등 기대 약화 - 경향게임스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMakRQYkE2bFlMUmRzT1hVc0JaTWxISGJQbVN0d2lfRktNbk56UE1OQm1FX2NkNklrdjZQUDRUR0FtS1gwTkpKaTQ1enVYSmlMZ1dVamtVMzdlTV95ZU5yOXFBTjNkQWxEWUo3Tw?oc=5",
+   "published": "2026-12-29 19:44",
+   "score": 2,
+   "score_hits": [
+    "+반등",
+    "+기대"
+   ],
+   "label": "약긍정",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 이더리움(ETH) 2.34% 밀렸다…1,585달러 관건 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6aVliTTVqQnY1czlmQVRac0xQaENWa0xueFpIOVROTmh4SVZfR2dfOXJCQWVGNHhtSHZxSnoxTzlmbTd1SDVvdUhn?oc=5",
+   "published": "2026-12-30 00:04",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "ETH"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 저스트(JST) 6% 넘게 뛰었다…0.1699달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HWlVlLVEzVm9yalpoTEl3eWVocDFFWmZrVHJkVGdBMFhxQzZGeFpWcWNWS3l5WXlUNGhkeUtrU0dEYkNxbWhPcDRB?oc=5",
+   "published": "2026-12-29 13:07",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "JST"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[밤사이 외신] 비트코인 4만 8천 공방…시선은 FOMC 의사록 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE91SEIwdUgwNHpmeHdkbndSUHhaVFBmLWpoQUFfQTVXYlEzZmlNdU5XWGtrMzB4NkxrVVRQYVcyS1JFaHZKRkVEbHFB?oc=5",
+   "published": "2026-12-29 21:04",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "BTC"
+   ],
+   "topics": [],
+   "is_macro": true,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 도지코인(DOGE) 2.65% 하락…0.0462달러로 밀려 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BSmg0X2d2V1pvQ0dxNEdnbmFaRWJtY0kya0tfdXhYVlJtdl92MExGaGZKeURzWEFUV2FaaFplekZJTVdQZzZSME53?oc=5",
+   "published": "2026-12-30 00:03",
+   "score": -1,
+   "score_hits": [
+    "-하락"
+   ],
+   "label": "약부정",
+   "coins": [
+    "DOGE"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글뉴스:비트코인 시세",
+   "source_type": "google",
+   "title": "[시세] 솔라나(SOL) 60.13달러 보합…58.69달러 지킬까 - 코인리더스",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuTW9yV2l0ekN4TGwxZklTeTZLcXBxcmpteDREVUVmallpSVZ5dXNzR1VJeTN4ak1yV01IeUhUYmpOOEJlX1pId09R?oc=5",
+   "published": "2026-12-30 06:07",
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "coins": [
+    "SOL"
+   ],
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:BTC",
+   "source_type": "google",
+   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000 - CNBC",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ybm9TZjFYNjAycHd4c0gtcVc5c2ZzOWk1UW45bGZVLVp4NXBSVjJsNHdyQ2tiZ2hIZW9PUWduQ05nbEJjNVdRbGZfSDljcDgyc04yQ3o4anRjT01KTW5yV1R2R1Z3amJlS253Q3VxMjlxb1FyQ3fSAXtBVV95cUxNZnlqVC1WYVA0eG5XcGptUnJBUUlGR3g5dHVmaDFoQll4eXFzQkszNGFlcHVGRm1veW1JcDQ3LXRHSkpESXIzTzdWSlhKUTNveFdlUFVkQ0U0LUpWQkR0UDlxRXFOdnhzekRkc2RXRm03MUp5Njc0SzlPWDA?oc=5",
+   "published": "2026-12-30 06:06",
+   "coins": [
+    "BTC"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:BTC",
+   "source_type": "google",
+   "title": "Bitcoin ETFs to Buy on the Dip as 2027 Price Forecasts Stretch to $150,000 - Yahoo Finance",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNenprZzFqWXJ1V1dKbDNEcmpObWdQN3VyZkdkUFlwVTBicHNVc2xhbzVPSDZ6OVpVQ3REeUEza2g2Ykx2a09NTDFNRWNtemhHY2d1MnRjc1RFSUJTVEFmVm9oaHRRbXRfaVpwdHl4R0dPMDZWUHNhSEZocF9yWi1Oa3RTa2w5TEs5ZU1tcUdFa1FjMjdv?oc=5",
+   "published": "2026-12-30 14:36",
+   "coins": [
+    "BTC"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:BTC",
+   "source_type": "google",
+   "title": "What Is Bitcoin’s Price Prediction For 2027? - Forbes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTFJVEx3ai14OGVSVWNjTDVZX3hlTDBXLWhDNHhZeUx0azhyaTlvM0dJVXpRSUhYbk5HeWY2TDNLN1g0SjFJR0JWZWJSQThDVzB6dHBXeWdQcVpwWGJFemNuMGlqQlJoUE1yMGJSNllkbEdlZHFZMXl5dVBrWmtDTUY1YUoxd0JWemlzUkZweUhxd3pVTnVCcWVvcG9PeUU?oc=5",
+   "published": "2026-12-31 11:24",
+   "coins": [
+    "BTC"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:BTC",
+   "source_type": "google",
+   "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREg5U0RicnVCeFl3UXZ2dFFMMjdpZFBzaWlpUXM4QzU5bXlveVpKRkJNMHhzMllZM012NUZRVEJ2YVBfMWJrZ1JRbk4zX2FYb2JxeEY3RS1jTXZYc2ZWcDNvMmNqZjE0emhYQ3NPWFBSSm1nZTcweDFHVUpsQnFpdFFtX2t1QVRlTXVhTXJLS2dQY2ZTWjJxY25HQjRSQVdON2ZtOW5ZQ1pHdDJra3BOeW8yUHc5TEZSUVBuTnRLdktUdWNpdjUyZUlSTGladnc1dDZSLWFn?oc=5",
+   "published": "2026-12-30 21:43",
+   "coins": [
+    "BTC"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+upgrade"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:BTC",
+   "source_type": "google",
+   "title": "Crypto Hack Losses Tripled to Record $10 Billion in 2026 - PYMNTS.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnVncUVLUFNMZ1hpQ3NoTlFJUWlGOTFWRXFQNDdRUGhtbHlfMVM3NnpGZVVYVHFKSzlCWERFaUVQdGtSdS00Yno1MEt2R3R6aGtXUC1SWEp0cU81N3g0cTNFWjVEQkJGWm1sNklfZm1hNVROOWxPV3MtVUJGYUlfTnVuYnRZRGpiU3ptNktaVUdra3g0VnRYZ21mWC1wYkVD?oc=5",
+   "published": "2026-12-31 18:59",
+   "coins": [],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:ETH",
+   "source_type": "google",
+   "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show - CoinDesk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5",
+   "published": "2026-12-31 16:26",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+jumps"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글:ETH",
+   "source_type": "google",
+   "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? - Yahoo Finance",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXA1X1N4cTFHT2huemMzczlhOUdVdkdvaWhPUm5vNGxqeWNKeHFqUGx4NW9ZSXBXWW5OYS1DS2VhRGpPY2hCb1lIQ3V1SW51ZG5TVFkzM2w2TFJ0WUxqSzNJNS1ZQTZ6eFBaNm5JVlhVMlpBVHFxMlFjYy1xZTRISjNZRnhUdUhIaTdObWpTVjhQUQ?oc=5",
+   "published": "2026-12-29 19:21",
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:ETH",
+   "source_type": "google",
+   "title": "Current price of Ethereum for December 31, 2026 - Fortune",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQYXMyeUQ3cTBpYzlLd0M5SGNiZ0NjYTAwUjkwLWI3YnJBQno3b0ZHYUszVnVDTEFOOUZNYk5aVFkxNTRySjZoT3NfMm92YjQ4NUthODU2ZUdHSmpLX3B2RjRIdjRvbU5N?oc=5",
+   "published": "2026-12-31 14:00",
+   "coins": [
+    "ETH"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:SOL",
+   "source_type": "google",
+   "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds - CoinDesk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5",
+   "published": "2026-12-30 15:11",
+   "coins": [
+    "SOL"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "보안사고"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:SOL",
+   "source_type": "google",
+   "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - The Motley Fool",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3FTMXc0LVk3NmpuRGVDa29vZlhwdjE2Q2NZMlRBVURFWUZGUHBaX0FOdWt0THg5WFl3MEdLQ1FDUW5NZjA5NzAxdmMxaTgtUUdwb0JXRV8wTFlMYmZDZzdXTmw2TGhsZUxXUmpfWHgwZXNDc0lHOThYMk1WSFpuMTRZOU5IajU5ZHdV?oc=5",
+   "published": "2026-12-31 11:02",
+   "coins": [
+    "BTC",
+    "SOL",
+    "XRP"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:SOL",
+   "source_type": "google",
+   "title": "We Asked Gemini AI Whether Cardano Could Catch Up With Solana Without Matching Its Trading Volume - 24/7 Wall St.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRUJnSi1SNGtaVlpfVkJUTHlmSWZhbUJsbkVZbDEzVVhRQVRmc243R1B4RmZXUXNzakRXTHFNUDY1N0N5anptcEJDUEdJZGlseXVnQkRxN1A1SjJWMDlRZFBFUlNPMUhzYjl6bnViUFVFODJJZDdkSDhUdlFkdHNLOW12bDhMdUo4T1R3Z1ZuVVNRUERUcFB3Tm84RjVzT0h1eWJETmczaVA3NmNGajVSLW5EeVlkRlZaV0k4N203VXR5WVNtYU5MSE1LRFg1aFM0Z0pwT1R5SXBUSlhIM09FcnJ6SGZEbGtKaWVtMA?oc=5",
+   "published": "2026-12-30 21:54",
+   "coins": [
+    "SOL"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:SOL",
+   "source_type": "google",
+   "title": "Most large cryptocurrencies rise on Cardano, Solana increases - MarketWatch",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmRjWEUzWGhDSUtHamZxYjMzVHhvYVBQTDhEcTFHSjN2LXhZeEtXSTFkZFVSVEJJZllhcVFveEpQYk1rMTFnZGNtNGtfLXhKbnh5clJlLWVEbzFqcW9EQ2F4SV92UkU0REJybDcxcllrQlBta1FhOThYZVFDSVRHejhnazMyY0gyWUliT215bGlUMkpCZ0dSQ2VHZXRLYVBDd2lycmk3TW11NGd4ZE5jd1F6SGxUWnFDeUN0bA?oc=5",
+   "published": "2026-12-31 15:00",
+   "coins": [
+    "SOL"
+   ],
+   "score": 1,
+   "score_hits": [
+    "+rise"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:XRP",
+   "source_type": "google",
+   "title": "Could XRP Reclaim $1 Before the Next Crypto Bull Market? - 24/7 Wall St.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUxtSURMXzRFdFdkdUpKc1FMRjFYSl9TbEhIdEdkYlU2a1NmaUFkQlJMMGRRNTlEMWZnTG9VNGxHeFAyWkY3VXp5aVpvZklsY0h5c3JzTk1sU2V1cVZ3cGY0YXB6X0ZDVHdmSERWOHZXSlhsbGduSW5CTml5QjJCamp4VXUwZE9QR19tVjBxZU04Tnl3VjEtbVk2Z3JEWng0d3lYdThZVkVKUndWMzFzQUhLMA?oc=5",
+   "published": "2026-12-29 15:17",
+   "coins": [
+    "XRP"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:XRP",
+   "source_type": "google",
+   "title": "Plan to Destroy $23B XRP Revives David Schwartz’s Warning as Analyst Eyes $42 - CCN.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnplUGotVWRqdlBSOTFlRFZMMXkwZHhCT2xFWjZMZ0dBVWRoZmlkRUhkZmM4aDk4aUdCemo3YU1ON1ozb3huYzAyT21sT29kbkI5WnpSZ0tXSXc3YTJtWkNXWVVQYlB0emt1TXdoVXpWOGVwdmdkMzZuNENiYmtoMmNSYVByUDNELWZmTE1MajFzckZJakFjNjlB?oc=5",
+   "published": "2026-12-30 11:07",
+   "coins": [
+    "XRP"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:XRP",
+   "source_type": "google",
+   "title": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve? - 24/7 Wall St.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNakhKOUtZVkduUVg3MUEyLTI0NnhLbWRPb0hQV19qYWU5NWE2SDgwRjNMYWthMnNLOEZZYmhEcGJReE1TLUUtZDlpVUxqTkVBUzFsTTYxN21ScUsyZzQ4eFFyUnQ4blJXWmg5eXB5WGo3dFhVNGVjMTJWQ0xIWXlmTGk4MXlIOER4RTFHOElNeWFld2EydlVpMW1tZjg5emxpTm40RzdGZXZQeU9TSTZkYWg3aDYxdlgwNnJfSkEwVHJmZWwzcEE?oc=5",
+   "published": "2026-12-31 16:42",
+   "coins": [
+    "XRP"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "매크로"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:DOGE",
+   "source_type": "google",
+   "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup - CoinDesk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVhqcUJNR1g2RGpwVjJjQ3VTb2U0MzZMS2RwWkxJZkExM1RTcmlSd0FDLWFfdE9LY3FNV3Nla0lIdGczZVRZWGEtc1JOclJxVFNSbU0yYktFS2h6ZHlTOTZIUTA4bF9xaEpjMWwzcmFuTWhBSlRQZUxsbHp1SVhvZkdwRjI1WG94LUJKMXN1WGRiZVZqeTRSVG5rNHFJM2t1blVxYjkwOHhaSl9XWVV4VHZta1U5S1lLeEFYcA?oc=5",
+   "published": "2026-12-30 05:04",
+   "coins": [
+    "DOGE",
+    "SOL"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:DOGE",
+   "source_type": "google",
+   "title": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100,000 in 2027 - TradingView",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOX1N0VXVwSGZOaDVYN2szcTV6N01XZ0NlMkhlZUd6WGtTNVFQQjUzR05tejI1blR0aGNfOGRmd3R0MldlY3AxbVhOWjExaUlXTktsTFJKUkwtMVgyVktJRENiYkNTVTFZTGJSaHl6VTlFZFJvaDdUVFpHbEJ5NDNkeGN3ei1LR2lrN1R2c2loSzRXZnU1eS1uRFlmbWhMY19DWjF3bmRVaUh2X1h2SkJVdWpBNk5XQkwxYktxdFY2QXAtUkFMTFluOEJHWEljeEtFZ0k2RXRIUDVudXpWLWxkeU5wWC1HeXpDazVRQXNQcVdkSFNTWXBWNzZFSHhXZUNhaHB6dVdrdw?oc=5",
+   "published": "2026-12-31 01:54",
+   "coins": [
+    "BTC",
+    "DOGE",
+    "ETH",
+    "XRP"
+   ],
+   "score": 3,
+   "score_hits": [
+    "+upgrade",
+    "+rise"
+   ],
+   "label": "긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:DOGE",
+   "source_type": "google",
+   "title": "21Shares drops Dogecoin, Ethereum staking, Solana staking ETFs — Demand problem? - AMBCrypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa3B2c3VyTzM2QTNkcmV0MXFJdjJ3UjdudUV4ZDhfS095ZzNrdS02bG5idEpZZlZJdDBVUVAzc2YwdWVMM3F4MmNxNkR6YmlNOUdjd0pZYU1DaGZkVGRpNmlfUkhva0VuRWRYZ1JSRzZnSmxKMWpGNmp2YXJFOFVqV3d0TGl5b1JDZzIzMGoxR2o2RUtqMlNjVFhJc3JjMVE?oc=5",
+   "published": "2026-12-30 21:00",
+   "coins": [
+    "DOGE",
+    "ETH",
+    "SOL"
+   ],
+   "score": -1,
+   "score_hits": [
+    "-drops"
+   ],
+   "label": "약부정",
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:DOGE",
+   "source_type": "google",
+   "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - The Defiant",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1BPZzA5UmN3VFByQmhnQU5pWkZoSWlrU0VqZjV0WE51bGY4bjh1bERYT1BUWEd0dDBaWHFjM200MHZRTUFpWC1xbV8wNGUyOWIzZjVZMWtuNi1UaWNQejNPSFV2V0M0RF9nXzVrZjlFV3V5VlREZ1E0SUZnUFFuczVyNWpqZ1Nrd2dtYWFPRWxxNUEwSVc1cUszbWVhUGEzam5USXVTcmg?oc=5",
+   "published": "2026-12-30 12:43",
+   "coins": [
+    "DOGE",
+    "ETH",
+    "SOL"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:ZEC",
+   "source_type": "google",
+   "title": "Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally - Yahoo Finance",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3VDRmxiTGpkSmZQVjlhU1E5T1J4T2hrZGZna080bV83bEhjT2FfZEtsRDNlMEVpYmV6SU5xWHhHQXo5VGhmWENKWWRVYWI5cnFsRnFQWjJLcHhIU2sxMC1vVHRqT0d4TmQ4WW1FcGpjOHRiQk45YlRQM0xvSWFPTFNDSld4ZWhjdjRRbnprT3NSNk9uNkxn?oc=5",
+   "published": "2026-12-31 13:43",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+rally"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:ZEC",
+   "source_type": "google",
+   "title": "Zcash price prediction — How $27.7M in ETF inflows, short liquidations are testing $1,082 - AMBCrypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzhodjM1YzExZkVKeHJQcUV0Uy1GZVU5V3VlaUphVDBsT0RjNEtUUXF6U1pPdnk3T05RTlBPbVJ0anNmRXdrcENId1lJM0N3eWdJc2tiUTY1SXhvdVlSTFJRLXpmcXFpZWwya2JOWjI1aVV2SUxOMjhiTzJNaFZoZEVwb2tjVW9FNnlNU1hRcnlTSmE3WTNJMmo5Vnh6QUtjMC1UdWZGcGJXUQ?oc=5",
+   "published": "2026-12-31 14:00",
+   "coins": [
+    "ZEC"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "ETF/제도권",
+    "청산"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:ZEC",
+   "source_type": "google",
+   "title": "Bitcoin Price Tops $51,000, Zcash Climbs Back Above $1,000 - CoinMarketCap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT3J1dk1pdTVBN3M5NmFZTDd0U2JZMVR5aWs2Tm0zNEwtZTN1UnlhWFpyaWw4SC1aTzBDSDFIMTFsYzNDMUoteklrRU45QXhvcWtmNG9ERTFnN2VJd0Yyc2lpX0tZT0V4VHRhUkJTUmxvajhHNDBIak12c0tjUExjU3diZFBTZzVVTXJJ?oc=5",
+   "published": "2026-12-31 14:15",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "score": 1,
+   "score_hits": [
+    "+climbs"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:ZEC",
+   "source_type": "google",
+   "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs - CryptoSlate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxNeXk3RmpYMENZNk1qNkJ5RklDMzZ1YjFtVWxjWG8yd3NJQm9CTkFva3dEM0pobnlUSVNyaUU3dTFqaWhDZTdsbnVLUjVxR3BKM1ZrenVHbUdSTk9QRzBDaGZHMUVfbFczUnVmajVLVzNrWk9uSkkyY3FVVldQTkxCamZNcUdNTVBwU2VoQXJtU19fd3hXbGR5b3pCYjVRbGc?oc=5",
+   "published": "2026-12-31 01:30",
+   "coins": [
+    "ZEC"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [
+    "ETF/제도권"
+   ],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:HYPE",
+   "source_type": "google",
+   "title": "Hyperliquid price today, HYPE to USD live price, marketcap and chart - CoinMarketCap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ydEFMdXk4M1FhX0kxYXV5bTFVVzlmVjhOc21oSVlNYm9RVW1tYUNrdHYtZHNOZEV3YzJ2bTNVZFctcHpnZl9icHQyZFVmZkhVYldZVDA1dlNlVERKMFE?oc=5",
+   "published": "2026-12-30 16:57",
+   "coins": [
+    "HYPE"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글:HYPE",
+   "source_type": "google",
+   "title": "Is This Cryptocurrency a Millionaire-Maker? - Nasdaq",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sakpWYWt0Z0VIQjZqb1F0TzYyX2JGeGtGdFA5em1zQTVrdFNxU3NrYVNnZHQ4a3IzVmNpNGVjQlJJMkU1bjhmR3A2WW82eUZhN0FFdmpJRDJ3ZjZMdnJEZU1PVk5DREh1TUFHTW9hcl9PUQ?oc=5",
+   "published": "2026-12-31 02:33",
+   "coins": [],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:HYPE",
+   "source_type": "google",
+   "title": "Take Out Hyperliquid And Zcash, And Crypto’s 2026 Winners Look Very Different, Grayscale Data Shows - TradingView",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZXI5WlNKd0doWGU2REs0NnlWcmtjZnJqVi1FTF92bnNETE5taFNROUdydkxaMER5Q1R3OGVoWXNSU1dlanZXNV9xSXFlWVByUFFiLUs3ZUwyUVJTTE10VVJuYW1lM0N4SnNiMUhoZXlnR0hqbWFrY0VsV0w1QXZlM2pFZDI5QlZUY25zZHpvTjlPVzg0bEpwd1lmQXdhWGNMUkVXVDB1TFpBZmtwMFU3WnIyd0xEczQ2UkhlWmwtZ2dCMjExSnJuVWgyd1A2QWdId1RNaDZUSVIzdmlmZlpoS05pTm1CRGR4MmFJNTA4UQ?oc=5",
+   "published": "2026-12-31 07:19",
+   "coins": [
+    "HYPE",
+    "ZEC"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:HYPE",
+   "source_type": "google",
+   "title": "Bombshell court ruling takes down one of crypto’s hottest trades - CNBC",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmlXU2I5RTAwVWc5ZzNZQ2h4d3MwUHFkU0tFUXNVeHF4TldSekcyMmd1T3JSRlRZZmhUMXk4RlJJeEluN29fcng4S0xBSkZ0QUE2eDNOOEI0QWtBZUo4NllhRWRUSE5nMlZhUFd4LWNLblBuNVhjbk1aSFJhOTBWZU5tb2c1RTE4V3VZcFVHMG8wUDFxeUlYWng1dXFhend6V0HSAacBQVVfeXFMT3lWRTJIYkluSm1CUlNDajBWT1M4NXZDRExTSkhDVkpfNlNzYlBVbDlkY081Ql9WZlhyblAzRi1BYlRtcXE3amQ5b1ZXOG93blI5bThJbUs3YnUwVjg1ZWxKZk03b1l6bU5Kb2VEdTBLUXZuVmwzT3YwQ0RWbFhzbGV4YjBRd21abmF5Ry1odUkzRF82Q09uZk5JTFVEVzFkODBJVWs3R3M?oc=5",
+   "published": "2026-12-30 13:15",
+   "coins": [],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:HYPE",
+   "source_type": "google",
+   "title": "Hyperliquid’s Wall Street Ambitions Clouded by US Perps Ruling - Bloomberg.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1MxZ1lhOTZ0VV95WHRsSGJVZkFueFIwZElla0VMV2Y0Wl9VaU1ROHVfSHpBS0NtYS1IMTFWZTFjMVBPUDQxbFpTV3M5dG5KRlFtMHpDd0hCaTlmcHZHMWpXNFdERGtpNW1NdW10UGpGbGJjR1dmeFZOLUZTVTJsWnh0elRIZTJOSHkzcTZqd2oyUElrX2Z5azZyV1RQdlNyamd5b09EUHRWeFhFZHhONFluRQ?oc=5",
+   "published": "2026-12-30 06:23",
+   "coins": [
+    "HYPE"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:STRK",
+   "source_type": "google",
+   "title": "Starknet L1 to replace Ethereum as settlement layer months after launch - Crypto News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pOElwQnRudkFIREg2dFJhQ2NMd2tXb3FnQ1lkYlN6Y3UycmFZVFBYbUpNLVB3bjJzblN3ZGVjYjBDOEQ0VjlUOTA2R0tkWms4azJUM2FaMnhCSFRSUm1ESU1tbTdVZnBxU2N4OA?oc=5",
+   "published": "2026-12-29 13:57",
+   "coins": [
+    "ETH",
+    "STRK"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:STRK",
+   "source_type": "google",
+   "title": "United States dollar - Starknet (USD - STRK) price chart - Business Insider",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNNndpeGl1SVc1dGdfcG50aUNwVUdFRk5MUDQ2dl96S0dnQkpSWnJEMmNKQldWYmNzZUN3STM2QnJOamtNNGZ1Q3ZaaW5Ub2x0b09rZ2prSS1XMUoyUU1GYlExRENZQQ?oc=5",
+   "published": "2026-12-31 04:51",
+   "coins": [
+    "STRK"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:STRK",
+   "source_type": "google",
+   "title": "Starknet Lays Out Plan to Move Settlement Off Ethereum to Its Own Chain - PrimeXBT",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0p1Z3FMQjFaWDl4YVBhS2psWEVkV2U3eWc4REprdktNdXVseUIxek1za043M1BQNlFGekRhVTBHZWhPSENWSGpoUUVTSVp2eE1YLXBPVHVsQWFZYTdsUjZmVTJ4dlBKT3ZrSmtRdFB5QlRwVlNpQU9BZzBLTGotbGdLVlptNnAwMjdZN29VX1pwRlNHdXExbVo5cGZGeE0?oc=5",
+   "published": "2026-12-29 17:03",
+   "coins": [
+    "ETH",
+    "STRK"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:MAGMA",
+   "source_type": "google",
+   "title": "Magma Finance's MAGMA token surges about 1,800% in a week amid manipulation concerns - PrimeXBT",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQW1iRlR5Q1I5Tkp2Y0dJcm91ZjdpUWM2THRyN2hJWXZldHlVcDUyV1lDQUxWNm5admJYel9NbTlZaUY3TEwtWER1TFNSelJrTUJBTFc5Zy1QYWtpV2tMU2hURGwzd2ctczNjUTZ4ZHp4d0NtaTdYSW40UVdOb0hMS0phWkVjNk9SZnhaSUJWdERSSm92eHhiTnNFRzNOdHhsWGFneGRRMGwxelU?oc=5",
+   "published": "2026-12-31 16:03",
+   "coins": [
+    "MAGMA"
+   ],
+   "score": 1,
+   "score_hits": [
+    "+surges",
+    "-concerns"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:MAGMA",
+   "source_type": "google",
+   "title": "Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest - BeInCrypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcDRZSDN6elpJUUFaa0U1aHRYM0ZyQldFeFYtMlBfb1hTbERlVjVKVi1uNTZNMVdHOW9LdkxCcUlXQVlhUVZha1dkS2FBaWd1a2RNeEtiQmk4NUNvS2QyQmxneVc?oc=5",
+   "published": "2026-12-31 10:59",
+   "coins": [],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글:MAGMA",
+   "source_type": "google",
+   "title": "MAGMA price surges 106% to $1 ahead of South Korea’s Upbit listing - Crypto News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnByMnl0ZklrRlV6WVFjQmZtSmhCNjFsR1NaZDliaWxMeUdWZFVyWFdyLUdUNy1vOGFpMlAyVk0xTWVCbkpMMXJYV3dPX00tbkNiQk5Lb0xYeXlLaE52MHh6d1ZHdnVwVm02UnJPQThaRDFlZDRKVGp2bVdMWlROS1BIQklpQWhsRWRvVA?oc=5",
+   "published": "2026-12-29 07:12",
+   "coins": [
+    "MAGMA"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+surges"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:MAGMA",
+   "source_type": "google",
+   "title": "Magma Finance Price Prediction: MAGMA Surges 318% as Upbit Adds Trading Pairs: What’s Next? - CryptoRank",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbXJ2LWY5Y2lHX0J2V1FkZjFFWm1GNFBWbmpoMUppZHYtcnBTQTJqQThBckFYcnpBWVNUc1AwaGNrVE5Bd0dHc1hDY3VDLURlM2l4SEdmZ2hLOEVjaUJDZi1GMmJxem54d1BDd0dBTGZoOWhlT3I5dEFsZTVYRjZtSGhUUUtselo2bW1HNkF1aUs5T3VkeHVETXlwZWo2am93VVhic0dqMnd6SS16c04zZ2ZKZnhKSmRrLUlfUkZJUVozdw?oc=5",
+   "published": "2026-12-30 11:29",
+   "coins": [
+    "MAGMA"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+surges"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:MAGMA",
+   "source_type": "google",
+   "title": "MAGMA Crypto Rallies 55% Before Upbit Listing Notice - Bitcoin Foundation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3pjZjBHMnM1S1ZJTVktT1FWeFZYY0pTZHJMQkFUbzVkUGhCbmhsbDM2TjgydmNWbmdPS1pUMm8xRTd4OG1uQjZVdGJQV2xma2VGdGhqeHZvZHdoV2RQbHJwN29kanBvTWhKamRfaVZ4Y1NZNnNRWWZLSlVDWGNoaUl6YnJjZFhqUnlRR0I3Ym5hOXBrdDRNRk5sYkltSzkxRVllbnVfZlh0QQ?oc=5",
+   "published": "2026-12-29 09:39",
+   "coins": [
+    "BTC",
+    "MAGMA"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+rallies"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:PIEVERSE",
+   "source_type": "google",
+   "title": "1 PIEVERSE to P27 - Pieverse Token to P27 Live Exchange Rate - Bleap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HNHM3bGVHM295TnhBMngyVFRQZTFCMUxLYzFFc0Nuc3Z4WWNTZXY5VURXWkxKWlY5ME1HRVNVUmZkOWRZRnV0RlZjZVFzVjdET3pSenMtb3M5dzZtVHVPSTNUVFAyZw?oc=5",
+   "published": "2026-12-31 09:16",
+   "coins": [
+    "PIEVERSE"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:WLD",
+   "source_type": "google",
+   "title": "Worldcoin jumps 40.8% while active addresses barely move, Santiment says - Crypto Briefing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Yc3BrMGp1R3FMcTZ4Q0IwZ1gzNGUzaEFIbXVPRThhbkpwS29JYVBxNV83TEdsSWFhd2NTTF9kTTBQNDVKWjRjdUF2aDFmcGRxZ1BEN1g0ekJlLXNFbm5JTHlzeUZGVmJPSWF1U1BGVkNnS0lJNy1JNWN3?oc=5",
+   "published": "2026-12-31 01:36",
+   "coins": [
+    "WLD"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+jumps"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:WLD",
+   "source_type": "google",
+   "title": "WLD slides around 10.5% as price holds near $0.2237 session support - Traders Union",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDlHWHN4MGUtMDhrbXY2bWtTMUU1R0w5bHp0SGwwbFNxek9iWUZsLXBTZHlqdnlqSTB2T21VcloyVzFfSWx5R01jLU5VUnotWU5QUFVmS2FEel8zRUt3YkpCUWtYcjVLSVFhSzNRMzBmWWl0VjBpTjJHckR6ZE1rQ1dIdUFkT1ByQkpwcTl3Ujc4aHNOTDlmdlJ4VFM5R091?oc=5",
+   "published": "2026-12-31 17:09",
+   "coins": [
+    "WLD"
+   ],
+   "score": -1,
+   "score_hits": [
+    "-slides"
+   ],
+   "label": "약부정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:PUMP",
+   "source_type": "google",
+   "title": "Pump.fun Figures Show 6.6-Fold Rise in Average Daily Perps Volume - The Defiant",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUNhNk5KOFI1MmJFc0lhcmR0Z1lDbmF2dTBFSUlJb1lteHppQkRQZ2ZmOVM2TlQ4ek5tSWc0bnU5RUV3R2NQRWV5M1BTZjBUYm0wOHNzMWhDdzNkQmZWeDl0YnFabkF1MkNmWE9xbldGd0tkcDA5bVBUYUZUZ3VMZGVURm44NUd4ZHNGcUw4dk1LM0lmdmZPZFJFZXpDdw?oc=5",
+   "published": "2026-12-31 19:07",
+   "coins": [
+    "PUMP"
+   ],
+   "score": 1,
+   "score_hits": [
+    "+rise"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:PUMP",
+   "source_type": "google",
+   "title": "Pump.fun’s weekly volume hits $231M as PUMP rallied to $0.0035 – Bulls eye $0.0037 - AMBCrypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVBLaEFCYmFURVlmRi1ZNDJSMGRlZkRiMTEzTnBpdV9ESXBGQWFRVkk2dWk0ZXV6LVpPZE4yWFQycXBLR2VyM2ctYzE0LXZHaDNFNXRtdUpyQUpKcFZFMS1KUW52dFU4SlZUMm5EcUdUb0RvdTg2MGh2NHAwVWFxV0dNN2F6ZlFKYjVYQkhxcWdKM1BHLWRTSVFfT3RKSWw2?oc=5",
+   "published": "2026-12-29 21:00",
+   "coins": [
+    "PUMP"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:PUMP",
+   "source_type": "google",
+   "title": "Pump.fun Memecoin Scandal: South Korea Indicts Crypto Influencer in Rug Pull Case - Coinpedia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdkJPaEx3MDZyQ1IyQXkxbU5zTGN5enJibW16V3BHY3M3cWFUNExwNExOd0pfOVJRSGI5anpaM0NDeDhBdzhyOFFXY01fUF9VZGdqakN1ZTN2b1FiNnZWVFZaVWRlUGF4VVlyaVo2elVFN2JFZ2xtb0VUcGNFSHZySncwYkhTXzlObDhNZjNjZzVqLUw2TVN2MlhuQlVWbUZ4SmJRaEs4SE5hV1ZR0gGyAUFVX3lxTE80WWh1OXg1RW9xd0EtTWstMHRCNVd0NmdBNGJDMnpOd0lqNnpPNHJ5eHFsbHJ2MzNxcV9SWXpZcVZUSDRuQURmQUFSQWJSeHY0am5RM3Y1ZjhjZXQ4S0hVbGVvcGltQWZHbXdQbmUtSUhUY2JKNjUtU1ctOUFMTTdjRm9jdnFOcXpibUUwblUtTDBONm9TY1FMSkJxLUJjRVJsRDhBNm9CQ3g1LU9rR2M1LUE?oc=5",
+   "published": "2026-12-29 07:27",
+   "coins": [
+    "PUMP"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:PUMP",
+   "source_type": "google",
+   "title": "Meme Coins in 2026: Millions of New Tokens, Billions in Losses and No Breakout Stars - Bitcoin News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZERMV1FHeGJkTWIxWmhsQ2ZrTDQ1c0d0NUM4cUJMem05ZHNUb0d0UnFDRTZCWjdtZHB5eFZwVllNNElTQnRPd3Q2UmM0OTVLS1NIaWplNjd5UjBuVU1fNzRROHJZTThkYlBaTXhuVmZwYzZZSHotMVE3ZkdfV2JLOTBVMldpQ29FRGxTWkdoQzR2U0I2Z2x1RjdvdEdHN0ZTMW82M0hUWQ?oc=5",
+   "published": "2026-12-31 04:00",
+   "coins": [
+    "BTC"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:JST",
+   "source_type": "google",
+   "title": "Bitcoin Just Recovered Above $50,000. Here’s Why - BeInCrypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1aldRMlAxOVlnNld1SldzdTBIX0duMnlLODlBWXMwelU2LVI4T2ZiVUlMdUZpUFBJSjRkLXRuTTJ5MXkydGtFX3FvbE9ZSG5CZGJncXZMSDFxTExWS3BmYWdiQ0Z6eXJndVkweE9hdFZNdw?oc=5",
+   "published": "2026-12-31 10:59",
+   "coins": [
+    "BTC",
+    "JST"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 2
+  },
+  {
+   "source": "구글:JST",
+   "source_type": "google",
+   "title": "Bitcoin just hit a 26-day high - Yahoo Finance",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEV2bEZyaEVMMEpqMDRQZVo4WHFVY0JnSUFNeThMRThRQXZMM1B0RkkxbkNESDAyaDV4RU0tQS15bkVfOXJMZWRjMmZKdGZlTHNHdXVUcGh0VG5PNGF5ei1wMW5MU1I5ZXl5QUJCczFlTG1TZWR6eXhLN1JiZWFCSUNVdThqXzkyaUxaM0duWDNuUQ?oc=5",
+   "published": "2026-12-31 11:02",
+   "coins": [
+    "BTC",
+    "JST"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:JST",
+   "source_type": "google",
+   "title": "The Pentagon just militarized crypto compliance - The Jerusalem Post",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuRE1sbk4xdExncDA0cnBJcml6UVQzSmJQQjBmVV80Y0l5OFJfMWZzem9HVjhkSTZDSV84SVNrUUlsNmJWWEFVcGVuekc5WWNabzVIRnNuX1BZcnlDREV2ODhROXRvY1ZEYmVzUg?oc=5",
+   "published": "2026-12-31 08:24",
+   "coins": [
+    "JST"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:JST",
+   "source_type": "google",
+   "title": "Cipher Digital Is No Longer Just A Bitcoin Miner - Trefis",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmJoM1B3QmdnQXFLNEJQMFplNUxLRUxSc2RhcmdHYUVYNzJiSUl3V1o2aTQ4bXJfTFhUeUdnRVJYc21PekJIV3lnV1RWQjJ1YVhYeUVsbXEzU1BtMzgxMkcwMXZzbVB6UzVmcFNOZDBXSnplS0wtV19ZLVNXMld0TTFKY2xreXRoMHRWSEpWNG1PcDJPNGlNTnp1RkdHMkZIS2QwS3lDUnZiU21uc3c?oc=5",
+   "published": "2026-12-31 01:04",
+   "coins": [
+    "BTC",
+    "JST"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:RAIN",
+   "source_type": "google",
+   "title": "Soybeans Rise on Strong U.S. Exports, Brazil Rain - Briefs Finance",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGdXWUttd3VuWVFIVFZfR0VSSFVwMmswUE9WMXJnYTRhWmt3cmtJeWJnM3BnblNURHR2c3ZYM0U5eVR6U2l1czVhTWl1b1dUeDdHOHM0cnA0ZmRWVjBEUGxpQ09TbFl1WV8xR0trMWRPWFV0MUlObjdDYnBteGpKWFF1dE53T3NhY3U1dUVpR1I?oc=5",
+   "published": "2026-12-29 15:30",
+   "coins": [
+    "RAIN"
+   ],
+   "score": 2,
+   "score_hits": [
+    "+rise",
+    "+strong"
+   ],
+   "label": "약긍정",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:NIGHT",
+   "source_type": "google",
+   "title": "Why AI agents need limits enforced by cryptography - Midnight Network",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbnN6c1lkTElGZTdqVFJfMUEwbFFXRzcxNEd3QVFfWjZuNUFzV25HQ2dXbU53M3VtMTRsTTJ4Um1uNTRxb0NVNWs0T25xSFh6YkMyeDJCeG1nVnBvRDBWbUVWam5rOEswejNYUFdKNEMyNVBXYWNVSTk4NndVVDNPT3djd01lazQ?oc=5",
+   "published": "2026-12-30 08:37",
+   "coins": [
+    "NIGHT"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  },
+  {
+   "source": "구글:NIGHT",
+   "source_type": "google",
+   "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January - CryptoSlate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkxBZlZoZzVoVnBXSnZ5VmFzbTRpcVNlZmdHTEFzdFpFUHV5SjBqNUp6ZjFoeUVZYXllaXltTy0ydUpNLXVTSlhBWVo5SHUzRHk3a2dMRDh6bzQ2ckcwbXNvMEUyY1RoWjYtaDRZaXZQbkVsV1g4Rjh1TDk2eEN0aGV4aVJNUHpndndhNzNfY2VnWE9PSVBmeXZXSFlmUjJ5VkJFVzBuWlBKdW9MLTRBa1pmM1lFUQ?oc=5",
+   "published": "2026-12-31 12:00",
+   "coins": [
+    "BTC",
+    "NIGHT"
+   ],
+   "score": 0,
+   "score_hits": [],
+   "label": "중립",
+   "topics": [],
+   "is_macro": false,
+   "dup_count": 1
+  }
+ ]
+}
