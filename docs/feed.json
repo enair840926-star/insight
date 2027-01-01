@@ -1,33 +1,33 @@
 {
  "schema": 1,
  "producer": "asset-insight",
- "generatedAt": "2027-01-01T05:45:56+09:00",
+ "generatedAt": "2027-01-01T10:59:52+09:00",
  "collectedAt": {
-  "macro": "2027-01-01T04:07:40",
+  "macro": "2027-01-01T10:57:38",
   "us": "2026-12-17T05:25:55"
  },
  "context": {
   "goldSpot": {
-   "last": 3579.67,
+   "last": 3577.63,
    "source": "gold-api.com XAU",
-   "asof": "2026-12-31T19:07:28Z",
-   "vsFutures": 11.13,
+   "asof": "2027-01-01T01:57:28Z",
+   "vsFutures": 11.27,
    "note": "현물이다. levels.XAUUSD_FUT는 COMEX 선물이라 수준이 다르다. 격차는 같은 스냅샷 안에서만 비교하라 — 만기·롤오버로 흔들린다."
   },
   "fearGreed": {
-   "value": 39.8,
+   "value": 40.8,
    "rating": "fear",
    "weekAgo": 52.4
   },
   "yieldCurve": [
    {
     "label": "10Y-2Y",
-    "spreadBp": 89.9,
+    "spreadBp": 89.3,
     "inverted": false
    },
    {
     "label": "30Y-10Y",
-    "spreadBp": 37.8,
+    "spreadBp": 38.1,
     "inverted": false
    }
   ],
@@ -62,7 +62,34 @@
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fcXBqdXBRTUk0aWZwRzVRY1BrRF80NGstSHN5S1BLUGZNc0Q3eUhjX0t6bGpjcjd5QzU4Yy1Md1dCOXNYelhYbXotd0diZjdta1djYmJBazdELXd0Y2NROVF5SmFSZFhjbkh2UDNQYjFWZw?oc=5"
    },
    {
-    "date": "2026-12-31 09:49",
+    "date": "2027-01-01 00:01",
+    "title": "구리 10.84% 급등… 12월 31일 국채 금리·달러 동반 상승 - CEO Economy",
+    "source": "구글뉴스:treasury yields",
+    "topics": [
+     "국채",
+     "구리"
+    ],
+    "groups": [
+     "금속",
+     "채권금리"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13YVVTQ2N6RU1IOUd2WGd3V0NQQUtsZW1oNFpqV2M3UkxvWGJHc3hjVzJBZjNpd25aUlZaLWFaQmRVS0tNMTM2TXB2SXFVYzI3NDJ5TERXLVJxUTktdFBVVm5LeFVGRk1H?oc=5"
+   },
+   {
+    "date": "2026-12-31 21:03",
+    "title": "US stocks post slim gains in worst year since 2022",
+    "source": "FT마켓",
+    "topics": [
+     "interest rate"
+    ],
+    "groups": [
+     "채권금리",
+     "환율"
+    ],
+    "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1"
+   },
+   {
+    "date": "2026-12-31 20:31",
     "title": "Copper surges after Trump imposes new tariff",
     "source": "FT마켓",
     "topics": [
@@ -93,17 +120,16 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LWUtJaWtqRk9ialhnaEZqM0NUUWs4YWlfd3RMZlRpMThMZTZwaWlOVE5WbTktQldOY2NKZXFBMHFjSzcxY2lJa2dvd3I2eHZaOFU0Y3NDY0dWaGRUWFVtNEtNVnBUV05aRFE?oc=5"
    },
    {
-    "date": "2026-12-31 09:41",
-    "title": "US Dollar Index Price Forecast: Rally extends beyond 107.00 - tmgm.com",
-    "source": "구글뉴스:dollar index",
+    "date": "2026-12-31 22:01",
+    "title": "Gold prices see worst year since 2013, with spot prices down 36% from record high",
+    "source": "Investing원자재",
     "topics": [
-     "dollar index"
+     "gold price"
     ],
     "groups": [
-     "금속",
-     "환율"
+     "금속"
     ],
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU1dSLXRmWWd5ZmpEclNUekxMcFB6VzZYZ1dLNkdTVGhyMHBOTmk0T3gtV0wzemRNZXdQRmhGTzRPREtlSWZKbVA0TVUwZk1LY1VYRzRYRXAzNGFTb0RoYzJfbTFjbUNaekZ2VXNhd2JJZURfOW9tcHlaY0tyRmpKVE0wRXNkMUlNVGwwZXdSQVhISTkzMzByb05TZGRjY3hHQXY3ZU0tRXo2ZlQtSWpRdnNiVVRFRWVyU0czbzhmMW0?oc=5"
+    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418"
    },
    {
     "date": "2026-12-31 09:54",
@@ -120,6 +146,19 @@
     "topics": [],
     "groups": [],
     "link": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1"
+   },
+   {
+    "date": "2026-12-31 09:41",
+    "title": "US Dollar Index Price Forecast: Rally extends beyond 107.00 - tmgm.com",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "dollar index"
+    ],
+    "groups": [
+     "금속",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU1dSLXRmWWd5ZmpEclNUekxMcFB6VzZYZ1dLNkdTVGhyMHBOTmk0T3gtV0wzemRNZXdQRmhGTzRPREtlSWZKbVA0TVUwZk1LY1VYRzRYRXAzNGFTb0RoYzJfbTFjbUNaekZ2VXNhd2JJZURfOW9tcHlaY0tyRmpKVE0wRXNkMUlNVGwwZXdSQVhISTkzMzByb05TZGRjY3hHQXY3ZU0tRXo2ZlQtSWpRdnNiVVRFRWVyU0czbzhmMW0?oc=5"
    },
    {
     "date": "2026-12-30 22:45",
@@ -162,6 +201,20 @@
      "환율"
     ],
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdjlpa3FOUk9BLWNUcE56QmNpc2RfZHlfQXVGWkczeXBaMlNMY0NjSmthaFVaeGVSamhjaVZETEF6aG5XaXQ4QUVXMlkxSm56ejdSNGVzajZ0bXVqbHlwTld6UjZWbTFiTUM3MWt4V3ViQTQ1YU9FVEZORTNpV3RNZ0xRb1NjVmtlalNTX01PdDlHbmZTVm9XaEpzOW5OQ1FwNnI3WVRrZjhwZks3ZkhnN09GU1F2WmdqZjc0YVJteUhCZGhJdUFtdGdxUFVhemw0aU9KX2lfZw?oc=5"
+   },
+   {
+    "date": "2026-12-31 22:00",
+    "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+    "source": "OilPrice",
+    "topics": [
+     "tariff"
+    ],
+    "groups": [
+     "금속",
+     "농산물",
+     "지수선물"
+    ],
+    "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html"
    },
    {
     "date": "2026-12-31 18:06",
@@ -212,6 +265,19 @@
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16a3BOWU42V2pmaFduU0FXazgyazlndVAwV01OejIyc3NDOGZOY0U0VldfclpPZzNkZHctamZ3bmpERGpCZVR2Y0gtVFpCSERnakwwNktjc0lMZlJYSW4yRWRxeFJUM2h0TDBiV2FlbUlKUQ?oc=5"
    },
    {
+    "date": "2026-12-31 22:29",
+    "title": "달러인덱스 9.32% 상승…2015년 이후 최대 연간 오름폭 - 재경일보",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "달러인덱스"
+    ],
+    "groups": [
+     "금속",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoVzhvRml5LTZvRmhLb0Y1enNNZ3BfWnd5NlVLdjdWMUEtaDFSVTFnSHpST3JHbC1tVklEZXJ0Y3RrNjFkTDlMMzZTWQ?oc=5"
+   },
+   {
     "date": "2026-12-30 07:53",
     "title": "미 달러화 지수(DXY), FOMC 의사록 공개 앞두고 21개월 만의 최고치 부근인 106.80선에서 거래 - www.tmgm.com",
     "source": "구글뉴스:dollar index",
@@ -253,7 +319,7 @@
     "link": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html"
    },
    {
-    "date": "2026-12-31 17:00",
+    "date": "2026-12-31 20:06",
     "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
     "source": "Investing원자재",
     "topics": [],
@@ -267,47 +333,6 @@
     "topics": [],
     "groups": [],
     "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
-   },
-   {
-    "date": "2026-12-31 16:52",
-    "title": "Three big things that will shape the U.S. economy in 2027",
-    "source": "MarketWatch",
-    "topics": [
-     "inflation"
-    ],
-    "groups": [
-     "금속",
-     "채권금리"
-    ],
-    "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories"
-   },
-   {
-    "date": "2026-12-29 14:00",
-    "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
-    "source": "FT마켓",
-    "topics": [],
-    "groups": [],
-    "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1"
-   },
-   {
-    "date": "2026-12-31 08:19",
-    "title": "Silver Price Forecast: XAG/USD recovery eyes break of descending channel hurdle at $42.50 - tmgm.com",
-    "source": "구글뉴스:gold price outlook",
-    "topics": [
-     "silver price"
-    ],
-    "groups": [
-     "금속"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdXhVR0EzVldBbWthWUlrdklmeFpIeFB1X285RzRWVElMdTNqaU9MUUlxX0x2X3FTY0V5cHFCekhwS3R3cUtGZVJ5RFYtZGZQc20xRU5hbVh6SlF6QUo4UjRqWlV5TzFDelRjT1dYUXZBUzJLUXJFZkNIbnM2OW5LcHVyeEFMdVdCamQ1NzFoZEY3N0xwZFJSdEYtY1NzRDNmeHY2Z1FPV1UtZm5GYkRkSDBCZFdYNENPNjVYVkFobFFIMUN0cU5tWVZxZWJZSTRkcGszT0JZUmJBQXJlbWR5LXgtSDdlTkk?oc=5"
-   },
-   {
-    "date": "2026-12-31 10:01",
-    "title": "Forex Today: US Dollar extends rally to close out 2026 on a high note - tmgm.com",
-    "source": "구글뉴스:gold price outlook",
-    "topics": [],
-    "groups": [],
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXRBMEF5UzNhMTNDQmNTQVBoWG5YbDgxMndnQksySEhDZHFjalI2ZDRlcXM4QWZ1Ny1jdWx3Z2hVZk9UcEd2emJZUEt4YW9RY0hoZUthVGMzZXdDdnlfMW5ZLW5kNmhjZ3FLcVFkaWQ5U1gwRkthRVRDUERQWmhCakhwZWNYX2lCbklZbHl6dkdlcWI4LWNFa1VMdktzNXdJZm5scll2R2o4ZWxHVHNvSF81RUVUWUlxSjgtNzlmamtDbkZsbFIwdjlxQ2E0OHc?oc=5"
    },
    {
     "date": "2026-12-31 09:45",
@@ -330,6 +355,43 @@
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQXFsVlNjbWhrbVJWOS1MQXU0RW9BNVlWY2xySFZzUTJzbnFKTXF5SUhDd3BVNkFqaE9Pc2JZTzJ3RFJGWGtmRUR6cG9LZkdvbEpFNE5WRWpZdWtFbTRHLXFGcmNLN2pWMURRZ2RVNTF4X1BsbElxckVlZ1JiUXJhYXUxSkl2cjRRSHNvUjA1WWI0ZDlMUDVqNmRxbTB0MkF2djdvUHZtZjNEYWhHZmRoZkplNndmelpvMXhSd3VFYktuN1VCcGxWcVlWdFQ3VVpxQ0MyQUlOaFYwRlVtWFJSRS1PampPV1hXOFE?oc=5"
    },
    {
+    "date": "2026-12-31 12:54",
+    "title": "U.S. Dollar Index (Derivatives) United States Dollar 가격 (DXY/USD): 실시간 차트 및 시가총액 - CryptoRank",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "dollar index"
+    ],
+    "groups": [
+     "금속",
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vek92MXhyZ0NnemVab0RzUnhFNWh6WlVjYTE2M3FDNUlkOXRjVG5LcWJtMkc5QjRaa1ZYUVJnRnpyT0RSemJ5U1VPVHdQVE4yTXprTHl1V3dmYXQ1cWlMU3EzSGNuQlJvNmdmc0Nkaw?oc=5"
+   },
+   {
+    "date": "2026-12-31 22:18",
+    "title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등 - 연합뉴스",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "원화"
+    ],
+    "groups": [
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZDhjS3R1UnI5ZTZhWEQwVW9DbjhoMV9NcHl6THA4bVFWSzA5Z0JTZW9JOEpWWjA3d2ZUckszUzVyN1pTUzYwazBfQXM1d0VZbVdPbGhGSncwVmPSAWBBVV95cUxOV2NzcHBQTHNZcUUyS1NJZmpyeHRtMjkwN0dQUGR1N3FmZmd3aEFiWWNoQnd4YlB2T2dvb29TQVVQcDVkQ1BVcVd1Y0JYSzdMMlJiY1JJNVpaTi0zWXBZTjM?oc=5"
+   },
+   {
+    "date": "2027-01-01 00:12",
+    "title": "달러 2015년 이후 최대 강세...유로·엔 밀릴 때 원화는 반도체 호황에 8.5% 절상 - 조선일보",
+    "source": "구글뉴스:dollar index",
+    "topics": [
+     "원화"
+    ],
+    "groups": [
+     "환율"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOajc4SmNtOTU2RDNZV0hoWWJOTlh6d0pBa0Fxd3NwT3V2X1g0Rm1PS3drX2IzMDVOMDJNYUE3UUx6d0VYejFNSFkzTi1fdDdfNjJzVTJaNmJsVWM1NWJYZFhPZFd5OHlFLXBfSjdIWFYzOE9rbktMLS11REJlSVc4Qw?oc=5"
+   },
+   {
     "date": "2026-12-31 05:24",
     "title": "US Dollar Index (DXY) sits near March 2025 high, around 107.00 amid Fed bets, Iran risks - tmgm.com",
     "source": "구글뉴스:dollar index",
@@ -341,46 +403,6 @@
      "환율"
     ],
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTUFyLUN2U0xSNTVIc0I1QTVZQTFqQzZQMU5jOTBoMldPRV84WG1XUjlpZXFxRzY1VGJLdEQzUVFyRmd4RjI4dkZqZXUwb0J1STRXUy12NHBpbk55YnVyeFpWRTBBMWo1b09SSTY4RjgtWGtLMVNyeVRDbUtjRnRxSzJYZUR6QWoyQjEwMjFZZmdSYnh4NVB1SFhDbEJ3M05MSjlRRlJxbTU2LTNsQ3FGTGFUcEUtdjBtLXFhVVdEaTlHUUJ6R3VsODRuQU82bXhTaERpSE8xWnlLaVlPS1JYM205QQ?oc=5"
-   },
-   {
-    "date": "2026-12-31 10:43",
-    "title": "Gold gains on final trading day of 2026 but hawkish Fed limits upside - tmgm.com",
-    "source": "구글뉴스:federal reserve rate decision",
-    "topics": [],
-    "groups": [],
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVV0Z3V3WGZLbEYxckxqb2lWVVB3ZnFCWTgwWXV0X2gtZnRpQkloMWFjY3dkVFBCeUliQkFlcFk0b3FUV3JoSlJQZDFLb0Nia2wzdzJCRkxHS25SNk56TWN1anZFMnBRUE82Yld3M1R3RHA1T3k0aVFtVW1EZmVPSUtNakxLR0YydGt0SmJyTjU1QzRFZE10dEJNQmpwUU5VMm1kZUFGTWJmZ05xMWtmdHBpbEJWc09XVmNFSHM5TU10ZzB0dElFS0tDVTFtclEy?oc=5"
-   },
-   {
-    "date": "2026-12-31 12:56",
-    "title": "Silver Price Forecast: XAG/USD attempts to establish a base near $40 - tmgm.com",
-    "source": "구글뉴스:gold price outlook",
-    "topics": [
-     "silver price"
-    ],
-    "groups": [
-     "금속"
-    ],
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnVKMk85UFViRXlNY05JX3hFNDRnV18xNFFsbXBFeWNia2NnVkhYRVZUNHhXN2g4LXhwVUxiV3RpRWRCYWROa19Ya18yYlUzZXB3TVNicVVXbHNQaEl4Y2RLNFNOdG5yM0Yxa2FvdjlJalZMQjIxSkExU0duZFpGTXJZX2tSZk1SaHJsWlhnR29IeGNoNzZESlhxYmFDUXFPS1JvQzBIYnIzdmNpUFdDSFQ5M2NoSFBHemVCOS01cUc0LWNKQ3pZRDFDODI?oc=5"
-   },
-   {
-    "date": "2026-12-31 11:12",
-    "title": "Oil’s War Premium Returns With a Vengeance",
-    "source": "OilPrice",
-    "topics": [
-     "crude"
-    ],
-    "groups": [
-     "에너지"
-    ],
-    "link": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html"
-   },
-   {
-    "date": "2026-12-31 10:36",
-    "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
-    "source": "OilPrice",
-    "topics": [],
-    "groups": [],
-    "link": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html"
    }
   ],
   "newsNote": "서수형 팩터(fedPolicy·safeHaven·opec·geopolitics·ecbPolicy 등) 판단용 원재료다. 400여 건에서 추린 것이며 호재·악재 판정은 붙이지 않았다 — 읽고 판단하는 것은 매크로 데스크 몫이다."
@@ -388,25 +410,25 @@
  "contract": "숫자만 제공한다. stance·direction 같은 판정은 넣지 않는다. 매크로 데스크 엔진이 자기 밴드로 판정해야 스코어보드가 자기 룰셋을 채점한다.",
  "factors": {
   "usRates": {
-   "value": 15.0,
+   "value": 14.4,
    "unit": "bp",
-   "fact": "미 10년물 5.206% (전일 5.056%)",
+   "fact": "미 10년물 5.2% (전일 5.056%)",
    "source": "Yahoo ^TNX",
-   "asof": "2027-01-01T04:07:40"
+   "asof": "2027-01-01T10:57:38"
   },
   "riskAppetite": {
-   "value": 1.87,
+   "value": 0.87,
    "unit": "pt",
-   "fact": "VIX 18.69 (전일 16.82)",
+   "fact": "VIX 17.69 (전일 16.82)",
    "source": "Yahoo ^VIX",
-   "asof": "2027-01-01T04:07:40"
+   "asof": "2027-01-01T10:57:38"
   },
   "dollar": {
-   "value": 0.4,
+   "value": 0.42,
    "unit": "%",
-   "fact": "달러인덱스 107.426 (전일 대비 +0.40%)",
+   "fact": "달러인덱스 107.447 (전일 대비 +0.42%)",
    "source": "Yahoo DX-Y.NYB",
-   "asof": "2027-01-01T04:07:40"
+   "asof": "2027-01-01T10:57:38"
   },
   "breadth": {
    "value": 29.7,
@@ -416,63 +438,63 @@
    "asof": "2026-12-17T05:25:55"
   },
   "rateDiff": {
-   "value": 12.1,
+   "value": 11.5,
    "unit": "bp",
-   "fact": "미 10년물 5.206% − 유로존 3.338% = 187bp (전일 175bp)",
+   "fact": "미 10년물 5.2% − 유로존 3.338% = 186bp (전일 175bp)",
    "source": "Yahoo ^TNX / ECB Data Portal YC B.U2.EUR SR_10Y 2026-12-29",
-   "asof": "2027-01-01T04:07:40"
+   "asof": "2027-01-01T10:57:38"
   }
  },
  "levels": {
   "XAUUSD_FUT": {
-   "last": 3590.8,
+   "last": 3588.9,
    "prevClose": 3533.60009765625,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2027-01-01T04:07:40",
-   "note": "금 · 당일 +1.62% · 선물 Gold Feb 27"
+   "asof": "2027-01-01T10:57:38",
+   "note": "금 · 당일 +1.56% · 선물 Gold Feb 27"
   },
   "USOIL_FUT": {
-   "last": 80.56,
+   "last": 80.64,
    "prevClose": 76.36000061035156,
    "contract": "Crude Oil Feb 27",
    "source": "Yahoo CL=F",
-   "asof": "2027-01-01T04:07:40",
-   "note": "WTI원유 · 당일 +5.50% · 선물 Crude Oil Feb 27"
+   "asof": "2027-01-01T10:57:38",
+   "note": "WTI원유 · 당일 +5.61% · 선물 Crude Oil Feb 27"
   },
   "EURUSD": {
-   "last": 1.055,
+   "last": 1.054,
    "prevClose": 1.062925100326538,
    "contract": null,
    "source": "Yahoo EURUSD=X",
-   "asof": "2027-01-01T04:07:40",
-   "note": "유로달러 · 당일 -0.75%"
+   "asof": "2027-01-01T10:57:38",
+   "note": "유로달러 · 당일 -0.84%"
   },
   "NAS100": {
-   "last": 27329.75,
+   "last": 27471.0,
    "prevClose": 27819.25,
    "contract": "Nasdaq 100 Mar 27",
    "source": "Yahoo NQ=F",
-   "asof": "2027-01-01T04:07:40",
-   "note": "나스닥선물 · 당일 -1.76% · 선물 Nasdaq 100 Mar 27"
+   "asof": "2027-01-01T10:57:38",
+   "note": "나스닥선물 · 당일 -1.25% · 선물 Nasdaq 100 Mar 27"
   },
   "XAUUSD": {
-   "last": 3590.8,
+   "last": 3588.9,
    "prevClose": 3533.60009765625,
    "contract": "Gold Feb 27",
    "source": "Yahoo GC=F",
-   "asof": "2027-01-01T04:07:40",
-   "note": "금 · 당일 +1.62% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2027-01-01T10:57:38",
+   "note": "금 · 당일 +1.56% · 선물 Gold Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `XAUUSD_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "XAUUSD_FUT"
   },
   "USOIL": {
-   "last": 80.56,
+   "last": 80.64,
    "prevClose": 76.36000061035156,
    "contract": "Crude Oil Feb 27",
    "source": "Yahoo CL=F",
-   "asof": "2027-01-01T04:07:40",
-   "note": "WTI원유 · 당일 +5.50% · 선물 Crude Oil Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
+   "asof": "2027-01-01T10:57:38",
+   "note": "WTI원유 · 당일 +5.61% · 선물 Crude Oil Feb 27 — **이 키는 현물이 아니다.** 이름이 현물 표기라 오해를 부르므로 `USOIL_FUT`로 옮겨라. 이 키는 옮길 시간을 준 뒤 뺀다.",
    "deprecated": true,
    "replacedBy": "USOIL_FUT"
   }
